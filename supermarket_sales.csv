@@ -1,0 +1,1801 @@
+transaction_id,date,branch,category,product,quantity,unit_price_kes,discount_rate,sales_kes,payment_method
+TXN00001,2025-01-01,Voi,Electronics,Extension Cable,3,982.55,0.02,2888.7,Bank Transfer
+TXN00002,2025-01-01,Mombasa,Electronics,Extension Cable,5,851.06,0.0,4255.3,Card
+TXN00003,2025-01-01,Nairobi,Personal Care,Toothpaste,5,151.3,0.0,756.5,M-Pesa
+TXN00004,2025-01-02,Nakuru,Electronics,Earphones,4,910.87,0.0,3643.48,Card
+TXN00005,2025-01-02,Voi,Electronics,LED Bulb,2,222.94,0.0,445.88,Cash
+TXN00006,2025-01-02,Nairobi,Personal Care,Toothpaste,6,147.77,0.0,886.62,M-Pesa
+TXN00007,2025-01-03,Nairobi,Food & Beverages,Milk 500ml,3,62.75,0.02,184.48,Card
+TXN00008,2025-01-03,Mombasa,Personal Care,Bathing Soap,2,92.35,0.05,175.46,M-Pesa
+TXN00009,2025-01-04,Kisumu,Personal Care,Body Lotion,1,268.79,0.0,268.79,Cash
+TXN00010,2025-01-04,Voi,Personal Care,Toothpaste,5,151.77,0.02,743.67,M-Pesa
+TXN00011,2025-01-04,Nairobi,Personal Care,Body Lotion,3,289.25,0.05,824.36,M-Pesa
+TXN00012,2025-01-05,Mombasa,Household,Cleaning Brush,2,87.99,0.0,175.98,M-Pesa
+TXN00013,2025-01-05,Mombasa,Clothing,T-Shirt,2,652.16,0.0,1304.32,Cash
+TXN00014,2025-01-06,Kisumu,Household,Toilet Tissue,5,126.34,0.0,631.7,M-Pesa
+TXN00015,2025-01-06,Mombasa,Food & Beverages,Maize Flour 2kg,1,191.6,0.0,191.6,M-Pesa
+TXN00016,2025-01-06,Mombasa,Food & Beverages,Sugar 1kg,5,171.57,0.0,857.85,Cash
+TXN00017,2025-01-07,Nakuru,Food & Beverages,Rice 2kg,1,339.7,0.1,305.73,Cash
+TXN00018,2025-01-07,Nairobi,Food & Beverages,Milk 500ml,6,69.92,0.02,411.13,M-Pesa
+TXN00019,2025-01-07,Mombasa,Food & Beverages,Sugar 1kg,6,171.9,0.0,1031.4,M-Pesa
+TXN00020,2025-01-08,Nairobi,Food & Beverages,Sugar 1kg,6,182.19,0.02,1071.28,Cash
+TXN00021,2025-01-08,Voi,Personal Care,Bathing Soap,4,79.64,0.0,318.56,M-Pesa
+TXN00022,2025-01-09,Mombasa,Food & Beverages,Milk 500ml,1,61.14,0.02,59.92,Card
+TXN00023,2025-01-09,Nakuru,Personal Care,Toothpaste,3,155.73,0.0,467.19,M-Pesa
+TXN00024,2025-01-09,Nakuru,Electronics,Phone Charger,1,661.27,0.0,661.27,M-Pesa
+TXN00025,2025-01-10,Nairobi,Household,Cleaning Brush,2,93.7,0.0,187.4,M-Pesa
+TXN00026,2025-01-10,Voi,Electronics,Phone Charger,6,616.23,0.02,3623.43,Cash
+TXN00027,2025-01-11,Voi,Food & Beverages,Cooking Oil 1L,4,340.93,0.05,1295.53,Card
+TXN00028,2025-01-11,Kisumu,Food & Beverages,Cooking Oil 1L,1,329.91,0.0,329.91,Cash
+TXN00029,2025-01-11,Mombasa,Food & Beverages,Cooking Oil 1L,6,313.02,0.0,1878.12,Card
+TXN00030,2025-01-12,Nakuru,Food & Beverages,Sugar 1kg,1,171.19,0.1,154.07,Cash
+TXN00031,2025-01-12,Kisumu,Clothing,T-Shirt,6,716.64,0.0,4299.84,Cash
+TXN00032,2025-01-13,Nakuru,Food & Beverages,Rice 2kg,1,384.97,0.0,384.97,M-Pesa
+TXN00033,2025-01-13,Nairobi,Food & Beverages,Maize Flour 2kg,5,171.12,0.0,855.6,Card
+TXN00034,2025-01-13,Nairobi,Food & Beverages,Cooking Oil 1L,2,344.15,0.1,619.47,M-Pesa
+TXN00035,2025-01-14,Voi,Food & Beverages,Maize Flour 2kg,2,170.35,0.02,333.89,M-Pesa
+TXN00036,2025-01-14,Nairobi,Personal Care,Shampoo,4,230.39,0.05,875.48,Cash
+TXN00037,2025-01-14,Mombasa,Food & Beverages,Sugar 1kg,1,187.94,0.0,187.94,M-Pesa
+TXN00038,2025-01-15,Voi,Personal Care,Toothpaste,6,146.59,0.05,835.56,M-Pesa
+TXN00039,2025-01-15,Nakuru,Personal Care,Shampoo,1,227.54,0.0,227.54,Cash
+TXN00040,2025-01-16,Voi,Clothing,School Shirt,5,962.8,0.05,4573.3,M-Pesa
+TXN00041,2025-01-16,Nairobi,Electronics,Earphones,5,821.55,0.0,4107.75,Card
+TXN00042,2025-01-16,Nairobi,Personal Care,Toothpaste,3,149.23,0.0,447.69,Card
+TXN00043,2025-01-17,Kisumu,Household,Toilet Tissue,2,116.08,0.02,227.52,M-Pesa
+TXN00044,2025-01-17,Mombasa,Food & Beverages,Sugar 1kg,4,161.37,0.05,613.21,M-Pesa
+TXN00045,2025-01-18,Voi,Clothing,School Shirt,1,928.1,0.0,928.1,M-Pesa
+TXN00046,2025-01-18,Nairobi,Food & Beverages,Maize Flour 2kg,2,167.52,0.02,328.34,M-Pesa
+TXN00047,2025-01-18,Voi,Food & Beverages,Rice 2kg,4,394.2,0.05,1497.96,M-Pesa
+TXN00048,2025-01-19,Voi,Food & Beverages,Cooking Oil 1L,2,330.96,0.0,661.92,M-Pesa
+TXN00049,2025-01-19,Nakuru,Household,Cleaning Brush,1,103.24,0.0,103.24,M-Pesa
+TXN00050,2025-01-20,Kisumu,Electronics,LED Bulb,6,245.5,0.05,1399.35,Cash
+TXN00051,2025-01-20,Nakuru,Electronics,Extension Cable,1,924.49,0.0,924.49,M-Pesa
+TXN00052,2025-01-20,Nairobi,Household,Toilet Tissue,4,116.8,0.0,467.2,M-Pesa
+TXN00053,2025-01-21,Mombasa,Food & Beverages,Cooking Oil 1L,3,317.85,0.0,953.55,Cash
+TXN00054,2025-01-21,Mombasa,Food & Beverages,Milk 500ml,6,71.71,0.0,430.26,M-Pesa
+TXN00055,2025-01-21,Nairobi,Electronics,Earphones,4,918.75,0.0,3675.0,M-Pesa
+TXN00056,2025-01-22,Voi,Personal Care,Bathing Soap,2,90.01,0.05,171.02,Cash
+TXN00057,2025-01-22,Voi,Food & Beverages,Milk 500ml,5,60.9,0.05,289.27,Bank Transfer
+TXN00058,2025-01-23,Nakuru,Electronics,Earphones,4,915.05,0.05,3477.19,M-Pesa
+TXN00059,2025-01-23,Nairobi,Personal Care,Bathing Soap,1,88.67,0.0,88.67,M-Pesa
+TXN00060,2025-01-23,Nairobi,Household,Toilet Tissue,4,128.73,0.05,489.17,Cash
+TXN00061,2025-01-24,Nairobi,Clothing,Jeans,1,1698.16,0.0,1698.16,M-Pesa
+TXN00062,2025-01-24,Kisumu,Electronics,Phone Charger,5,641.37,0.05,3046.51,M-Pesa
+TXN00063,2025-01-25,Nakuru,Food & Beverages,Sugar 1kg,2,161.76,0.0,323.52,M-Pesa
+TXN00064,2025-01-25,Kisumu,Household,Laundry Detergent,5,257.65,0.05,1223.84,M-Pesa
+TXN00065,2025-01-25,Voi,Food & Beverages,Milk 500ml,6,69.13,0.1,373.3,Card
+TXN00066,2025-01-26,Voi,Personal Care,Bathing Soap,1,88.2,0.02,86.44,M-Pesa
+TXN00067,2025-01-26,Mombasa,Electronics,Earphones,2,859.95,0.0,1719.9,Card
+TXN00068,2025-01-26,Mombasa,Electronics,Extension Cable,1,1007.47,0.05,957.1,Card
+TXN00069,2025-01-27,Voi,Food & Beverages,Milk 500ml,6,68.45,0.02,402.49,Card
+TXN00070,2025-01-27,Mombasa,Food & Beverages,Cooking Oil 1L,2,303.55,0.05,576.75,Card
+TXN00071,2025-01-28,Nairobi,Personal Care,Shampoo,1,221.06,0.0,221.06,Cash
+TXN00072,2025-01-28,Nakuru,Food & Beverages,Cooking Oil 1L,6,298.06,0.05,1698.94,Cash
+TXN00073,2025-01-28,Voi,Personal Care,Shampoo,6,222.73,0.0,1336.38,M-Pesa
+TXN00074,2025-01-29,Kisumu,Personal Care,Body Lotion,4,305.26,0.0,1221.04,M-Pesa
+TXN00075,2025-01-29,Voi,Food & Beverages,Maize Flour 2kg,5,200.89,0.02,984.36,Cash
+TXN00076,2025-01-30,Voi,Food & Beverages,Cooking Oil 1L,6,339.81,0.0,2038.86,M-Pesa
+TXN00077,2025-01-30,Nairobi,Clothing,School Shirt,3,1022.98,0.02,3007.56,M-Pesa
+TXN00078,2025-01-30,Nairobi,Clothing,School Shirt,2,983.82,0.02,1928.29,Card
+TXN00079,2025-01-31,Voi,Food & Beverages,Sugar 1kg,4,170.14,0.0,680.56,M-Pesa
+TXN00080,2025-01-31,Nairobi,Food & Beverages,Maize Flour 2kg,2,181.0,0.02,354.76,M-Pesa
+TXN00081,2025-02-01,Voi,Household,Cleaning Brush,2,98.58,0.0,197.16,M-Pesa
+TXN00082,2025-02-01,Nairobi,Household,Laundry Detergent,2,258.62,0.02,506.9,Cash
+TXN00083,2025-02-01,Nairobi,Personal Care,Body Lotion,2,301.7,0.0,603.4,Cash
+TXN00084,2025-02-02,Nakuru,Food & Beverages,Rice 2kg,4,384.24,0.05,1460.11,M-Pesa
+TXN00085,2025-02-02,Nairobi,Household,Dishwashing Liquid,5,157.26,0.05,746.98,M-Pesa
+TXN00086,2025-02-02,Mombasa,Food & Beverages,Rice 2kg,6,335.2,0.0,2011.2,M-Pesa
+TXN00087,2025-02-03,Nakuru,Food & Beverages,Maize Flour 2kg,5,166.13,0.05,789.12,M-Pesa
+TXN00088,2025-02-03,Nakuru,Food & Beverages,Cooking Oil 1L,4,302.06,0.0,1208.24,Bank Transfer
+TXN00089,2025-02-04,Mombasa,Electronics,Earphones,2,898.9,0.02,1761.84,Cash
+TXN00090,2025-02-04,Mombasa,Food & Beverages,Milk 500ml,2,66.63,0.0,133.26,Card
+TXN00091,2025-02-04,Voi,Clothing,Jeans,4,1958.07,0.1,7049.05,M-Pesa
+TXN00092,2025-02-05,Nairobi,Household,Dishwashing Liquid,1,171.37,0.0,171.37,M-Pesa
+TXN00093,2025-02-05,Mombasa,Food & Beverages,Cooking Oil 1L,6,297.26,0.0,1783.56,M-Pesa
+TXN00094,2025-02-06,Kisumu,Personal Care,Body Lotion,3,262.31,0.0,786.93,Cash
+TXN00095,2025-02-06,Mombasa,Personal Care,Toothpaste,5,160.89,0.0,804.45,M-Pesa
+TXN00096,2025-02-06,Nakuru,Food & Beverages,Rice 2kg,6,365.95,0.05,2085.91,M-Pesa
+TXN00097,2025-02-07,Nairobi,Clothing,Socks,4,196.21,0.0,784.84,M-Pesa
+TXN00098,2025-02-07,Mombasa,Food & Beverages,Maize Flour 2kg,3,198.62,0.02,583.94,M-Pesa
+TXN00099,2025-02-08,Mombasa,Food & Beverages,Cooking Oil 1L,1,353.76,0.0,353.76,Cash
+TXN00100,2025-02-08,Nakuru,Food & Beverages,Sugar 1kg,2,180.3,0.02,353.39,Cash
+TXN00101,2025-02-08,Nakuru,Household,Cleaning Brush,5,104.56,0.02,512.34,Cash
+TXN00102,2025-02-09,Nairobi,Clothing,T-Shirt,1,746.54,0.0,746.54,Cash
+TXN00103,2025-02-09,Kisumu,Clothing,T-Shirt,6,684.35,0.02,4023.98,M-Pesa
+TXN00104,2025-02-09,Nakuru,Food & Beverages,Cooking Oil 1L,1,344.15,0.0,344.15,M-Pesa
+TXN00105,2025-02-10,Nairobi,Clothing,T-Shirt,3,755.12,0.0,2265.36,Cash
+TXN00106,2025-02-10,Voi,Clothing,Socks,5,166.93,0.0,834.65,M-Pesa
+TXN00107,2025-02-11,Kisumu,Personal Care,Shampoo,5,257.94,0.05,1225.21,Cash
+TXN00108,2025-02-11,Voi,Food & Beverages,Rice 2kg,2,375.98,0.05,714.36,M-Pesa
+TXN00109,2025-02-11,Nairobi,Personal Care,Body Lotion,1,280.08,0.05,266.08,M-Pesa
+TXN00110,2025-02-12,Nairobi,Clothing,School Shirt,3,1036.14,0.0,3108.42,M-Pesa
+TXN00111,2025-02-12,Mombasa,Food & Beverages,Sugar 1kg,6,162.78,0.0,976.68,Cash
+TXN00112,2025-02-13,Voi,Electronics,Extension Cable,6,881.35,0.0,5288.1,M-Pesa
+TXN00113,2025-02-13,Nakuru,Clothing,Jeans,5,1870.28,0.0,9351.4,M-Pesa
+TXN00114,2025-02-13,Voi,Food & Beverages,Maize Flour 2kg,3,168.02,0.0,504.06,M-Pesa
+TXN00115,2025-02-14,Kisumu,Personal Care,Shampoo,3,240.98,0.1,650.65,M-Pesa
+TXN00116,2025-02-14,Nakuru,Food & Beverages,Cooking Oil 1L,6,309.45,0.0,1856.7,M-Pesa
+TXN00117,2025-02-15,Mombasa,Personal Care,Bathing Soap,4,89.31,0.0,357.24,M-Pesa
+TXN00118,2025-02-15,Kisumu,Food & Beverages,Cooking Oil 1L,6,312.53,0.02,1837.68,Cash
+TXN00119,2025-02-15,Kisumu,Household,Cleaning Brush,3,106.3,0.02,312.52,Card
+TXN00120,2025-02-16,Nairobi,Electronics,Earphones,2,877.57,0.0,1755.14,Bank Transfer
+TXN00121,2025-02-16,Voi,Household,Cleaning Brush,3,88.08,0.1,237.82,M-Pesa
+TXN00122,2025-02-16,Mombasa,Food & Beverages,Sugar 1kg,1,171.87,0.0,171.87,M-Pesa
+TXN00123,2025-02-17,Mombasa,Food & Beverages,Milk 500ml,3,60.59,0.02,178.13,M-Pesa
+TXN00124,2025-02-17,Nakuru,Household,Laundry Detergent,3,230.08,0.0,690.24,M-Pesa
+TXN00125,2025-02-18,Kisumu,Household,Dishwashing Liquid,3,157.86,0.0,473.58,Card
+TXN00126,2025-02-18,Nairobi,Food & Beverages,Cooking Oil 1L,2,309.92,0.0,619.84,M-Pesa
+TXN00127,2025-02-18,Nairobi,Food & Beverages,Cooking Oil 1L,6,297.51,0.0,1785.06,M-Pesa
+TXN00128,2025-02-19,Mombasa,Food & Beverages,Cooking Oil 1L,1,353.2,0.0,353.2,M-Pesa
+TXN00129,2025-02-19,Nairobi,Food & Beverages,Milk 500ml,4,62.94,0.02,246.72,Card
+TXN00130,2025-02-20,Kisumu,Food & Beverages,Cooking Oil 1L,6,334.02,0.0,2004.12,Card
+TXN00131,2025-02-20,Nakuru,Food & Beverages,Cooking Oil 1L,6,323.49,0.02,1902.12,M-Pesa
+TXN00132,2025-02-20,Mombasa,Electronics,Phone Charger,2,701.9,0.02,1375.72,M-Pesa
+TXN00133,2025-02-21,Voi,Food & Beverages,Rice 2kg,1,333.35,0.0,333.35,M-Pesa
+TXN00134,2025-02-21,Nakuru,Personal Care,Shampoo,5,256.25,0.0,1281.25,Cash
+TXN00135,2025-02-21,Nairobi,Food & Beverages,Milk 500ml,1,68.81,0.0,68.81,Bank Transfer
+TXN00136,2025-02-22,Voi,Food & Beverages,Rice 2kg,1,402.7,0.02,394.65,Card
+TXN00137,2025-02-22,Voi,Clothing,Socks,4,187.98,0.0,751.92,Cash
+TXN00138,2025-02-23,Nairobi,Food & Beverages,Cooking Oil 1L,4,347.92,0.0,1391.68,M-Pesa
+TXN00139,2025-02-23,Mombasa,Clothing,Jeans,2,1875.88,0.02,3676.72,Cash
+TXN00140,2025-02-23,Nairobi,Personal Care,Shampoo,4,257.2,0.1,925.92,M-Pesa
+TXN00141,2025-02-24,Voi,Food & Beverages,Maize Flour 2kg,5,184.33,0.0,921.65,Card
+TXN00142,2025-02-24,Mombasa,Household,Laundry Detergent,5,237.47,0.1,1068.62,M-Pesa
+TXN00143,2025-02-25,Kisumu,Clothing,Jeans,6,1732.37,0.0,10394.22,Card
+TXN00144,2025-02-25,Kisumu,Food & Beverages,Sugar 1kg,4,181.62,0.02,711.95,M-Pesa
+TXN00145,2025-02-25,Voi,Food & Beverages,Milk 500ml,6,71.05,0.05,404.98,M-Pesa
+TXN00146,2025-02-26,Nairobi,Personal Care,Toothpaste,1,167.38,0.0,167.38,Card
+TXN00147,2025-02-26,Nairobi,Household,Toilet Tissue,2,125.01,0.02,245.02,Cash
+TXN00148,2025-02-27,Mombasa,Clothing,School Shirt,3,911.38,0.0,2734.14,M-Pesa
+TXN00149,2025-02-27,Mombasa,Food & Beverages,Cooking Oil 1L,5,316.13,0.1,1422.59,M-Pesa
+TXN00150,2025-02-27,Mombasa,Electronics,Extension Cable,6,878.06,0.0,5268.36,M-Pesa
+TXN00151,2025-02-28,Nakuru,Household,Dishwashing Liquid,2,148.65,0.0,297.3,Cash
+TXN00152,2025-02-28,Kisumu,Household,Cleaning Brush,1,92.2,0.0,92.2,Card
+TXN00153,2025-02-28,Voi,Clothing,T-Shirt,6,781.53,0.1,4220.26,M-Pesa
+TXN00154,2025-03-01,Nairobi,Food & Beverages,Cooking Oil 1L,4,300.61,0.05,1142.32,M-Pesa
+TXN00155,2025-03-01,Nairobi,Food & Beverages,Maize Flour 2kg,2,171.37,0.05,325.6,Cash
+TXN00156,2025-03-02,Kisumu,Food & Beverages,Rice 2kg,3,360.35,0.05,1027.0,M-Pesa
+TXN00157,2025-03-02,Mombasa,Clothing,Socks,1,197.86,0.0,197.86,Card
+TXN00158,2025-03-02,Nairobi,Food & Beverages,Milk 500ml,3,65.65,0.0,196.95,Card
+TXN00159,2025-03-03,Mombasa,Clothing,School Shirt,3,974.86,0.0,2924.58,M-Pesa
+TXN00160,2025-03-03,Nairobi,Clothing,T-Shirt,6,752.83,0.0,4516.98,M-Pesa
+TXN00161,2025-03-04,Nakuru,Household,Cleaning Brush,3,89.9,0.0,269.7,M-Pesa
+TXN00162,2025-03-04,Mombasa,Clothing,T-Shirt,1,721.62,0.0,721.62,M-Pesa
+TXN00163,2025-03-04,Nairobi,Food & Beverages,Maize Flour 2kg,6,177.18,0.02,1041.82,M-Pesa
+TXN00164,2025-03-05,Kisumu,Household,Toilet Tissue,2,134.13,0.05,254.85,M-Pesa
+TXN00165,2025-03-05,Mombasa,Food & Beverages,Rice 2kg,6,355.78,0.0,2134.68,Cash
+TXN00166,2025-03-06,Nakuru,Personal Care,Bathing Soap,5,91.69,0.0,458.45,M-Pesa
+TXN00167,2025-03-06,Voi,Personal Care,Shampoo,1,268.48,0.0,268.48,M-Pesa
+TXN00168,2025-03-06,Nakuru,Food & Beverages,Sugar 1kg,1,177.9,0.0,177.9,M-Pesa
+TXN00169,2025-03-07,Nairobi,Personal Care,Body Lotion,3,294.56,0.02,866.01,Bank Transfer
+TXN00170,2025-03-07,Voi,Food & Beverages,Sugar 1kg,2,179.46,0.05,340.97,M-Pesa
+TXN00171,2025-03-07,Nairobi,Clothing,School Shirt,5,1062.44,0.0,5312.2,M-Pesa
+TXN00172,2025-03-08,Nairobi,Clothing,School Shirt,3,1014.32,0.0,3042.96,Cash
+TXN00173,2025-03-08,Mombasa,Household,Toilet Tissue,6,120.46,0.02,708.3,M-Pesa
+TXN00174,2025-03-09,Nairobi,Household,Dishwashing Liquid,1,150.14,0.02,147.14,Cash
+TXN00175,2025-03-09,Nakuru,Food & Beverages,Rice 2kg,2,345.44,0.05,656.34,M-Pesa
+TXN00176,2025-03-09,Mombasa,Personal Care,Bathing Soap,1,82.88,0.0,82.88,Cash
+TXN00177,2025-03-10,Nakuru,Clothing,School Shirt,2,977.0,0.02,1914.92,Cash
+TXN00178,2025-03-10,Mombasa,Food & Beverages,Cooking Oil 1L,4,314.91,0.1,1133.68,Cash
+TXN00179,2025-03-11,Nairobi,Food & Beverages,Sugar 1kg,3,186.15,0.02,547.28,Card
+TXN00180,2025-03-11,Nairobi,Clothing,Socks,2,185.2,0.0,370.4,M-Pesa
+TXN00181,2025-03-11,Nakuru,Food & Beverages,Sugar 1kg,6,187.81,0.05,1070.52,Cash
+TXN00182,2025-03-12,Mombasa,Electronics,Phone Charger,5,660.48,0.0,3302.4,Cash
+TXN00183,2025-03-12,Mombasa,Food & Beverages,Cooking Oil 1L,2,331.9,0.0,663.8,Cash
+TXN00184,2025-03-13,Kisumu,Clothing,School Shirt,2,875.43,0.0,1750.86,Card
+TXN00185,2025-03-13,Nakuru,Food & Beverages,Milk 500ml,5,61.3,0.0,306.5,M-Pesa
+TXN00186,2025-03-13,Nakuru,Food & Beverages,Maize Flour 2kg,3,187.91,0.05,535.54,M-Pesa
+TXN00187,2025-03-14,Nairobi,Food & Beverages,Sugar 1kg,5,165.6,0.05,786.6,M-Pesa
+TXN00188,2025-03-14,Nairobi,Electronics,Extension Cable,2,904.23,0.02,1772.29,Cash
+TXN00189,2025-03-14,Voi,Personal Care,Bathing Soap,6,95.19,0.0,571.14,Cash
+TXN00190,2025-03-15,Voi,Clothing,Socks,2,182.2,0.0,364.4,Cash
+TXN00191,2025-03-15,Nairobi,Food & Beverages,Cooking Oil 1L,5,347.66,0.05,1651.38,M-Pesa
+TXN00192,2025-03-16,Voi,Personal Care,Body Lotion,5,285.11,0.05,1354.27,Card
+TXN00193,2025-03-16,Voi,Food & Beverages,Cooking Oil 1L,1,328.57,0.0,328.57,M-Pesa
+TXN00194,2025-03-16,Kisumu,Household,Cleaning Brush,5,88.06,0.02,431.49,M-Pesa
+TXN00195,2025-03-17,Kisumu,Food & Beverages,Maize Flour 2kg,6,195.23,0.0,1171.38,M-Pesa
+TXN00196,2025-03-17,Nairobi,Household,Toilet Tissue,5,116.58,0.05,553.75,Cash
+TXN00197,2025-03-18,Kisumu,Household,Dishwashing Liquid,3,154.21,0.0,462.63,M-Pesa
+TXN00198,2025-03-18,Mombasa,Food & Beverages,Cooking Oil 1L,2,305.62,0.05,580.68,Bank Transfer
+TXN00199,2025-03-18,Nakuru,Food & Beverages,Rice 2kg,4,363.51,0.0,1454.04,Bank Transfer
+TXN00200,2025-03-19,Mombasa,Clothing,Socks,2,173.55,0.02,340.16,Cash
+TXN00201,2025-03-19,Voi,Household,Toilet Tissue,4,130.29,0.02,510.74,M-Pesa
+TXN00202,2025-03-19,Kisumu,Personal Care,Toothpaste,3,145.81,0.0,437.43,Cash
+TXN00203,2025-03-20,Mombasa,Household,Laundry Detergent,3,243.53,0.0,730.59,M-Pesa
+TXN00204,2025-03-20,Nakuru,Personal Care,Shampoo,1,220.85,0.0,220.85,Cash
+TXN00205,2025-03-21,Nakuru,Food & Beverages,Rice 2kg,6,365.04,0.0,2190.24,M-Pesa
+TXN00206,2025-03-21,Mombasa,Food & Beverages,Sugar 1kg,4,163.05,0.02,639.16,M-Pesa
+TXN00207,2025-03-21,Nakuru,Food & Beverages,Maize Flour 2kg,3,171.94,0.0,515.82,M-Pesa
+TXN00208,2025-03-22,Nairobi,Food & Beverages,Cooking Oil 1L,1,317.27,0.0,317.27,M-Pesa
+TXN00209,2025-03-22,Voi,Clothing,T-Shirt,6,657.98,0.0,3947.88,Cash
+TXN00210,2025-03-23,Nairobi,Food & Beverages,Maize Flour 2kg,6,192.75,0.05,1098.67,Bank Transfer
+TXN00211,2025-03-23,Nairobi,Food & Beverages,Cooking Oil 1L,3,315.13,0.05,898.12,Cash
+TXN00212,2025-03-23,Nakuru,Food & Beverages,Rice 2kg,6,367.1,0.0,2202.6,M-Pesa
+TXN00213,2025-03-24,Mombasa,Household,Cleaning Brush,4,89.83,0.0,359.32,M-Pesa
+TXN00214,2025-03-24,Nairobi,Clothing,T-Shirt,4,694.21,0.0,2776.84,Cash
+TXN00215,2025-03-25,Nairobi,Clothing,Jeans,6,1796.94,0.0,10781.64,M-Pesa
+TXN00216,2025-03-25,Mombasa,Household,Dishwashing Liquid,4,164.94,0.0,659.76,M-Pesa
+TXN00217,2025-03-25,Mombasa,Food & Beverages,Cooking Oil 1L,1,340.68,0.0,340.68,M-Pesa
+TXN00218,2025-03-26,Nairobi,Electronics,Extension Cable,2,976.82,0.05,1855.96,Cash
+TXN00219,2025-03-26,Nairobi,Food & Beverages,Milk 500ml,6,64.9,0.05,369.93,M-Pesa
+TXN00220,2025-03-26,Kisumu,Food & Beverages,Rice 2kg,5,371.71,0.0,1858.55,Card
+TXN00221,2025-03-27,Mombasa,Household,Laundry Detergent,3,230.27,0.05,656.27,Card
+TXN00222,2025-03-27,Kisumu,Food & Beverages,Rice 2kg,4,350.66,0.0,1402.64,M-Pesa
+TXN00223,2025-03-28,Mombasa,Household,Laundry Detergent,6,278.18,0.05,1585.63,Cash
+TXN00224,2025-03-28,Nairobi,Clothing,School Shirt,3,893.21,0.05,2545.65,M-Pesa
+TXN00225,2025-03-28,Nairobi,Clothing,School Shirt,4,954.75,0.0,3819.0,M-Pesa
+TXN00226,2025-03-29,Nakuru,Electronics,Phone Charger,6,634.97,0.0,3809.82,M-Pesa
+TXN00227,2025-03-29,Nairobi,Household,Toilet Tissue,3,126.96,0.0,380.88,M-Pesa
+TXN00228,2025-03-30,Mombasa,Personal Care,Bathing Soap,1,86.05,0.0,86.05,M-Pesa
+TXN00229,2025-03-30,Nairobi,Food & Beverages,Sugar 1kg,3,159.69,0.05,455.12,Cash
+TXN00230,2025-03-30,Nairobi,Clothing,T-Shirt,1,735.23,0.05,698.47,M-Pesa
+TXN00231,2025-03-31,Nakuru,Household,Dishwashing Liquid,1,164.31,0.1,147.88,M-Pesa
+TXN00232,2025-03-31,Nakuru,Personal Care,Body Lotion,2,308.17,0.0,616.34,Card
+TXN00233,2025-04-01,Nairobi,Food & Beverages,Cooking Oil 1L,1,347.82,0.0,347.82,Card
+TXN00234,2025-04-01,Nakuru,Household,Toilet Tissue,3,121.08,0.0,363.24,M-Pesa
+TXN00235,2025-04-01,Nakuru,Food & Beverages,Sugar 1kg,2,189.19,0.0,378.38,Cash
+TXN00236,2025-04-02,Voi,Electronics,Phone Charger,6,707.48,0.05,4032.64,Cash
+TXN00237,2025-04-02,Nairobi,Household,Dishwashing Liquid,4,175.97,0.1,633.49,M-Pesa
+TXN00238,2025-04-02,Voi,Household,Cleaning Brush,3,94.27,0.0,282.81,M-Pesa
+TXN00239,2025-04-03,Voi,Electronics,Extension Cable,3,995.52,0.02,2926.83,M-Pesa
+TXN00240,2025-04-03,Nakuru,Food & Beverages,Cooking Oil 1L,6,308.4,0.0,1850.4,Bank Transfer
+TXN00241,2025-04-04,Mombasa,Food & Beverages,Sugar 1kg,1,161.62,0.0,161.62,M-Pesa
+TXN00242,2025-04-04,Kisumu,Clothing,Socks,4,188.14,0.0,752.56,Cash
+TXN00243,2025-04-04,Mombasa,Clothing,School Shirt,6,940.1,0.0,5640.6,M-Pesa
+TXN00244,2025-04-05,Mombasa,Clothing,Jeans,3,1933.48,0.0,5800.44,M-Pesa
+TXN00245,2025-04-05,Kisumu,Personal Care,Bathing Soap,5,85.59,0.0,427.95,M-Pesa
+TXN00246,2025-04-06,Nairobi,Clothing,Jeans,2,1694.63,0.0,3389.26,M-Pesa
+TXN00247,2025-04-06,Nairobi,Household,Dishwashing Liquid,6,162.76,0.0,976.56,M-Pesa
+TXN00248,2025-04-06,Nakuru,Personal Care,Bathing Soap,2,89.04,0.0,178.08,M-Pesa
+TXN00249,2025-04-07,Nairobi,Clothing,Socks,3,167.77,0.05,478.14,Cash
+TXN00250,2025-04-07,Mombasa,Household,Dishwashing Liquid,4,174.6,0.02,684.43,Cash
+TXN00251,2025-04-07,Kisumu,Personal Care,Shampoo,6,238.6,0.0,1431.6,M-Pesa
+TXN00252,2025-04-08,Voi,Personal Care,Toothpaste,3,144.46,0.02,424.71,M-Pesa
+TXN00253,2025-04-08,Voi,Personal Care,Bathing Soap,5,93.41,0.0,467.05,Bank Transfer
+TXN00254,2025-04-09,Nakuru,Food & Beverages,Cooking Oil 1L,2,313.05,0.0,626.1,Cash
+TXN00255,2025-04-09,Voi,Personal Care,Shampoo,2,237.97,0.0,475.94,M-Pesa
+TXN00256,2025-04-09,Voi,Food & Beverages,Cooking Oil 1L,1,329.62,0.02,323.03,M-Pesa
+TXN00257,2025-04-10,Kisumu,Electronics,Extension Cable,5,974.71,0.0,4873.55,M-Pesa
+TXN00258,2025-04-10,Mombasa,Food & Beverages,Maize Flour 2kg,2,182.43,0.0,364.86,Cash
+TXN00259,2025-04-11,Mombasa,Food & Beverages,Maize Flour 2kg,2,170.31,0.0,340.62,M-Pesa
+TXN00260,2025-04-11,Nairobi,Food & Beverages,Sugar 1kg,5,188.02,0.0,940.1,Card
+TXN00261,2025-04-11,Kisumu,Clothing,Socks,4,197.63,0.05,750.99,M-Pesa
+TXN00262,2025-04-12,Nairobi,Food & Beverages,Milk 500ml,1,66.0,0.0,66.0,M-Pesa
+TXN00263,2025-04-12,Kisumu,Household,Toilet Tissue,6,113.01,0.0,678.06,Card
+TXN00264,2025-04-13,Nairobi,Clothing,School Shirt,6,1043.08,0.0,6258.48,M-Pesa
+TXN00265,2025-04-13,Mombasa,Personal Care,Body Lotion,6,276.9,0.02,1628.17,M-Pesa
+TXN00266,2025-04-13,Kisumu,Food & Beverages,Milk 500ml,1,72.14,0.0,72.14,Cash
+TXN00267,2025-04-14,Nakuru,Food & Beverages,Milk 500ml,2,70.36,0.0,140.72,M-Pesa
+TXN00268,2025-04-14,Nakuru,Personal Care,Shampoo,5,232.09,0.0,1160.45,M-Pesa
+TXN00269,2025-04-14,Kisumu,Household,Cleaning Brush,3,92.21,0.05,262.8,M-Pesa
+TXN00270,2025-04-15,Nakuru,Electronics,LED Bulb,2,202.59,0.02,397.08,M-Pesa
+TXN00271,2025-04-15,Mombasa,Food & Beverages,Rice 2kg,4,389.52,0.0,1558.08,Cash
+TXN00272,2025-04-16,Nairobi,Food & Beverages,Cooking Oil 1L,2,306.91,0.0,613.82,Card
+TXN00273,2025-04-16,Nairobi,Personal Care,Body Lotion,5,312.65,0.0,1563.25,Card
+TXN00274,2025-04-16,Nairobi,Food & Beverages,Rice 2kg,5,385.53,0.0,1927.65,M-Pesa
+TXN00275,2025-04-17,Nakuru,Food & Beverages,Sugar 1kg,3,166.24,0.05,473.78,Cash
+TXN00276,2025-04-17,Nakuru,Food & Beverages,Milk 500ml,2,63.11,0.0,126.22,M-Pesa
+TXN00277,2025-04-18,Mombasa,Food & Beverages,Sugar 1kg,6,169.97,0.0,1019.82,Cash
+TXN00278,2025-04-18,Kisumu,Electronics,Phone Charger,2,717.26,0.05,1362.79,M-Pesa
+TXN00279,2025-04-18,Kisumu,Food & Beverages,Rice 2kg,6,353.22,0.02,2076.93,M-Pesa
+TXN00280,2025-04-19,Nakuru,Electronics,Phone Charger,6,692.69,0.0,4156.14,M-Pesa
+TXN00281,2025-04-19,Voi,Personal Care,Bathing Soap,5,90.94,0.0,454.7,M-Pesa
+TXN00282,2025-04-20,Kisumu,Household,Toilet Tissue,4,124.38,0.0,497.52,Card
+TXN00283,2025-04-20,Mombasa,Food & Beverages,Milk 500ml,5,68.61,0.0,343.05,Cash
+TXN00284,2025-04-20,Mombasa,Clothing,T-Shirt,5,772.5,0.1,3476.25,Cash
+TXN00285,2025-04-21,Nakuru,Household,Laundry Detergent,6,234.69,0.0,1408.14,M-Pesa
+TXN00286,2025-04-21,Mombasa,Electronics,Extension Cable,3,1004.4,0.05,2862.54,Cash
+TXN00287,2025-04-21,Voi,Food & Beverages,Cooking Oil 1L,4,336.54,0.05,1278.85,M-Pesa
+TXN00288,2025-04-22,Mombasa,Personal Care,Toothpaste,4,152.87,0.0,611.48,Card
+TXN00289,2025-04-22,Kisumu,Food & Beverages,Rice 2kg,3,399.25,0.0,1197.75,M-Pesa
+TXN00290,2025-04-23,Nairobi,Clothing,T-Shirt,5,768.0,0.0,3840.0,Cash
+TXN00291,2025-04-23,Nairobi,Food & Beverages,Milk 500ml,2,60.15,0.1,108.27,Cash
+TXN00292,2025-04-23,Nairobi,Personal Care,Shampoo,4,243.65,0.0,974.6,M-Pesa
+TXN00293,2025-04-24,Voi,Clothing,Jeans,5,1781.84,0.02,8731.02,Bank Transfer
+TXN00294,2025-04-24,Mombasa,Clothing,School Shirt,6,937.11,0.0,5622.66,M-Pesa
+TXN00295,2025-04-25,Voi,Food & Beverages,Cooking Oil 1L,1,357.75,0.0,357.75,Cash
+TXN00296,2025-04-25,Nairobi,Personal Care,Bathing Soap,5,88.93,0.05,422.42,M-Pesa
+TXN00297,2025-04-25,Mombasa,Personal Care,Toothpaste,3,148.38,0.0,445.14,Cash
+TXN00298,2025-04-26,Mombasa,Food & Beverages,Sugar 1kg,1,164.78,0.05,156.54,Cash
+TXN00299,2025-04-26,Mombasa,Clothing,Jeans,1,1931.41,0.0,1931.41,Cash
+TXN00300,2025-04-27,Nairobi,Clothing,T-Shirt,2,723.64,0.0,1447.28,Cash
+TXN00301,2025-04-27,Nairobi,Personal Care,Bathing Soap,4,80.5,0.02,315.56,Cash
+TXN00302,2025-04-27,Mombasa,Food & Beverages,Milk 500ml,3,65.12,0.0,195.36,M-Pesa
+TXN00303,2025-04-28,Kisumu,Personal Care,Shampoo,2,260.63,0.0,521.26,M-Pesa
+TXN00304,2025-04-28,Nairobi,Household,Laundry Detergent,4,276.4,0.0,1105.6,Cash
+TXN00305,2025-04-28,Nakuru,Personal Care,Bathing Soap,1,86.97,0.0,86.97,M-Pesa
+TXN00306,2025-04-29,Mombasa,Household,Cleaning Brush,6,95.96,0.0,575.76,M-Pesa
+TXN00307,2025-04-29,Voi,Food & Beverages,Milk 500ml,3,69.8,0.02,205.21,M-Pesa
+TXN00308,2025-04-30,Mombasa,Food & Beverages,Maize Flour 2kg,6,171.63,0.02,1009.18,Cash
+TXN00309,2025-04-30,Nairobi,Household,Dishwashing Liquid,5,154.58,0.05,734.25,Cash
+TXN00310,2025-04-30,Mombasa,Electronics,Earphones,6,820.07,0.0,4920.42,M-Pesa
+TXN00311,2025-05-01,Nairobi,Personal Care,Shampoo,6,268.33,0.0,1609.98,Card
+TXN00312,2025-05-01,Mombasa,Clothing,Socks,2,184.63,0.05,350.8,M-Pesa
+TXN00313,2025-05-02,Mombasa,Clothing,Socks,6,198.22,0.05,1129.85,M-Pesa
+TXN00314,2025-05-02,Nairobi,Household,Laundry Detergent,4,255.28,0.02,1000.7,Cash
+TXN00315,2025-05-02,Nakuru,Food & Beverages,Sugar 1kg,2,160.73,0.0,321.46,M-Pesa
+TXN00316,2025-05-03,Mombasa,Food & Beverages,Maize Flour 2kg,5,185.54,0.0,927.7,M-Pesa
+TXN00317,2025-05-03,Nairobi,Personal Care,Shampoo,2,223.92,0.0,447.84,M-Pesa
+TXN00318,2025-05-03,Nairobi,Electronics,Phone Charger,1,676.85,0.0,676.85,M-Pesa
+TXN00319,2025-05-04,Nakuru,Electronics,Extension Cable,6,829.98,0.0,4979.88,M-Pesa
+TXN00320,2025-05-04,Nairobi,Food & Beverages,Rice 2kg,2,378.72,0.02,742.29,Bank Transfer
+TXN00321,2025-05-05,Mombasa,Household,Toilet Tissue,2,121.85,0.0,243.7,M-Pesa
+TXN00322,2025-05-05,Nairobi,Food & Beverages,Sugar 1kg,5,157.03,0.0,785.15,Cash
+TXN00323,2025-05-05,Nairobi,Electronics,Extension Cable,5,956.11,0.0,4780.55,Cash
+TXN00324,2025-05-06,Nairobi,Food & Beverages,Maize Flour 2kg,1,173.65,0.0,173.65,M-Pesa
+TXN00325,2025-05-06,Voi,Electronics,Extension Cable,6,864.24,0.05,4926.17,Card
+TXN00326,2025-05-07,Nakuru,Clothing,School Shirt,1,1018.97,0.1,917.07,Bank Transfer
+TXN00327,2025-05-07,Nairobi,Household,Cleaning Brush,1,103.55,0.02,101.48,M-Pesa
+TXN00328,2025-05-07,Kisumu,Household,Toilet Tissue,1,128.15,0.0,128.15,Card
+TXN00329,2025-05-08,Kisumu,Household,Toilet Tissue,4,117.89,0.1,424.4,M-Pesa
+TXN00330,2025-05-08,Kisumu,Food & Beverages,Cooking Oil 1L,2,324.09,0.05,615.77,M-Pesa
+TXN00331,2025-05-09,Nairobi,Clothing,School Shirt,3,1035.83,0.0,3107.49,Card
+TXN00332,2025-05-09,Voi,Food & Beverages,Maize Flour 2kg,5,201.14,0.0,1005.7,Cash
+TXN00333,2025-05-09,Mombasa,Food & Beverages,Cooking Oil 1L,1,324.82,0.05,308.58,M-Pesa
+TXN00334,2025-05-10,Nakuru,Electronics,Extension Cable,4,979.69,0.0,3918.76,Cash
+TXN00335,2025-05-10,Voi,Food & Beverages,Cooking Oil 1L,6,325.71,0.0,1954.26,Cash
+TXN00336,2025-05-10,Nairobi,Food & Beverages,Sugar 1kg,2,161.15,0.0,322.3,M-Pesa
+TXN00337,2025-05-11,Nairobi,Food & Beverages,Sugar 1kg,1,177.29,0.0,177.29,M-Pesa
+TXN00338,2025-05-11,Kisumu,Food & Beverages,Sugar 1kg,2,171.92,0.0,343.84,M-Pesa
+TXN00339,2025-05-12,Mombasa,Household,Laundry Detergent,4,231.09,0.0,924.36,M-Pesa
+TXN00340,2025-05-12,Nairobi,Food & Beverages,Maize Flour 2kg,5,199.53,0.0,997.65,Cash
+TXN00341,2025-05-12,Nakuru,Food & Beverages,Milk 500ml,5,68.02,0.05,323.09,M-Pesa
+TXN00342,2025-05-13,Nakuru,Household,Cleaning Brush,4,90.19,0.0,360.76,M-Pesa
+TXN00343,2025-05-13,Nakuru,Household,Laundry Detergent,6,246.2,0.0,1477.2,M-Pesa
+TXN00344,2025-05-14,Nairobi,Food & Beverages,Cooking Oil 1L,1,354.91,0.0,354.91,M-Pesa
+TXN00345,2025-05-14,Mombasa,Household,Laundry Detergent,6,255.12,0.1,1377.65,M-Pesa
+TXN00346,2025-05-14,Mombasa,Clothing,T-Shirt,3,683.13,0.05,1946.92,M-Pesa
+TXN00347,2025-05-15,Mombasa,Clothing,T-Shirt,2,686.2,0.0,1372.4,M-Pesa
+TXN00348,2025-05-15,Mombasa,Personal Care,Toothpaste,2,158.24,0.0,316.48,M-Pesa
+TXN00349,2025-05-16,Nairobi,Personal Care,Toothpaste,3,148.84,0.05,424.19,M-Pesa
+TXN00350,2025-05-16,Voi,Clothing,Socks,3,167.0,0.0,501.0,M-Pesa
+TXN00351,2025-05-16,Nairobi,Personal Care,Toothpaste,1,162.21,0.05,154.1,Cash
+TXN00352,2025-05-17,Nairobi,Personal Care,Body Lotion,6,276.73,0.0,1660.38,M-Pesa
+TXN00353,2025-05-17,Mombasa,Food & Beverages,Sugar 1kg,4,156.88,0.05,596.14,M-Pesa
+TXN00354,2025-05-17,Mombasa,Food & Beverages,Milk 500ml,2,63.36,0.0,126.72,M-Pesa
+TXN00355,2025-05-18,Voi,Food & Beverages,Sugar 1kg,3,167.93,0.0,503.79,M-Pesa
+TXN00356,2025-05-18,Nairobi,Food & Beverages,Cooking Oil 1L,5,357.81,0.05,1699.6,M-Pesa
+TXN00357,2025-05-19,Nakuru,Food & Beverages,Maize Flour 2kg,5,193.13,0.05,917.37,M-Pesa
+TXN00358,2025-05-19,Voi,Electronics,Extension Cable,5,883.52,0.05,4196.72,Bank Transfer
+TXN00359,2025-05-19,Kisumu,Electronics,Phone Charger,1,683.31,0.0,683.31,Cash
+TXN00360,2025-05-20,Nairobi,Personal Care,Body Lotion,6,263.08,0.0,1578.48,M-Pesa
+TXN00361,2025-05-20,Nakuru,Household,Dishwashing Liquid,2,159.77,0.0,319.54,M-Pesa
+TXN00362,2025-05-21,Nairobi,Clothing,Jeans,3,1774.01,0.0,5322.03,M-Pesa
+TXN00363,2025-05-21,Nairobi,Household,Laundry Detergent,1,247.6,0.02,242.65,Cash
+TXN00364,2025-05-21,Kisumu,Food & Beverages,Milk 500ml,6,70.0,0.1,378.0,M-Pesa
+TXN00365,2025-05-22,Mombasa,Household,Toilet Tissue,2,130.04,0.02,254.88,Card
+TXN00366,2025-05-22,Nairobi,Food & Beverages,Cooking Oil 1L,4,340.55,0.0,1362.2,Cash
+TXN00367,2025-05-23,Voi,Food & Beverages,Sugar 1kg,4,165.19,0.02,647.54,Card
+TXN00368,2025-05-23,Nairobi,Clothing,Socks,2,177.24,0.02,347.39,M-Pesa
+TXN00369,2025-05-23,Nakuru,Food & Beverages,Milk 500ml,1,72.8,0.0,72.8,M-Pesa
+TXN00370,2025-05-24,Nakuru,Clothing,Jeans,1,1697.05,0.05,1612.2,M-Pesa
+TXN00371,2025-05-24,Nakuru,Food & Beverages,Milk 500ml,3,65.21,0.0,195.63,M-Pesa
+TXN00372,2025-05-24,Mombasa,Personal Care,Body Lotion,1,259.77,0.02,254.57,Cash
+TXN00373,2025-05-25,Voi,Food & Beverages,Milk 500ml,6,69.53,0.05,396.32,M-Pesa
+TXN00374,2025-05-25,Mombasa,Food & Beverages,Rice 2kg,4,352.57,0.0,1410.28,M-Pesa
+TXN00375,2025-05-26,Mombasa,Household,Laundry Detergent,2,243.09,0.02,476.46,M-Pesa
+TXN00376,2025-05-26,Nakuru,Household,Cleaning Brush,5,94.6,0.02,463.54,M-Pesa
+TXN00377,2025-05-26,Nairobi,Clothing,Jeans,5,1677.14,0.0,8385.7,Bank Transfer
+TXN00378,2025-05-27,Kisumu,Household,Laundry Detergent,1,258.1,0.0,258.1,M-Pesa
+TXN00379,2025-05-27,Kisumu,Personal Care,Shampoo,6,250.99,0.02,1475.82,Card
+TXN00380,2025-05-28,Nakuru,Clothing,T-Shirt,1,721.87,0.0,721.87,Cash
+TXN00381,2025-05-28,Mombasa,Household,Laundry Detergent,2,246.95,0.02,484.02,M-Pesa
+TXN00382,2025-05-28,Nakuru,Clothing,School Shirt,5,911.96,0.0,4559.8,Cash
+TXN00383,2025-05-29,Kisumu,Personal Care,Bathing Soap,2,83.29,0.0,166.58,M-Pesa
+TXN00384,2025-05-29,Nairobi,Food & Beverages,Rice 2kg,5,399.52,0.05,1897.72,M-Pesa
+TXN00385,2025-05-29,Nairobi,Household,Laundry Detergent,2,256.09,0.0,512.18,Card
+TXN00386,2025-05-30,Mombasa,Clothing,Jeans,1,1794.49,0.0,1794.49,M-Pesa
+TXN00387,2025-05-30,Voi,Food & Beverages,Maize Flour 2kg,5,183.47,0.05,871.48,M-Pesa
+TXN00388,2025-05-31,Mombasa,Household,Toilet Tissue,1,116.71,0.1,105.04,M-Pesa
+TXN00389,2025-05-31,Kisumu,Household,Dishwashing Liquid,3,165.77,0.0,497.31,M-Pesa
+TXN00390,2025-05-31,Nairobi,Household,Laundry Detergent,5,273.41,0.0,1367.05,M-Pesa
+TXN00391,2025-06-01,Kisumu,Food & Beverages,Milk 500ml,1,69.26,0.0,69.26,M-Pesa
+TXN00392,2025-06-01,Voi,Clothing,School Shirt,6,890.9,0.0,5345.4,Card
+TXN00393,2025-06-02,Nairobi,Food & Beverages,Sugar 1kg,4,170.89,0.05,649.38,M-Pesa
+TXN00394,2025-06-02,Nairobi,Clothing,Socks,1,195.51,0.0,195.51,Card
+TXN00395,2025-06-02,Mombasa,Personal Care,Shampoo,5,233.44,0.0,1167.2,M-Pesa
+TXN00396,2025-06-03,Mombasa,Household,Dishwashing Liquid,2,156.98,0.0,313.96,M-Pesa
+TXN00397,2025-06-03,Kisumu,Clothing,T-Shirt,4,662.73,0.02,2597.9,M-Pesa
+TXN00398,2025-06-04,Nakuru,Food & Beverages,Sugar 1kg,1,158.01,0.05,150.11,M-Pesa
+TXN00399,2025-06-04,Mombasa,Personal Care,Bathing Soap,1,88.27,0.05,83.86,M-Pesa
+TXN00400,2025-06-04,Voi,Personal Care,Bathing Soap,6,82.58,0.0,495.48,M-Pesa
+TXN00401,2025-06-05,Kisumu,Personal Care,Bathing Soap,5,91.0,0.05,432.25,M-Pesa
+TXN00402,2025-06-05,Nairobi,Household,Toilet Tissue,2,118.31,0.05,224.79,Bank Transfer
+TXN00403,2025-06-05,Mombasa,Household,Laundry Detergent,4,254.36,0.0,1017.44,M-Pesa
+TXN00404,2025-06-06,Kisumu,Food & Beverages,Rice 2kg,6,340.12,0.0,2040.72,M-Pesa
+TXN00405,2025-06-06,Nairobi,Clothing,Jeans,5,1680.7,0.02,8235.43,Cash
+TXN00406,2025-06-07,Nairobi,Electronics,LED Bulb,5,228.19,0.0,1140.95,Bank Transfer
+TXN00407,2025-06-07,Nakuru,Personal Care,Bathing Soap,4,85.63,0.05,325.39,M-Pesa
+TXN00408,2025-06-07,Voi,Food & Beverages,Milk 500ml,4,66.06,0.02,258.96,M-Pesa
+TXN00409,2025-06-08,Nairobi,Personal Care,Shampoo,4,252.35,0.02,989.21,Cash
+TXN00410,2025-06-08,Mombasa,Personal Care,Shampoo,4,249.9,0.0,999.6,M-Pesa
+TXN00411,2025-06-09,Mombasa,Clothing,School Shirt,5,891.18,0.02,4366.78,Cash
+TXN00412,2025-06-09,Nairobi,Electronics,Earphones,4,882.53,0.0,3530.12,Card
+TXN00413,2025-06-09,Voi,Personal Care,Toothpaste,4,149.05,0.0,596.2,M-Pesa
+TXN00414,2025-06-10,Voi,Food & Beverages,Rice 2kg,6,367.57,0.0,2205.42,M-Pesa
+TXN00415,2025-06-10,Voi,Electronics,LED Bulb,3,236.39,0.05,673.71,Cash
+TXN00416,2025-06-11,Nakuru,Clothing,T-Shirt,3,651.13,0.05,1855.72,M-Pesa
+TXN00417,2025-06-11,Voi,Household,Toilet Tissue,2,130.07,0.0,260.14,Cash
+TXN00418,2025-06-11,Nakuru,Clothing,Socks,5,175.58,0.0,877.9,Card
+TXN00419,2025-06-12,Voi,Household,Cleaning Brush,4,96.19,0.0,384.76,M-Pesa
+TXN00420,2025-06-12,Nairobi,Food & Beverages,Cooking Oil 1L,6,303.73,0.0,1822.38,M-Pesa
+TXN00421,2025-06-12,Nakuru,Food & Beverages,Cooking Oil 1L,4,317.96,0.02,1246.4,M-Pesa
+TXN00422,2025-06-13,Nairobi,Clothing,T-Shirt,6,760.07,0.02,4469.21,Cash
+TXN00423,2025-06-13,Kisumu,Personal Care,Body Lotion,1,311.25,0.02,305.02,M-Pesa
+TXN00424,2025-06-14,Mombasa,Food & Beverages,Rice 2kg,4,367.72,0.0,1470.88,M-Pesa
+TXN00425,2025-06-14,Mombasa,Household,Cleaning Brush,3,105.83,0.0,317.49,M-Pesa
+TXN00426,2025-06-14,Mombasa,Household,Laundry Detergent,3,262.19,0.1,707.91,Cash
+TXN00427,2025-06-15,Nairobi,Food & Beverages,Cooking Oil 1L,2,324.08,0.0,648.16,Cash
+TXN00428,2025-06-15,Voi,Personal Care,Bathing Soap,4,88.47,0.0,353.88,M-Pesa
+TXN00429,2025-06-16,Kisumu,Personal Care,Bathing Soap,6,78.47,0.02,461.4,Cash
+TXN00430,2025-06-16,Voi,Household,Laundry Detergent,4,264.84,0.05,1006.39,Card
+TXN00431,2025-06-16,Voi,Food & Beverages,Cooking Oil 1L,6,299.31,0.0,1795.86,M-Pesa
+TXN00432,2025-06-17,Kisumu,Food & Beverages,Cooking Oil 1L,1,323.27,0.0,323.27,Card
+TXN00433,2025-06-17,Voi,Personal Care,Shampoo,1,234.98,0.05,223.23,M-Pesa
+TXN00434,2025-06-18,Nairobi,Clothing,School Shirt,6,952.13,0.02,5598.52,Cash
+TXN00435,2025-06-18,Nairobi,Food & Beverages,Maize Flour 2kg,1,187.71,0.0,187.71,M-Pesa
+TXN00436,2025-06-18,Mombasa,Clothing,Jeans,5,1833.42,0.05,8708.75,M-Pesa
+TXN00437,2025-06-19,Nakuru,Food & Beverages,Cooking Oil 1L,6,347.08,0.05,1978.36,Bank Transfer
+TXN00438,2025-06-19,Nairobi,Food & Beverages,Sugar 1kg,6,175.82,0.0,1054.92,M-Pesa
+TXN00439,2025-06-19,Nakuru,Food & Beverages,Milk 500ml,2,60.87,0.0,121.74,Cash
+TXN00440,2025-06-20,Kisumu,Household,Laundry Detergent,3,253.22,0.0,759.66,M-Pesa
+TXN00441,2025-06-20,Mombasa,Personal Care,Shampoo,5,248.39,0.05,1179.85,Card
+TXN00442,2025-06-21,Nakuru,Personal Care,Shampoo,5,252.7,0.05,1200.33,M-Pesa
+TXN00443,2025-06-21,Mombasa,Electronics,Earphones,5,858.99,0.05,4080.2,M-Pesa
+TXN00444,2025-06-21,Mombasa,Food & Beverages,Milk 500ml,2,70.73,0.0,141.46,M-Pesa
+TXN00445,2025-06-22,Nairobi,Household,Toilet Tissue,5,131.88,0.0,659.4,M-Pesa
+TXN00446,2025-06-22,Nairobi,Personal Care,Body Lotion,3,279.92,0.0,839.76,M-Pesa
+TXN00447,2025-06-23,Kisumu,Household,Cleaning Brush,5,101.57,0.0,507.85,Card
+TXN00448,2025-06-23,Mombasa,Food & Beverages,Maize Flour 2kg,4,175.87,0.02,689.41,Cash
+TXN00449,2025-06-23,Nakuru,Food & Beverages,Sugar 1kg,4,188.65,0.0,754.6,Bank Transfer
+TXN00450,2025-06-24,Mombasa,Clothing,T-Shirt,1,758.75,0.0,758.75,Card
+TXN00451,2025-06-24,Nairobi,Personal Care,Body Lotion,4,279.32,0.05,1061.42,M-Pesa
+TXN00452,2025-06-24,Nakuru,Clothing,Socks,2,171.73,0.02,336.59,M-Pesa
+TXN00453,2025-06-25,Nairobi,Food & Beverages,Rice 2kg,1,393.16,0.0,393.16,Bank Transfer
+TXN00454,2025-06-25,Mombasa,Food & Beverages,Sugar 1kg,4,173.82,0.05,660.52,M-Pesa
+TXN00455,2025-06-26,Mombasa,Food & Beverages,Cooking Oil 1L,5,344.62,0.0,1723.1,Card
+TXN00456,2025-06-26,Mombasa,Food & Beverages,Milk 500ml,2,67.02,0.0,134.04,M-Pesa
+TXN00457,2025-06-26,Voi,Food & Beverages,Maize Flour 2kg,4,191.04,0.02,748.88,Card
+TXN00458,2025-06-27,Mombasa,Food & Beverages,Cooking Oil 1L,5,317.48,0.05,1508.03,M-Pesa
+TXN00459,2025-06-27,Kisumu,Household,Cleaning Brush,1,91.68,0.02,89.85,M-Pesa
+TXN00460,2025-06-28,Nairobi,Clothing,Socks,5,196.91,0.02,964.86,M-Pesa
+TXN00461,2025-06-28,Voi,Personal Care,Shampoo,6,225.63,0.0,1353.78,Card
+TXN00462,2025-06-28,Mombasa,Household,Laundry Detergent,5,272.06,0.1,1224.27,Cash
+TXN00463,2025-06-29,Nairobi,Clothing,T-Shirt,1,749.57,0.0,749.57,M-Pesa
+TXN00464,2025-06-29,Nairobi,Food & Beverages,Sugar 1kg,1,160.38,0.0,160.38,M-Pesa
+TXN00465,2025-06-30,Nakuru,Food & Beverages,Milk 500ml,5,68.73,0.0,343.65,M-Pesa
+TXN00466,2025-06-30,Kisumu,Electronics,Extension Cable,1,961.17,0.1,865.05,M-Pesa
+TXN00467,2025-06-30,Nakuru,Personal Care,Shampoo,3,253.42,0.05,722.25,M-Pesa
+TXN00468,2025-07-01,Mombasa,Food & Beverages,Sugar 1kg,4,160.45,0.0,641.8,Cash
+TXN00469,2025-07-01,Nairobi,Food & Beverages,Rice 2kg,1,334.44,0.05,317.72,M-Pesa
+TXN00470,2025-07-01,Nairobi,Food & Beverages,Sugar 1kg,4,166.01,0.02,650.76,Card
+TXN00471,2025-07-02,Nakuru,Food & Beverages,Milk 500ml,5,60.5,0.1,272.25,Cash
+TXN00472,2025-07-02,Mombasa,Household,Laundry Detergent,2,270.63,0.02,530.43,M-Pesa
+TXN00473,2025-07-03,Nairobi,Household,Laundry Detergent,5,264.19,0.02,1294.53,M-Pesa
+TXN00474,2025-07-03,Nairobi,Food & Beverages,Milk 500ml,1,70.03,0.0,70.03,M-Pesa
+TXN00475,2025-07-03,Kisumu,Food & Beverages,Cooking Oil 1L,4,309.28,0.0,1237.12,M-Pesa
+TXN00476,2025-07-04,Kisumu,Household,Dishwashing Liquid,3,173.28,0.0,519.84,Card
+TXN00477,2025-07-04,Nairobi,Personal Care,Shampoo,3,256.69,0.0,770.07,M-Pesa
+TXN00478,2025-07-05,Nairobi,Food & Beverages,Sugar 1kg,1,170.5,0.0,170.5,M-Pesa
+TXN00479,2025-07-05,Voi,Clothing,T-Shirt,1,731.0,0.0,731.0,M-Pesa
+TXN00480,2025-07-05,Nairobi,Food & Beverages,Rice 2kg,2,350.97,0.0,701.94,M-Pesa
+TXN00481,2025-07-06,Nairobi,Food & Beverages,Maize Flour 2kg,1,185.39,0.0,185.39,M-Pesa
+TXN00482,2025-07-06,Voi,Food & Beverages,Sugar 1kg,6,160.08,0.0,960.48,Bank Transfer
+TXN00483,2025-07-07,Nakuru,Personal Care,Body Lotion,4,312.86,0.0,1251.44,M-Pesa
+TXN00484,2025-07-07,Voi,Personal Care,Body Lotion,3,279.1,0.05,795.44,Bank Transfer
+TXN00485,2025-07-07,Nakuru,Food & Beverages,Milk 500ml,4,72.38,0.0,289.52,M-Pesa
+TXN00486,2025-07-08,Nairobi,Personal Care,Shampoo,1,246.4,0.02,241.47,M-Pesa
+TXN00487,2025-07-08,Nakuru,Food & Beverages,Cooking Oil 1L,6,296.61,0.02,1744.07,M-Pesa
+TXN00488,2025-07-08,Nairobi,Food & Beverages,Maize Flour 2kg,5,167.76,0.02,822.02,Cash
+TXN00489,2025-07-09,Nairobi,Food & Beverages,Cooking Oil 1L,5,332.43,0.0,1662.15,Card
+TXN00490,2025-07-09,Mombasa,Personal Care,Shampoo,3,236.24,0.0,708.72,M-Pesa
+TXN00491,2025-07-10,Mombasa,Clothing,Jeans,2,1949.36,0.0,3898.72,M-Pesa
+TXN00492,2025-07-10,Voi,Food & Beverages,Sugar 1kg,5,188.96,0.05,897.56,Cash
+TXN00493,2025-07-10,Voi,Food & Beverages,Sugar 1kg,6,174.01,0.0,1044.06,M-Pesa
+TXN00494,2025-07-11,Voi,Food & Beverages,Milk 500ml,6,70.16,0.1,378.86,Cash
+TXN00495,2025-07-11,Nairobi,Food & Beverages,Rice 2kg,4,354.27,0.0,1417.08,M-Pesa
+TXN00496,2025-07-12,Nairobi,Household,Laundry Detergent,4,236.41,0.05,898.36,Cash
+TXN00497,2025-07-12,Nairobi,Personal Care,Body Lotion,5,297.7,0.05,1414.08,M-Pesa
+TXN00498,2025-07-12,Voi,Food & Beverages,Milk 500ml,4,60.66,0.0,242.64,M-Pesa
+TXN00499,2025-07-13,Mombasa,Food & Beverages,Cooking Oil 1L,4,345.02,0.05,1311.08,M-Pesa
+TXN00500,2025-07-13,Nakuru,Household,Laundry Detergent,3,262.76,0.0,788.28,M-Pesa
+TXN00501,2025-07-13,Voi,Electronics,Extension Cable,4,872.07,0.02,3418.51,Cash
+TXN00502,2025-07-14,Mombasa,Personal Care,Body Lotion,1,262.05,0.05,248.95,Card
+TXN00503,2025-07-14,Nakuru,Electronics,Earphones,5,829.36,0.02,4063.86,M-Pesa
+TXN00504,2025-07-15,Nairobi,Food & Beverages,Sugar 1kg,2,169.77,0.02,332.75,M-Pesa
+TXN00505,2025-07-15,Nairobi,Food & Beverages,Sugar 1kg,1,165.48,0.05,157.21,M-Pesa
+TXN00506,2025-07-15,Nakuru,Electronics,Earphones,1,825.16,0.0,825.16,Cash
+TXN00507,2025-07-16,Mombasa,Personal Care,Shampoo,1,229.65,0.02,225.06,Card
+TXN00508,2025-07-16,Nairobi,Electronics,Earphones,3,909.42,0.1,2455.43,Cash
+TXN00509,2025-07-17,Nairobi,Clothing,Jeans,2,1975.16,0.0,3950.32,Cash
+TXN00510,2025-07-17,Mombasa,Personal Care,Shampoo,3,250.43,0.0,751.29,M-Pesa
+TXN00511,2025-07-17,Mombasa,Personal Care,Shampoo,3,232.53,0.05,662.71,M-Pesa
+TXN00512,2025-07-18,Voi,Household,Toilet Tissue,2,127.96,0.0,255.92,Bank Transfer
+TXN00513,2025-07-18,Mombasa,Electronics,Extension Cable,5,984.44,0.05,4676.09,Cash
+TXN00514,2025-07-19,Nairobi,Personal Care,Shampoo,2,231.45,0.0,462.9,Cash
+TXN00515,2025-07-19,Nairobi,Electronics,Extension Cable,2,864.95,0.0,1729.9,Card
+TXN00516,2025-07-19,Nairobi,Clothing,T-Shirt,6,763.04,0.1,4120.42,M-Pesa
+TXN00517,2025-07-20,Nakuru,Food & Beverages,Cooking Oil 1L,3,310.89,0.0,932.67,M-Pesa
+TXN00518,2025-07-20,Mombasa,Clothing,School Shirt,5,995.78,0.02,4879.32,Cash
+TXN00519,2025-07-20,Nairobi,Food & Beverages,Maize Flour 2kg,6,176.46,0.0,1058.76,Cash
+TXN00520,2025-07-21,Mombasa,Household,Dishwashing Liquid,4,152.3,0.02,597.02,M-Pesa
+TXN00521,2025-07-21,Mombasa,Food & Beverages,Rice 2kg,2,355.05,0.0,710.1,M-Pesa
+TXN00522,2025-07-22,Nairobi,Household,Dishwashing Liquid,1,169.24,0.05,160.78,Card
+TXN00523,2025-07-22,Kisumu,Food & Beverages,Milk 500ml,1,69.18,0.05,65.72,M-Pesa
+TXN00524,2025-07-22,Nakuru,Electronics,Phone Charger,3,637.43,0.0,1912.29,M-Pesa
+TXN00525,2025-07-23,Nakuru,Electronics,Earphones,4,906.96,0.02,3555.28,M-Pesa
+TXN00526,2025-07-23,Mombasa,Food & Beverages,Maize Flour 2kg,4,178.34,0.0,713.36,M-Pesa
+TXN00527,2025-07-24,Nakuru,Food & Beverages,Rice 2kg,1,397.15,0.0,397.15,Bank Transfer
+TXN00528,2025-07-24,Voi,Food & Beverages,Maize Flour 2kg,5,187.23,0.02,917.43,M-Pesa
+TXN00529,2025-07-24,Nairobi,Food & Beverages,Rice 2kg,4,402.23,0.02,1576.74,Bank Transfer
+TXN00530,2025-07-25,Voi,Personal Care,Toothpaste,1,164.01,0.0,164.01,M-Pesa
+TXN00531,2025-07-25,Voi,Clothing,Jeans,2,1832.94,0.0,3665.88,M-Pesa
+TXN00532,2025-07-26,Mombasa,Personal Care,Bathing Soap,6,80.64,0.0,483.84,M-Pesa
+TXN00533,2025-07-26,Nairobi,Household,Dishwashing Liquid,5,167.93,0.0,839.65,M-Pesa
+TXN00534,2025-07-26,Nakuru,Food & Beverages,Sugar 1kg,6,182.29,0.05,1039.05,Cash
+TXN00535,2025-07-27,Voi,Clothing,Jeans,3,1657.3,0.0,4971.9,M-Pesa
+TXN00536,2025-07-27,Voi,Food & Beverages,Maize Flour 2kg,5,194.06,0.02,950.89,Cash
+TXN00537,2025-07-27,Mombasa,Food & Beverages,Milk 500ml,1,63.45,0.0,63.45,Cash
+TXN00538,2025-07-28,Nairobi,Electronics,Earphones,5,805.63,0.05,3826.74,M-Pesa
+TXN00539,2025-07-28,Nairobi,Personal Care,Toothpaste,3,151.18,0.0,453.54,M-Pesa
+TXN00540,2025-07-29,Mombasa,Food & Beverages,Maize Flour 2kg,1,199.95,0.0,199.95,M-Pesa
+TXN00541,2025-07-29,Voi,Clothing,Jeans,4,1986.9,0.0,7947.6,M-Pesa
+TXN00542,2025-07-29,Nakuru,Food & Beverages,Cooking Oil 1L,5,350.68,0.0,1753.4,M-Pesa
+TXN00543,2025-07-30,Voi,Food & Beverages,Rice 2kg,3,333.89,0.05,951.59,M-Pesa
+TXN00544,2025-07-30,Voi,Household,Laundry Detergent,1,233.97,0.02,229.29,M-Pesa
+TXN00545,2025-07-31,Nakuru,Food & Beverages,Maize Flour 2kg,2,172.4,0.05,327.56,M-Pesa
+TXN00546,2025-07-31,Nairobi,Clothing,Socks,4,188.7,0.02,739.7,Cash
+TXN00547,2025-07-31,Nairobi,Household,Dishwashing Liquid,4,157.56,0.0,630.24,M-Pesa
+TXN00548,2025-08-01,Nairobi,Food & Beverages,Maize Flour 2kg,1,172.47,0.02,169.02,M-Pesa
+TXN00549,2025-08-01,Nairobi,Food & Beverages,Maize Flour 2kg,3,178.3,0.02,524.2,M-Pesa
+TXN00550,2025-08-02,Nairobi,Household,Laundry Detergent,6,267.81,0.0,1606.86,M-Pesa
+TXN00551,2025-08-02,Nairobi,Clothing,Socks,2,174.81,0.1,314.66,M-Pesa
+TXN00552,2025-08-02,Nakuru,Food & Beverages,Cooking Oil 1L,1,332.78,0.0,332.78,Card
+TXN00553,2025-08-03,Kisumu,Household,Cleaning Brush,4,92.95,0.0,371.8,M-Pesa
+TXN00554,2025-08-03,Nairobi,Food & Beverages,Milk 500ml,2,59.96,0.0,119.92,Cash
+TXN00555,2025-08-03,Nairobi,Personal Care,Bathing Soap,6,85.11,0.05,485.13,M-Pesa
+TXN00556,2025-08-04,Mombasa,Clothing,Socks,2,166.54,0.0,333.08,M-Pesa
+TXN00557,2025-08-04,Mombasa,Household,Toilet Tissue,6,117.42,0.0,704.52,Cash
+TXN00558,2025-08-05,Kisumu,Food & Beverages,Maize Flour 2kg,1,183.71,0.02,180.04,Cash
+TXN00559,2025-08-05,Voi,Electronics,Earphones,3,787.59,0.0,2362.77,M-Pesa
+TXN00560,2025-08-05,Nairobi,Household,Dishwashing Liquid,3,165.14,0.0,495.42,Cash
+TXN00561,2025-08-06,Mombasa,Food & Beverages,Maize Flour 2kg,3,186.67,0.02,548.81,M-Pesa
+TXN00562,2025-08-06,Nakuru,Personal Care,Toothpaste,4,142.05,0.0,568.2,M-Pesa
+TXN00563,2025-08-07,Voi,Clothing,T-Shirt,1,715.01,0.0,715.01,Card
+TXN00564,2025-08-07,Nakuru,Household,Dishwashing Liquid,6,156.38,0.05,891.37,M-Pesa
+TXN00565,2025-08-07,Nairobi,Food & Beverages,Sugar 1kg,5,175.07,0.05,831.58,M-Pesa
+TXN00566,2025-08-08,Kisumu,Food & Beverages,Cooking Oil 1L,5,356.74,0.0,1783.7,Card
+TXN00567,2025-08-08,Voi,Food & Beverages,Milk 500ml,1,68.8,0.02,67.42,Card
+TXN00568,2025-08-08,Nairobi,Household,Dishwashing Liquid,6,175.3,0.05,999.21,M-Pesa
+TXN00569,2025-08-09,Nairobi,Household,Toilet Tissue,1,126.21,0.0,126.21,M-Pesa
+TXN00570,2025-08-09,Voi,Food & Beverages,Milk 500ml,2,67.86,0.05,128.93,Card
+TXN00571,2025-08-10,Voi,Clothing,Socks,3,189.32,0.0,567.96,M-Pesa
+TXN00572,2025-08-10,Nairobi,Food & Beverages,Rice 2kg,6,397.75,0.05,2267.17,M-Pesa
+TXN00573,2025-08-10,Mombasa,Clothing,Socks,2,168.33,0.02,329.93,M-Pesa
+TXN00574,2025-08-11,Voi,Food & Beverages,Sugar 1kg,4,165.38,0.0,661.52,M-Pesa
+TXN00575,2025-08-11,Mombasa,Clothing,T-Shirt,3,739.07,0.05,2106.35,Cash
+TXN00576,2025-08-12,Nakuru,Personal Care,Shampoo,4,220.85,0.0,883.4,Cash
+TXN00577,2025-08-12,Nairobi,Clothing,T-Shirt,6,646.86,0.05,3687.1,Cash
+TXN00578,2025-08-12,Nairobi,Food & Beverages,Cooking Oil 1L,2,342.48,0.05,650.71,M-Pesa
+TXN00579,2025-08-13,Nairobi,Food & Beverages,Milk 500ml,6,65.51,0.0,393.06,M-Pesa
+TXN00580,2025-08-13,Nakuru,Household,Toilet Tissue,3,130.24,0.05,371.18,M-Pesa
+TXN00581,2025-08-14,Nairobi,Household,Dishwashing Liquid,5,174.03,0.02,852.75,Cash
+TXN00582,2025-08-14,Nairobi,Personal Care,Toothpaste,5,144.26,0.0,721.3,M-Pesa
+TXN00583,2025-08-14,Nairobi,Clothing,School Shirt,4,898.54,0.05,3414.45,Cash
+TXN00584,2025-08-15,Voi,Household,Dishwashing Liquid,6,160.45,0.02,943.45,Cash
+TXN00585,2025-08-15,Nairobi,Personal Care,Bathing Soap,4,86.64,0.05,329.23,M-Pesa
+TXN00586,2025-08-15,Nakuru,Clothing,School Shirt,5,1061.71,0.1,4777.7,Cash
+TXN00587,2025-08-16,Nairobi,Personal Care,Shampoo,2,246.88,0.05,469.07,Card
+TXN00588,2025-08-16,Voi,Food & Beverages,Sugar 1kg,3,173.6,0.0,520.8,M-Pesa
+TXN00589,2025-08-17,Nairobi,Electronics,LED Bulb,3,204.54,0.0,613.62,M-Pesa
+TXN00590,2025-08-17,Voi,Personal Care,Toothpaste,5,144.85,0.02,709.76,M-Pesa
+TXN00591,2025-08-17,Mombasa,Clothing,School Shirt,4,1042.32,0.0,4169.28,M-Pesa
+TXN00592,2025-08-18,Nakuru,Household,Cleaning Brush,6,89.57,0.05,510.55,M-Pesa
+TXN00593,2025-08-18,Nairobi,Food & Beverages,Maize Flour 2kg,4,176.13,0.05,669.29,Card
+TXN00594,2025-08-19,Nakuru,Personal Care,Toothpaste,4,159.33,0.0,637.32,M-Pesa
+TXN00595,2025-08-19,Kisumu,Clothing,Socks,5,196.59,0.0,982.95,M-Pesa
+TXN00596,2025-08-19,Mombasa,Electronics,LED Bulb,1,215.91,0.0,215.91,M-Pesa
+TXN00597,2025-08-20,Kisumu,Electronics,Earphones,2,908.7,0.0,1817.4,Cash
+TXN00598,2025-08-20,Mombasa,Household,Toilet Tissue,5,132.36,0.05,628.71,M-Pesa
+TXN00599,2025-08-21,Kisumu,Electronics,Earphones,2,918.66,0.0,1837.32,M-Pesa
+TXN00600,2025-08-21,Nakuru,Food & Beverages,Sugar 1kg,6,185.96,0.05,1059.97,M-Pesa
+TXN00601,2025-08-21,Nakuru,Food & Beverages,Cooking Oil 1L,1,326.48,0.0,326.48,M-Pesa
+TXN00602,2025-08-22,Nairobi,Food & Beverages,Cooking Oil 1L,2,307.13,0.0,614.26,M-Pesa
+TXN00603,2025-08-22,Mombasa,Personal Care,Bathing Soap,6,88.44,0.02,520.03,M-Pesa
+TXN00604,2025-08-22,Nairobi,Food & Beverages,Cooking Oil 1L,6,334.2,0.0,2005.2,Card
+TXN00605,2025-08-23,Nairobi,Personal Care,Toothpaste,4,164.55,0.02,645.04,M-Pesa
+TXN00606,2025-08-23,Nairobi,Food & Beverages,Milk 500ml,6,67.59,0.0,405.54,M-Pesa
+TXN00607,2025-08-24,Mombasa,Electronics,Phone Charger,2,702.59,0.0,1405.18,M-Pesa
+TXN00608,2025-08-24,Mombasa,Electronics,Extension Cable,2,837.32,0.05,1590.91,M-Pesa
+TXN00609,2025-08-24,Mombasa,Food & Beverages,Sugar 1kg,6,166.51,0.0,999.06,M-Pesa
+TXN00610,2025-08-25,Nakuru,Food & Beverages,Rice 2kg,1,342.61,0.0,342.61,M-Pesa
+TXN00611,2025-08-25,Mombasa,Food & Beverages,Rice 2kg,6,395.28,0.02,2324.25,M-Pesa
+TXN00612,2025-08-26,Mombasa,Food & Beverages,Cooking Oil 1L,1,318.72,0.02,312.35,Cash
+TXN00613,2025-08-26,Mombasa,Food & Beverages,Maize Flour 2kg,3,194.06,0.05,553.07,M-Pesa
+TXN00614,2025-08-26,Nairobi,Food & Beverages,Rice 2kg,1,384.33,0.0,384.33,M-Pesa
+TXN00615,2025-08-27,Nairobi,Food & Beverages,Milk 500ml,1,64.32,0.1,57.89,M-Pesa
+TXN00616,2025-08-27,Kisumu,Food & Beverages,Cooking Oil 1L,4,300.3,0.0,1201.2,M-Pesa
+TXN00617,2025-08-28,Nakuru,Food & Beverages,Sugar 1kg,1,157.24,0.0,157.24,M-Pesa
+TXN00618,2025-08-28,Mombasa,Household,Cleaning Brush,5,88.56,0.0,442.8,Cash
+TXN00619,2025-08-28,Nakuru,Household,Cleaning Brush,5,103.88,0.05,493.43,Cash
+TXN00620,2025-08-29,Nakuru,Clothing,Jeans,5,1918.9,0.05,9114.77,M-Pesa
+TXN00621,2025-08-29,Kisumu,Personal Care,Body Lotion,4,305.26,0.0,1221.04,Cash
+TXN00622,2025-08-29,Nakuru,Clothing,School Shirt,2,1008.83,0.05,1916.78,Card
+TXN00623,2025-08-30,Mombasa,Household,Toilet Tissue,4,114.41,0.1,411.88,Cash
+TXN00624,2025-08-30,Nakuru,Electronics,LED Bulb,3,211.69,0.0,635.07,M-Pesa
+TXN00625,2025-08-31,Mombasa,Food & Beverages,Maize Flour 2kg,5,174.61,0.05,829.4,M-Pesa
+TXN00626,2025-08-31,Nairobi,Food & Beverages,Milk 500ml,4,65.66,0.05,249.51,M-Pesa
+TXN00627,2025-08-31,Nakuru,Food & Beverages,Cooking Oil 1L,2,353.78,0.0,707.56,M-Pesa
+TXN00628,2025-09-01,Nairobi,Food & Beverages,Cooking Oil 1L,2,298.14,0.05,566.47,M-Pesa
+TXN00629,2025-09-01,Nairobi,Personal Care,Toothpaste,4,166.2,0.1,598.32,Cash
+TXN00630,2025-09-02,Kisumu,Electronics,Earphones,3,901.76,0.0,2705.28,Bank Transfer
+TXN00631,2025-09-02,Nairobi,Food & Beverages,Sugar 1kg,6,188.12,0.0,1128.72,Card
+TXN00632,2025-09-02,Mombasa,Clothing,School Shirt,1,940.31,0.02,921.5,M-Pesa
+TXN00633,2025-09-03,Nairobi,Food & Beverages,Rice 2kg,1,371.69,0.02,364.26,Cash
+TXN00634,2025-09-03,Mombasa,Household,Laundry Detergent,2,230.78,0.0,461.56,M-Pesa
+TXN00635,2025-09-03,Nakuru,Food & Beverages,Maize Flour 2kg,1,189.58,0.02,185.79,Cash
+TXN00636,2025-09-04,Nairobi,Household,Cleaning Brush,1,98.12,0.0,98.12,M-Pesa
+TXN00637,2025-09-04,Kisumu,Household,Laundry Detergent,2,264.29,0.05,502.15,Cash
+TXN00638,2025-09-05,Mombasa,Household,Toilet Tissue,1,127.75,0.0,127.75,M-Pesa
+TXN00639,2025-09-05,Nairobi,Clothing,School Shirt,4,964.42,0.02,3780.53,M-Pesa
+TXN00640,2025-09-05,Kisumu,Food & Beverages,Maize Flour 2kg,3,190.28,0.0,570.84,M-Pesa
+TXN00641,2025-09-06,Nakuru,Personal Care,Shampoo,4,252.13,0.02,988.35,M-Pesa
+TXN00642,2025-09-06,Nairobi,Personal Care,Body Lotion,5,270.83,0.0,1354.15,M-Pesa
+TXN00643,2025-09-07,Kisumu,Food & Beverages,Rice 2kg,3,374.68,0.0,1124.04,M-Pesa
+TXN00644,2025-09-07,Nairobi,Personal Care,Toothpaste,1,152.1,0.0,152.1,M-Pesa
+TXN00645,2025-09-07,Nairobi,Clothing,School Shirt,2,981.12,0.0,1962.24,M-Pesa
+TXN00646,2025-09-08,Nakuru,Food & Beverages,Rice 2kg,2,339.23,0.0,678.46,M-Pesa
+TXN00647,2025-09-08,Nairobi,Food & Beverages,Maize Flour 2kg,6,166.32,0.0,997.92,Card
+TXN00648,2025-09-09,Nakuru,Personal Care,Shampoo,3,267.57,0.0,802.71,Card
+TXN00649,2025-09-09,Nairobi,Clothing,Socks,2,170.73,0.02,334.63,M-Pesa
+TXN00650,2025-09-09,Voi,Clothing,Jeans,4,1767.98,0.0,7071.92,M-Pesa
+TXN00651,2025-09-10,Mombasa,Food & Beverages,Milk 500ml,5,68.96,0.0,344.8,Cash
+TXN00652,2025-09-10,Nairobi,Electronics,Earphones,6,874.99,0.05,4987.44,M-Pesa
+TXN00653,2025-09-10,Nairobi,Clothing,Socks,3,179.85,0.0,539.55,M-Pesa
+TXN00654,2025-09-11,Mombasa,Personal Care,Shampoo,3,231.26,0.05,659.09,Card
+TXN00655,2025-09-11,Voi,Food & Beverages,Cooking Oil 1L,4,328.74,0.05,1249.21,Card
+TXN00656,2025-09-12,Nairobi,Household,Cleaning Brush,4,97.09,0.0,388.36,M-Pesa
+TXN00657,2025-09-12,Voi,Food & Beverages,Cooking Oil 1L,4,326.25,0.0,1305.0,M-Pesa
+TXN00658,2025-09-12,Mombasa,Food & Beverages,Cooking Oil 1L,4,305.78,0.05,1161.96,M-Pesa
+TXN00659,2025-09-13,Nakuru,Clothing,Jeans,2,1809.15,0.1,3256.47,Cash
+TXN00660,2025-09-13,Voi,Food & Beverages,Maize Flour 2kg,4,201.21,0.05,764.6,M-Pesa
+TXN00661,2025-09-14,Mombasa,Food & Beverages,Sugar 1kg,1,180.02,0.0,180.02,M-Pesa
+TXN00662,2025-09-14,Nakuru,Household,Toilet Tissue,1,120.77,0.0,120.77,M-Pesa
+TXN00663,2025-09-14,Voi,Household,Toilet Tissue,2,112.23,0.0,224.46,M-Pesa
+TXN00664,2025-09-15,Nairobi,Household,Cleaning Brush,4,89.06,0.0,356.24,M-Pesa
+TXN00665,2025-09-15,Nakuru,Food & Beverages,Cooking Oil 1L,1,308.49,0.0,308.49,Bank Transfer
+TXN00666,2025-09-16,Mombasa,Clothing,School Shirt,3,889.33,0.0,2667.99,M-Pesa
+TXN00667,2025-09-16,Nairobi,Food & Beverages,Rice 2kg,3,355.66,0.0,1066.98,M-Pesa
+TXN00668,2025-09-16,Nairobi,Clothing,Socks,2,184.98,0.0,369.96,M-Pesa
+TXN00669,2025-09-17,Nakuru,Food & Beverages,Cooking Oil 1L,4,311.28,0.0,1245.12,M-Pesa
+TXN00670,2025-09-17,Voi,Household,Dishwashing Liquid,4,155.22,0.0,620.88,Cash
+TXN00671,2025-09-17,Kisumu,Food & Beverages,Rice 2kg,2,353.87,0.05,672.35,Card
+TXN00672,2025-09-18,Nairobi,Personal Care,Body Lotion,4,284.48,0.05,1081.02,M-Pesa
+TXN00673,2025-09-18,Mombasa,Personal Care,Bathing Soap,4,80.31,0.0,321.24,Card
+TXN00674,2025-09-19,Voi,Food & Beverages,Maize Flour 2kg,5,181.53,0.05,862.27,Card
+TXN00675,2025-09-19,Mombasa,Household,Toilet Tissue,2,116.2,0.0,232.4,Cash
+TXN00676,2025-09-19,Kisumu,Clothing,T-Shirt,5,720.6,0.0,3603.0,Card
+TXN00677,2025-09-20,Nakuru,Food & Beverages,Cooking Oil 1L,6,319.69,0.05,1822.23,Cash
+TXN00678,2025-09-20,Mombasa,Food & Beverages,Sugar 1kg,4,160.44,0.05,609.67,Cash
+TXN00679,2025-09-21,Nairobi,Clothing,Jeans,2,1797.43,0.02,3522.96,M-Pesa
+TXN00680,2025-09-21,Voi,Food & Beverages,Rice 2kg,3,377.94,0.02,1111.14,M-Pesa
+TXN00681,2025-09-21,Nairobi,Food & Beverages,Cooking Oil 1L,2,341.07,0.0,682.14,Card
+TXN00682,2025-09-22,Voi,Household,Laundry Detergent,4,233.66,0.0,934.64,Cash
+TXN00683,2025-09-22,Nairobi,Electronics,Earphones,2,819.28,0.0,1638.56,Cash
+TXN00684,2025-09-22,Nairobi,Personal Care,Body Lotion,6,274.12,0.02,1611.83,M-Pesa
+TXN00685,2025-09-23,Nakuru,Clothing,School Shirt,1,1009.28,0.02,989.09,M-Pesa
+TXN00686,2025-09-23,Kisumu,Food & Beverages,Milk 500ml,5,69.82,0.0,349.1,M-Pesa
+TXN00687,2025-09-24,Nakuru,Personal Care,Toothpaste,6,147.54,0.0,885.24,Cash
+TXN00688,2025-09-24,Nairobi,Clothing,Socks,3,201.47,0.0,604.41,M-Pesa
+TXN00689,2025-09-24,Nairobi,Electronics,Extension Cable,6,959.61,0.02,5642.51,M-Pesa
+TXN00690,2025-09-25,Nairobi,Household,Dishwashing Liquid,1,163.3,0.05,155.13,Cash
+TXN00691,2025-09-25,Nairobi,Household,Laundry Detergent,4,231.67,0.0,926.68,M-Pesa
+TXN00692,2025-09-26,Mombasa,Food & Beverages,Maize Flour 2kg,5,181.26,0.0,906.3,M-Pesa
+TXN00693,2025-09-26,Nakuru,Household,Dishwashing Liquid,3,165.79,0.0,497.37,M-Pesa
+TXN00694,2025-09-26,Nakuru,Household,Laundry Detergent,2,256.19,0.0,512.38,M-Pesa
+TXN00695,2025-09-27,Nairobi,Personal Care,Bathing Soap,2,78.53,0.0,157.06,M-Pesa
+TXN00696,2025-09-27,Kisumu,Clothing,T-Shirt,5,783.39,0.0,3916.95,M-Pesa
+TXN00697,2025-09-28,Kisumu,Personal Care,Body Lotion,6,294.22,0.05,1677.05,M-Pesa
+TXN00698,2025-09-28,Voi,Personal Care,Toothpaste,3,165.56,0.05,471.85,M-Pesa
+TXN00699,2025-09-28,Nairobi,Food & Beverages,Rice 2kg,3,337.02,0.02,990.84,Card
+TXN00700,2025-09-29,Mombasa,Food & Beverages,Rice 2kg,4,339.66,0.05,1290.71,M-Pesa
+TXN00701,2025-09-29,Kisumu,Food & Beverages,Maize Flour 2kg,5,169.41,0.02,830.11,Cash
+TXN00702,2025-09-29,Nairobi,Food & Beverages,Milk 500ml,1,65.63,0.0,65.63,M-Pesa
+TXN00703,2025-09-30,Nairobi,Household,Dishwashing Liquid,1,165.36,0.0,165.36,M-Pesa
+TXN00704,2025-09-30,Mombasa,Clothing,Socks,5,172.14,0.0,860.7,M-Pesa
+TXN00705,2025-10-01,Nairobi,Food & Beverages,Sugar 1kg,6,176.91,0.0,1061.46,M-Pesa
+TXN00706,2025-10-01,Voi,Clothing,School Shirt,1,1013.14,0.05,962.48,M-Pesa
+TXN00707,2025-10-01,Kisumu,Household,Cleaning Brush,6,97.6,0.02,573.89,Cash
+TXN00708,2025-10-02,Nakuru,Household,Dishwashing Liquid,4,170.18,0.0,680.72,M-Pesa
+TXN00709,2025-10-02,Mombasa,Food & Beverages,Milk 500ml,5,64.22,0.0,321.1,M-Pesa
+TXN00710,2025-10-03,Nakuru,Electronics,Extension Cable,1,833.49,0.0,833.49,M-Pesa
+TXN00711,2025-10-03,Nairobi,Clothing,School Shirt,6,927.8,0.05,5288.46,M-Pesa
+TXN00712,2025-10-03,Nakuru,Household,Dishwashing Liquid,5,172.58,0.05,819.75,M-Pesa
+TXN00713,2025-10-04,Nairobi,Electronics,Extension Cable,6,866.09,0.0,5196.54,Card
+TXN00714,2025-10-04,Nairobi,Food & Beverages,Sugar 1kg,5,156.65,0.0,783.25,M-Pesa
+TXN00715,2025-10-05,Nakuru,Clothing,Jeans,1,1983.53,0.0,1983.53,Cash
+TXN00716,2025-10-05,Kisumu,Food & Beverages,Cooking Oil 1L,1,299.19,0.02,293.21,M-Pesa
+TXN00717,2025-10-05,Nairobi,Household,Laundry Detergent,4,256.65,0.02,1006.07,Cash
+TXN00718,2025-10-06,Nairobi,Clothing,Socks,3,166.04,0.0,498.12,M-Pesa
+TXN00719,2025-10-06,Mombasa,Clothing,T-Shirt,4,716.85,0.05,2724.03,Cash
+TXN00720,2025-10-06,Nakuru,Food & Beverages,Sugar 1kg,4,188.18,0.05,715.08,M-Pesa
+TXN00721,2025-10-07,Mombasa,Electronics,LED Bulb,4,229.62,0.0,918.48,M-Pesa
+TXN00722,2025-10-07,Voi,Food & Beverages,Maize Flour 2kg,5,195.84,0.05,930.24,Card
+TXN00723,2025-10-08,Voi,Food & Beverages,Rice 2kg,3,391.7,0.0,1175.1,M-Pesa
+TXN00724,2025-10-08,Nairobi,Household,Toilet Tissue,5,113.46,0.0,567.3,M-Pesa
+TXN00725,2025-10-08,Nairobi,Personal Care,Toothpaste,6,160.98,0.05,917.59,Card
+TXN00726,2025-10-09,Nakuru,Food & Beverages,Rice 2kg,1,378.43,0.0,378.43,Cash
+TXN00727,2025-10-09,Mombasa,Clothing,School Shirt,2,966.37,0.02,1894.09,M-Pesa
+TXN00728,2025-10-10,Nairobi,Personal Care,Shampoo,6,256.55,0.0,1539.3,Cash
+TXN00729,2025-10-10,Nairobi,Food & Beverages,Milk 500ml,3,63.49,0.0,190.47,M-Pesa
+TXN00730,2025-10-10,Nakuru,Personal Care,Bathing Soap,2,90.5,0.0,181.0,M-Pesa
+TXN00731,2025-10-11,Kisumu,Household,Cleaning Brush,2,91.68,0.0,183.36,Card
+TXN00732,2025-10-11,Mombasa,Food & Beverages,Sugar 1kg,1,180.88,0.02,177.26,Cash
+TXN00733,2025-10-12,Mombasa,Household,Laundry Detergent,4,247.97,0.0,991.88,Cash
+TXN00734,2025-10-12,Voi,Food & Beverages,Rice 2kg,5,388.66,0.02,1904.43,M-Pesa
+TXN00735,2025-10-12,Nakuru,Household,Cleaning Brush,4,104.87,0.0,419.48,M-Pesa
+TXN00736,2025-10-13,Mombasa,Food & Beverages,Milk 500ml,1,69.45,0.0,69.45,Cash
+TXN00737,2025-10-13,Mombasa,Household,Cleaning Brush,1,87.44,0.0,87.44,M-Pesa
+TXN00738,2025-10-13,Mombasa,Personal Care,Bathing Soap,2,88.27,0.0,176.54,M-Pesa
+TXN00739,2025-10-14,Kisumu,Food & Beverages,Cooking Oil 1L,1,314.12,0.05,298.41,M-Pesa
+TXN00740,2025-10-14,Mombasa,Household,Laundry Detergent,4,271.44,0.0,1085.76,M-Pesa
+TXN00741,2025-10-15,Voi,Food & Beverages,Cooking Oil 1L,2,350.59,0.05,666.12,M-Pesa
+TXN00742,2025-10-15,Kisumu,Household,Dishwashing Liquid,3,164.95,0.0,494.85,Bank Transfer
+TXN00743,2025-10-15,Voi,Personal Care,Shampoo,4,246.14,0.0,984.56,Cash
+TXN00744,2025-10-16,Mombasa,Food & Beverages,Milk 500ml,5,65.27,0.0,326.35,Bank Transfer
+TXN00745,2025-10-16,Nakuru,Food & Beverages,Rice 2kg,1,343.12,0.02,336.26,M-Pesa
+TXN00746,2025-10-17,Nairobi,Clothing,Jeans,2,1889.24,0.0,3778.48,Cash
+TXN00747,2025-10-17,Nairobi,Household,Cleaning Brush,2,103.14,0.1,185.65,Cash
+TXN00748,2025-10-17,Kisumu,Electronics,Extension Cable,2,983.6,0.0,1967.2,M-Pesa
+TXN00749,2025-10-18,Nakuru,Food & Beverages,Milk 500ml,4,66.62,0.05,253.16,M-Pesa
+TXN00750,2025-10-18,Nakuru,Food & Beverages,Maize Flour 2kg,3,182.84,0.0,548.52,Cash
+TXN00751,2025-10-18,Voi,Food & Beverages,Milk 500ml,3,67.83,0.0,203.49,M-Pesa
+TXN00752,2025-10-19,Nairobi,Household,Cleaning Brush,2,101.77,0.0,203.54,M-Pesa
+TXN00753,2025-10-19,Nairobi,Clothing,Jeans,1,1697.13,0.0,1697.13,M-Pesa
+TXN00754,2025-10-20,Kisumu,Electronics,LED Bulb,2,206.13,0.0,412.26,Card
+TXN00755,2025-10-20,Mombasa,Personal Care,Bathing Soap,4,90.51,0.02,354.8,M-Pesa
+TXN00756,2025-10-20,Nairobi,Electronics,Extension Cable,2,945.72,0.0,1891.44,M-Pesa
+TXN00757,2025-10-21,Voi,Personal Care,Toothpaste,6,142.24,0.0,853.44,M-Pesa
+TXN00758,2025-10-21,Nakuru,Clothing,School Shirt,3,941.55,0.0,2824.65,M-Pesa
+TXN00759,2025-10-22,Voi,Personal Care,Toothpaste,2,140.11,0.02,274.62,Cash
+TXN00760,2025-10-22,Voi,Food & Beverages,Maize Flour 2kg,5,193.31,0.02,947.22,Cash
+TXN00761,2025-10-22,Mombasa,Clothing,Jeans,2,1754.73,0.05,3333.99,Cash
+TXN00762,2025-10-23,Mombasa,Electronics,Phone Charger,1,669.99,0.02,656.59,Card
+TXN00763,2025-10-23,Kisumu,Food & Beverages,Milk 500ml,3,70.83,0.0,212.49,M-Pesa
+TXN00764,2025-10-24,Kisumu,Household,Toilet Tissue,1,126.67,0.05,120.34,Bank Transfer
+TXN00765,2025-10-24,Nairobi,Personal Care,Body Lotion,5,285.92,0.05,1358.12,Card
+TXN00766,2025-10-24,Mombasa,Food & Beverages,Rice 2kg,3,383.75,0.0,1151.25,Bank Transfer
+TXN00767,2025-10-25,Nairobi,Household,Laundry Detergent,2,246.57,0.0,493.14,Card
+TXN00768,2025-10-25,Nakuru,Clothing,Socks,4,190.8,0.0,763.2,M-Pesa
+TXN00769,2025-10-25,Nairobi,Food & Beverages,Maize Flour 2kg,6,196.71,0.0,1180.26,M-Pesa
+TXN00770,2025-10-26,Nairobi,Food & Beverages,Sugar 1kg,2,161.02,0.0,322.04,M-Pesa
+TXN00771,2025-10-26,Voi,Food & Beverages,Milk 500ml,6,68.1,0.05,388.17,Cash
+TXN00772,2025-10-27,Mombasa,Electronics,LED Bulb,2,210.99,0.0,421.98,M-Pesa
+TXN00773,2025-10-27,Mombasa,Food & Beverages,Sugar 1kg,2,178.45,0.0,356.9,Cash
+TXN00774,2025-10-27,Nairobi,Food & Beverages,Rice 2kg,2,345.65,0.0,691.3,M-Pesa
+TXN00775,2025-10-28,Mombasa,Food & Beverages,Sugar 1kg,6,187.63,0.0,1125.78,M-Pesa
+TXN00776,2025-10-28,Nairobi,Electronics,Extension Cable,5,850.72,0.0,4253.6,Card
+TXN00777,2025-10-29,Nairobi,Clothing,T-Shirt,1,724.4,0.0,724.4,Card
+TXN00778,2025-10-29,Kisumu,Household,Laundry Detergent,1,258.96,0.0,258.96,M-Pesa
+TXN00779,2025-10-29,Voi,Clothing,School Shirt,2,903.93,0.0,1807.86,M-Pesa
+TXN00780,2025-10-30,Voi,Personal Care,Body Lotion,1,263.84,0.0,263.84,Card
+TXN00781,2025-10-30,Nakuru,Clothing,Jeans,1,1929.63,0.02,1891.04,M-Pesa
+TXN00782,2025-10-31,Nairobi,Food & Beverages,Cooking Oil 1L,3,349.22,0.02,1026.71,M-Pesa
+TXN00783,2025-10-31,Nairobi,Personal Care,Shampoo,6,240.0,0.02,1411.2,M-Pesa
+TXN00784,2025-10-31,Mombasa,Household,Cleaning Brush,5,105.97,0.0,529.85,M-Pesa
+TXN00785,2025-11-01,Mombasa,Food & Beverages,Rice 2kg,2,337.42,0.0,674.84,M-Pesa
+TXN00786,2025-11-01,Nairobi,Electronics,Earphones,2,886.02,0.05,1683.44,M-Pesa
+TXN00787,2025-11-01,Nairobi,Food & Beverages,Sugar 1kg,4,173.62,0.0,694.48,M-Pesa
+TXN00788,2025-11-02,Kisumu,Food & Beverages,Rice 2kg,4,336.25,0.0,1345.0,M-Pesa
+TXN00789,2025-11-02,Mombasa,Personal Care,Shampoo,3,235.99,0.05,672.57,M-Pesa
+TXN00790,2025-11-03,Voi,Clothing,Socks,5,190.14,0.0,950.7,Cash
+TXN00791,2025-11-03,Voi,Food & Beverages,Maize Flour 2kg,2,193.65,0.0,387.3,M-Pesa
+TXN00792,2025-11-03,Mombasa,Household,Toilet Tissue,4,131.25,0.0,525.0,M-Pesa
+TXN00793,2025-11-04,Nairobi,Food & Beverages,Maize Flour 2kg,3,198.87,0.0,596.61,Bank Transfer
+TXN00794,2025-11-04,Nakuru,Food & Beverages,Rice 2kg,6,367.32,0.0,2203.92,M-Pesa
+TXN00795,2025-11-05,Mombasa,Household,Toilet Tissue,2,126.21,0.02,247.37,Cash
+TXN00796,2025-11-05,Voi,Personal Care,Toothpaste,3,138.13,0.0,414.39,M-Pesa
+TXN00797,2025-11-05,Mombasa,Household,Dishwashing Liquid,1,156.02,0.02,152.9,Bank Transfer
+TXN00798,2025-11-06,Mombasa,Clothing,T-Shirt,4,779.37,0.05,2961.61,Cash
+TXN00799,2025-11-06,Mombasa,Food & Beverages,Maize Flour 2kg,5,183.28,0.0,916.4,Bank Transfer
+TXN00800,2025-11-07,Kisumu,Food & Beverages,Cooking Oil 1L,2,306.4,0.0,612.8,Cash
+TXN00801,2025-11-07,Kisumu,Household,Laundry Detergent,2,232.3,0.0,464.6,Cash
+TXN00802,2025-11-07,Nairobi,Household,Toilet Tissue,4,120.87,0.02,473.81,Cash
+TXN00803,2025-11-08,Mombasa,Household,Dishwashing Liquid,6,160.9,0.0,965.4,M-Pesa
+TXN00804,2025-11-08,Nairobi,Household,Cleaning Brush,4,100.98,0.0,403.92,Cash
+TXN00805,2025-11-08,Kisumu,Household,Dishwashing Liquid,3,152.93,0.0,458.79,Card
+TXN00806,2025-11-09,Mombasa,Personal Care,Bathing Soap,2,89.8,0.02,176.01,Cash
+TXN00807,2025-11-09,Nakuru,Food & Beverages,Sugar 1kg,1,160.58,0.0,160.58,M-Pesa
+TXN00808,2025-11-10,Voi,Food & Beverages,Milk 500ml,3,64.93,0.0,194.79,Cash
+TXN00809,2025-11-10,Kisumu,Food & Beverages,Milk 500ml,5,62.42,0.02,305.86,M-Pesa
+TXN00810,2025-11-10,Voi,Food & Beverages,Maize Flour 2kg,6,182.27,0.02,1071.75,M-Pesa
+TXN00811,2025-11-11,Nairobi,Household,Laundry Detergent,6,243.57,0.05,1388.35,M-Pesa
+TXN00812,2025-11-11,Nairobi,Food & Beverages,Cooking Oil 1L,2,322.72,0.02,632.53,M-Pesa
+TXN00813,2025-11-12,Mombasa,Personal Care,Bathing Soap,4,87.03,0.02,341.16,Cash
+TXN00814,2025-11-12,Nairobi,Household,Cleaning Brush,3,90.24,0.02,265.31,M-Pesa
+TXN00815,2025-11-12,Mombasa,Clothing,T-Shirt,6,659.27,0.02,3876.51,Bank Transfer
+TXN00816,2025-11-13,Nairobi,Food & Beverages,Rice 2kg,2,363.03,0.0,726.06,M-Pesa
+TXN00817,2025-11-13,Nairobi,Food & Beverages,Rice 2kg,4,395.19,0.05,1501.72,M-Pesa
+TXN00818,2025-11-13,Nakuru,Food & Beverages,Rice 2kg,6,382.33,0.02,2248.1,M-Pesa
+TXN00819,2025-11-14,Mombasa,Personal Care,Toothpaste,2,141.62,0.0,283.24,Card
+TXN00820,2025-11-14,Nakuru,Food & Beverages,Maize Flour 2kg,5,192.56,0.02,943.54,M-Pesa
+TXN00821,2025-11-15,Nairobi,Household,Toilet Tissue,1,117.02,0.05,111.17,M-Pesa
+TXN00822,2025-11-15,Kisumu,Food & Beverages,Milk 500ml,3,69.12,0.0,207.36,Cash
+TXN00823,2025-11-15,Mombasa,Electronics,Earphones,2,889.27,0.0,1778.54,Cash
+TXN00824,2025-11-16,Nairobi,Personal Care,Body Lotion,2,305.67,0.0,611.34,Bank Transfer
+TXN00825,2025-11-16,Nairobi,Household,Toilet Tissue,5,124.68,0.05,592.23,Cash
+TXN00826,2025-11-17,Mombasa,Food & Beverages,Cooking Oil 1L,5,309.63,0.1,1393.34,M-Pesa
+TXN00827,2025-11-17,Voi,Clothing,School Shirt,2,942.57,0.02,1847.44,M-Pesa
+TXN00828,2025-11-17,Mombasa,Household,Toilet Tissue,2,116.06,0.0,232.12,M-Pesa
+TXN00829,2025-11-18,Mombasa,Food & Beverages,Milk 500ml,4,67.95,0.0,271.8,Card
+TXN00830,2025-11-18,Kisumu,Personal Care,Toothpaste,3,151.95,0.0,455.85,Card
+TXN00831,2025-11-19,Mombasa,Clothing,Jeans,2,1767.87,0.0,3535.74,M-Pesa
+TXN00832,2025-11-19,Voi,Personal Care,Body Lotion,2,309.09,0.0,618.18,Card
+TXN00833,2025-11-19,Mombasa,Personal Care,Toothpaste,3,155.86,0.0,467.58,M-Pesa
+TXN00834,2025-11-20,Kisumu,Food & Beverages,Sugar 1kg,4,163.82,0.02,642.17,M-Pesa
+TXN00835,2025-11-20,Nairobi,Food & Beverages,Milk 500ml,3,69.86,0.02,205.39,M-Pesa
+TXN00836,2025-11-20,Mombasa,Food & Beverages,Milk 500ml,4,62.46,0.02,244.84,M-Pesa
+TXN00837,2025-11-21,Nakuru,Household,Cleaning Brush,3,98.82,0.0,296.46,Card
+TXN00838,2025-11-21,Nairobi,Clothing,Socks,4,188.46,0.02,738.76,M-Pesa
+TXN00839,2025-11-22,Voi,Personal Care,Body Lotion,1,258.02,0.05,245.12,M-Pesa
+TXN00840,2025-11-22,Nakuru,Personal Care,Bathing Soap,2,93.43,0.0,186.86,Cash
+TXN00841,2025-11-22,Mombasa,Food & Beverages,Cooking Oil 1L,1,314.64,0.0,314.64,Bank Transfer
+TXN00842,2025-11-23,Mombasa,Food & Beverages,Rice 2kg,5,342.66,0.1,1541.97,M-Pesa
+TXN00843,2025-11-23,Nairobi,Household,Cleaning Brush,1,102.92,0.0,102.92,M-Pesa
+TXN00844,2025-11-24,Mombasa,Personal Care,Body Lotion,1,267.04,0.0,267.04,M-Pesa
+TXN00845,2025-11-24,Mombasa,Clothing,Socks,4,188.05,0.0,752.2,M-Pesa
+TXN00846,2025-11-24,Nakuru,Food & Beverages,Sugar 1kg,3,171.79,0.0,515.37,M-Pesa
+TXN00847,2025-11-25,Mombasa,Household,Dishwashing Liquid,1,158.4,0.02,155.23,Cash
+TXN00848,2025-11-25,Kisumu,Household,Dishwashing Liquid,1,177.06,0.0,177.06,M-Pesa
+TXN00849,2025-11-26,Mombasa,Clothing,Jeans,2,1804.4,0.05,3428.36,M-Pesa
+TXN00850,2025-11-26,Kisumu,Clothing,T-Shirt,4,740.51,0.02,2902.8,Card
+TXN00851,2025-11-26,Kisumu,Household,Cleaning Brush,2,87.83,0.02,172.15,M-Pesa
+TXN00852,2025-11-27,Mombasa,Food & Beverages,Rice 2kg,2,367.92,0.05,699.05,Cash
+TXN00853,2025-11-27,Nairobi,Electronics,Earphones,6,801.84,0.05,4570.49,Cash
+TXN00854,2025-11-27,Nairobi,Food & Beverages,Sugar 1kg,4,177.57,0.0,710.28,M-Pesa
+TXN00855,2025-11-28,Nakuru,Household,Toilet Tissue,1,120.95,0.0,120.95,Bank Transfer
+TXN00856,2025-11-28,Nakuru,Food & Beverages,Rice 2kg,2,347.0,0.0,694.0,M-Pesa
+TXN00857,2025-11-29,Nairobi,Food & Beverages,Cooking Oil 1L,1,308.95,0.05,293.5,M-Pesa
+TXN00858,2025-11-29,Nakuru,Food & Beverages,Milk 500ml,6,64.11,0.05,365.43,M-Pesa
+TXN00859,2025-11-29,Nairobi,Clothing,Jeans,2,1893.04,0.0,3786.08,M-Pesa
+TXN00860,2025-11-30,Nairobi,Food & Beverages,Cooking Oil 1L,1,315.18,0.02,308.88,M-Pesa
+TXN00861,2025-11-30,Nairobi,Clothing,Socks,6,170.12,0.0,1020.72,Cash
+TXN00862,2025-12-01,Nairobi,Food & Beverages,Cooking Oil 1L,5,302.35,0.0,1511.75,Cash
+TXN00863,2025-12-01,Mombasa,Electronics,LED Bulb,1,210.07,0.0,210.07,M-Pesa
+TXN00864,2025-12-01,Voi,Household,Cleaning Brush,4,99.9,0.0,399.6,Cash
+TXN00865,2025-12-02,Nakuru,Food & Beverages,Maize Flour 2kg,6,166.42,0.0,998.52,M-Pesa
+TXN00866,2025-12-02,Nakuru,Personal Care,Bathing Soap,5,80.28,0.02,393.37,Bank Transfer
+TXN00867,2025-12-03,Mombasa,Household,Dishwashing Liquid,3,171.31,0.0,513.93,M-Pesa
+TXN00868,2025-12-03,Voi,Food & Beverages,Cooking Oil 1L,3,305.29,0.0,915.87,Card
+TXN00869,2025-12-03,Nakuru,Food & Beverages,Milk 500ml,1,65.67,0.0,65.67,Card
+TXN00870,2025-12-04,Mombasa,Household,Toilet Tissue,3,119.4,0.0,358.2,M-Pesa
+TXN00871,2025-12-04,Nairobi,Food & Beverages,Cooking Oil 1L,4,300.72,0.0,1202.88,M-Pesa
+TXN00872,2025-12-04,Kisumu,Food & Beverages,Maize Flour 2kg,1,172.55,0.0,172.55,Card
+TXN00873,2025-12-05,Mombasa,Household,Dishwashing Liquid,3,170.0,0.02,499.8,M-Pesa
+TXN00874,2025-12-05,Mombasa,Household,Toilet Tissue,4,113.73,0.0,454.92,M-Pesa
+TXN00875,2025-12-06,Voi,Household,Cleaning Brush,4,97.08,0.0,388.32,Cash
+TXN00876,2025-12-06,Kisumu,Household,Toilet Tissue,1,116.59,0.05,110.76,Card
+TXN00877,2025-12-06,Nairobi,Personal Care,Toothpaste,3,150.8,0.0,452.4,Cash
+TXN00878,2025-12-07,Mombasa,Food & Beverages,Rice 2kg,6,357.73,0.0,2146.38,Card
+TXN00879,2025-12-07,Kisumu,Clothing,T-Shirt,3,777.89,0.05,2216.99,Card
+TXN00880,2025-12-08,Mombasa,Household,Cleaning Brush,5,98.37,0.02,482.01,Cash
+TXN00881,2025-12-08,Mombasa,Clothing,Socks,2,201.1,0.0,402.2,M-Pesa
+TXN00882,2025-12-08,Mombasa,Electronics,Extension Cable,4,883.28,0.02,3462.46,M-Pesa
+TXN00883,2025-12-09,Nakuru,Clothing,Socks,5,193.05,0.02,945.94,M-Pesa
+TXN00884,2025-12-09,Kisumu,Food & Beverages,Rice 2kg,1,371.09,0.02,363.67,M-Pesa
+TXN00885,2025-12-09,Mombasa,Food & Beverages,Cooking Oil 1L,4,358.32,0.0,1433.28,M-Pesa
+TXN00886,2025-12-10,Mombasa,Household,Cleaning Brush,2,93.99,0.02,184.22,M-Pesa
+TXN00887,2025-12-10,Voi,Food & Beverages,Maize Flour 2kg,6,180.25,0.0,1081.5,Cash
+TXN00888,2025-12-11,Nairobi,Clothing,Socks,1,170.83,0.0,170.83,Card
+TXN00889,2025-12-11,Mombasa,Household,Laundry Detergent,3,268.29,0.02,788.77,M-Pesa
+TXN00890,2025-12-11,Kisumu,Food & Beverages,Cooking Oil 1L,5,338.88,0.02,1660.51,M-Pesa
+TXN00891,2025-12-12,Mombasa,Food & Beverages,Milk 500ml,1,71.09,0.02,69.67,M-Pesa
+TXN00892,2025-12-12,Nakuru,Personal Care,Shampoo,5,252.78,0.0,1263.9,Cash
+TXN00893,2025-12-13,Nairobi,Personal Care,Body Lotion,4,308.24,0.05,1171.31,M-Pesa
+TXN00894,2025-12-13,Voi,Food & Beverages,Cooking Oil 1L,5,335.65,0.0,1678.25,Card
+TXN00895,2025-12-13,Kisumu,Clothing,Socks,6,181.0,0.05,1031.7,M-Pesa
+TXN00896,2025-12-14,Nairobi,Food & Beverages,Sugar 1kg,6,157.43,0.02,925.69,Cash
+TXN00897,2025-12-14,Mombasa,Food & Beverages,Milk 500ml,5,62.61,0.05,297.4,Cash
+TXN00898,2025-12-15,Voi,Electronics,LED Bulb,2,212.87,0.05,404.45,M-Pesa
+TXN00899,2025-12-15,Nakuru,Household,Dishwashing Liquid,6,165.18,0.0,991.08,M-Pesa
+TXN00900,2025-12-15,Nairobi,Household,Toilet Tissue,3,117.89,0.0,353.67,M-Pesa
+TXN00901,2025-12-16,Nairobi,Personal Care,Toothpaste,2,149.53,0.0,299.06,Cash
+TXN00902,2025-12-16,Mombasa,Food & Beverages,Maize Flour 2kg,1,173.75,0.05,165.06,Cash
+TXN00903,2025-12-16,Voi,Food & Beverages,Sugar 1kg,2,181.13,0.0,362.26,Bank Transfer
+TXN00904,2025-12-17,Kisumu,Food & Beverages,Maize Flour 2kg,3,179.45,0.0,538.35,M-Pesa
+TXN00905,2025-12-17,Nakuru,Clothing,T-Shirt,4,777.09,0.05,2952.94,Cash
+TXN00906,2025-12-18,Kisumu,Food & Beverages,Maize Flour 2kg,3,189.29,0.0,567.87,M-Pesa
+TXN00907,2025-12-18,Voi,Electronics,Earphones,2,942.47,0.0,1884.94,Cash
+TXN00908,2025-12-18,Kisumu,Electronics,Phone Charger,5,722.87,0.0,3614.35,M-Pesa
+TXN00909,2025-12-19,Kisumu,Household,Toilet Tissue,3,110.54,0.02,324.99,M-Pesa
+TXN00910,2025-12-19,Mombasa,Clothing,School Shirt,4,907.87,0.02,3558.85,M-Pesa
+TXN00911,2025-12-20,Voi,Personal Care,Body Lotion,1,263.55,0.02,258.28,Cash
+TXN00912,2025-12-20,Nairobi,Electronics,Earphones,1,870.12,0.0,870.12,M-Pesa
+TXN00913,2025-12-20,Mombasa,Clothing,Jeans,2,1901.84,0.0,3803.68,M-Pesa
+TXN00914,2025-12-21,Mombasa,Household,Toilet Tissue,6,111.02,0.0,666.12,M-Pesa
+TXN00915,2025-12-21,Nairobi,Clothing,Socks,6,197.3,0.0,1183.8,Cash
+TXN00916,2025-12-22,Nakuru,Food & Beverages,Rice 2kg,4,348.27,0.0,1393.08,M-Pesa
+TXN00917,2025-12-22,Mombasa,Clothing,Socks,2,166.45,0.0,332.9,M-Pesa
+TXN00918,2025-12-22,Mombasa,Food & Beverages,Sugar 1kg,4,186.15,0.0,744.6,M-Pesa
+TXN00919,2025-12-23,Nairobi,Electronics,Phone Charger,4,611.15,0.0,2444.6,M-Pesa
+TXN00920,2025-12-23,Voi,Food & Beverages,Cooking Oil 1L,6,305.67,0.0,1834.02,M-Pesa
+TXN00921,2025-12-23,Mombasa,Household,Dishwashing Liquid,2,160.94,0.02,315.44,Card
+TXN00922,2025-12-24,Mombasa,Food & Beverages,Maize Flour 2kg,2,199.96,0.05,379.92,Card
+TXN00923,2025-12-24,Mombasa,Household,Cleaning Brush,3,103.35,0.05,294.55,Cash
+TXN00924,2025-12-25,Nairobi,Food & Beverages,Milk 500ml,1,72.3,0.0,72.3,Cash
+TXN00925,2025-12-25,Nairobi,Household,Toilet Tissue,2,133.72,0.02,262.09,M-Pesa
+TXN00926,2025-12-25,Nairobi,Food & Beverages,Rice 2kg,1,356.42,0.0,356.42,Card
+TXN00927,2025-12-26,Nakuru,Food & Beverages,Sugar 1kg,2,179.19,0.0,358.38,M-Pesa
+TXN00928,2025-12-26,Nairobi,Food & Beverages,Cooking Oil 1L,2,354.1,0.0,708.2,M-Pesa
+TXN00929,2025-12-27,Nairobi,Food & Beverages,Sugar 1kg,6,161.43,0.0,968.58,Card
+TXN00930,2025-12-27,Nakuru,Food & Beverages,Maize Flour 2kg,1,200.96,0.02,196.94,Cash
+TXN00931,2025-12-27,Nairobi,Personal Care,Body Lotion,3,275.76,0.02,810.73,Bank Transfer
+TXN00932,2025-12-28,Nairobi,Household,Laundry Detergent,2,254.48,0.02,498.78,Cash
+TXN00933,2025-12-28,Nakuru,Personal Care,Body Lotion,1,289.51,0.02,283.72,M-Pesa
+TXN00934,2025-12-28,Nakuru,Household,Toilet Tissue,3,123.16,0.0,369.48,Card
+TXN00935,2025-12-29,Nairobi,Household,Dishwashing Liquid,4,149.04,0.02,584.24,Cash
+TXN00936,2025-12-29,Nairobi,Food & Beverages,Sugar 1kg,5,166.15,0.02,814.13,M-Pesa
+TXN00937,2025-12-30,Nairobi,Household,Laundry Detergent,6,260.28,0.0,1561.68,M-Pesa
+TXN00938,2025-12-30,Kisumu,Personal Care,Bathing Soap,4,78.38,0.02,307.25,Cash
+TXN00939,2025-12-30,Nairobi,Food & Beverages,Milk 500ml,2,65.28,0.0,130.56,M-Pesa
+TXN00940,2025-12-31,Voi,Food & Beverages,Sugar 1kg,5,165.33,0.02,810.12,M-Pesa
+TXN00941,2025-12-31,Nairobi,Household,Laundry Detergent,5,269.2,0.0,1346.0,M-Pesa
+TXN00942,2026-01-01,Nakuru,Personal Care,Shampoo,1,241.66,0.0,241.66,M-Pesa
+TXN00943,2026-01-01,Nakuru,Personal Care,Bathing Soap,3,83.11,0.0,249.33,Cash
+TXN00944,2026-01-01,Nairobi,Food & Beverages,Milk 500ml,5,65.24,0.0,326.2,M-Pesa
+TXN00945,2026-01-02,Nairobi,Food & Beverages,Rice 2kg,5,349.71,0.05,1661.12,Card
+TXN00946,2026-01-02,Nairobi,Personal Care,Body Lotion,6,277.85,0.0,1667.1,Card
+TXN00947,2026-01-03,Nakuru,Food & Beverages,Rice 2kg,4,385.52,0.0,1542.08,M-Pesa
+TXN00948,2026-01-03,Voi,Food & Beverages,Milk 500ml,4,65.27,0.0,261.08,M-Pesa
+TXN00949,2026-01-03,Nairobi,Electronics,Phone Charger,6,668.93,0.0,4013.58,Card
+TXN00950,2026-01-04,Nakuru,Personal Care,Bathing Soap,2,80.31,0.05,152.59,M-Pesa
+TXN00951,2026-01-04,Nairobi,Electronics,Phone Charger,1,606.23,0.05,575.92,M-Pesa
+TXN00952,2026-01-04,Kisumu,Clothing,Socks,6,167.67,0.02,985.9,M-Pesa
+TXN00953,2026-01-05,Kisumu,Clothing,Jeans,5,1693.49,0.0,8467.45,Bank Transfer
+TXN00954,2026-01-05,Voi,Food & Beverages,Rice 2kg,1,386.16,0.0,386.16,Card
+TXN00955,2026-01-06,Nakuru,Electronics,LED Bulb,6,231.02,0.0,1386.12,M-Pesa
+TXN00956,2026-01-06,Voi,Food & Beverages,Sugar 1kg,6,179.55,0.05,1023.44,Bank Transfer
+TXN00957,2026-01-06,Nairobi,Personal Care,Shampoo,5,264.67,0.0,1323.35,Cash
+TXN00958,2026-01-07,Mombasa,Electronics,Earphones,6,897.61,0.0,5385.66,Bank Transfer
+TXN00959,2026-01-07,Kisumu,Clothing,T-Shirt,6,649.15,0.0,3894.9,Cash
+TXN00960,2026-01-08,Mombasa,Food & Beverages,Cooking Oil 1L,4,303.54,0.0,1214.16,M-Pesa
+TXN00961,2026-01-08,Nairobi,Food & Beverages,Cooking Oil 1L,6,342.06,0.05,1949.74,M-Pesa
+TXN00962,2026-01-08,Kisumu,Food & Beverages,Rice 2kg,4,356.51,0.02,1397.52,Card
+TXN00963,2026-01-09,Nairobi,Food & Beverages,Rice 2kg,4,347.29,0.0,1389.16,M-Pesa
+TXN00964,2026-01-09,Nairobi,Personal Care,Shampoo,1,268.59,0.1,241.73,Card
+TXN00965,2026-01-10,Kisumu,Food & Beverages,Maize Flour 2kg,5,197.25,0.05,936.94,M-Pesa
+TXN00966,2026-01-10,Kisumu,Electronics,Phone Charger,5,615.22,0.0,3076.1,Cash
+TXN00967,2026-01-10,Nairobi,Household,Toilet Tissue,6,126.23,0.0,757.38,Cash
+TXN00968,2026-01-11,Nairobi,Electronics,Extension Cable,4,919.58,0.02,3604.75,Card
+TXN00969,2026-01-11,Nairobi,Food & Beverages,Cooking Oil 1L,5,327.28,0.0,1636.4,Cash
+TXN00970,2026-01-11,Mombasa,Household,Toilet Tissue,5,117.61,0.0,588.05,M-Pesa
+TXN00971,2026-01-12,Mombasa,Personal Care,Toothpaste,6,159.63,0.0,957.78,M-Pesa
+TXN00972,2026-01-12,Nairobi,Personal Care,Body Lotion,2,287.02,0.05,545.34,M-Pesa
+TXN00973,2026-01-13,Nakuru,Food & Beverages,Cooking Oil 1L,4,329.57,0.0,1318.28,M-Pesa
+TXN00974,2026-01-13,Mombasa,Household,Laundry Detergent,2,248.85,0.0,497.7,M-Pesa
+TXN00975,2026-01-13,Voi,Household,Laundry Detergent,6,277.07,0.0,1662.42,Cash
+TXN00976,2026-01-14,Voi,Clothing,Jeans,6,1664.53,0.0,9987.18,Cash
+TXN00977,2026-01-14,Nairobi,Personal Care,Body Lotion,4,288.65,0.0,1154.6,M-Pesa
+TXN00978,2026-01-15,Kisumu,Personal Care,Body Lotion,5,295.29,0.0,1476.45,Cash
+TXN00979,2026-01-15,Voi,Food & Beverages,Cooking Oil 1L,2,335.17,0.0,670.34,M-Pesa
+TXN00980,2026-01-15,Nairobi,Food & Beverages,Maize Flour 2kg,3,187.47,0.0,562.41,M-Pesa
+TXN00981,2026-01-16,Nairobi,Food & Beverages,Cooking Oil 1L,2,344.65,0.1,620.37,M-Pesa
+TXN00982,2026-01-16,Nakuru,Food & Beverages,Sugar 1kg,1,185.05,0.0,185.05,Cash
+TXN00983,2026-01-17,Voi,Household,Toilet Tissue,6,111.06,0.05,633.04,Card
+TXN00984,2026-01-17,Voi,Household,Cleaning Brush,1,103.23,0.0,103.23,Cash
+TXN00985,2026-01-17,Mombasa,Household,Dishwashing Liquid,6,167.53,0.02,985.08,M-Pesa
+TXN00986,2026-01-18,Mombasa,Clothing,School Shirt,1,974.51,0.0,974.51,Cash
+TXN00987,2026-01-18,Nairobi,Electronics,LED Bulb,5,240.63,0.0,1203.15,M-Pesa
+TXN00988,2026-01-18,Kisumu,Personal Care,Shampoo,2,247.75,0.0,495.5,Cash
+TXN00989,2026-01-19,Mombasa,Clothing,T-Shirt,1,782.94,0.0,782.94,M-Pesa
+TXN00990,2026-01-19,Nairobi,Food & Beverages,Cooking Oil 1L,4,309.75,0.0,1239.0,Card
+TXN00991,2026-01-20,Voi,Personal Care,Body Lotion,4,265.87,0.05,1010.31,M-Pesa
+TXN00992,2026-01-20,Mombasa,Food & Beverages,Sugar 1kg,5,168.92,0.02,827.71,M-Pesa
+TXN00993,2026-01-20,Nairobi,Household,Cleaning Brush,1,95.57,0.02,93.66,M-Pesa
+TXN00994,2026-01-21,Nairobi,Personal Care,Toothpaste,2,138.43,0.0,276.86,M-Pesa
+TXN00995,2026-01-21,Nairobi,Personal Care,Bathing Soap,2,91.34,0.0,182.68,Cash
+TXN00996,2026-01-22,Nakuru,Household,Dishwashing Liquid,1,164.33,0.1,147.9,M-Pesa
+TXN00997,2026-01-22,Nairobi,Electronics,Earphones,3,809.25,0.02,2379.2,M-Pesa
+TXN00998,2026-01-22,Voi,Electronics,Extension Cable,3,948.08,0.0,2844.24,M-Pesa
+TXN00999,2026-01-23,Nakuru,Clothing,Jeans,3,1694.96,0.02,4983.18,Card
+TXN01000,2026-01-23,Nakuru,Household,Laundry Detergent,3,259.03,0.05,738.24,Cash
+TXN01001,2026-01-23,Voi,Household,Laundry Detergent,1,258.46,0.0,258.46,M-Pesa
+TXN01002,2026-01-24,Kisumu,Personal Care,Shampoo,6,258.38,0.05,1472.77,Cash
+TXN01003,2026-01-24,Voi,Food & Beverages,Maize Flour 2kg,4,169.94,0.0,679.76,Cash
+TXN01004,2026-01-25,Voi,Personal Care,Body Lotion,6,312.42,0.05,1780.79,Card
+TXN01005,2026-01-25,Nakuru,Electronics,Phone Charger,6,617.72,0.0,3706.32,M-Pesa
+TXN01006,2026-01-25,Nakuru,Food & Beverages,Maize Flour 2kg,3,170.08,0.0,510.24,Card
+TXN01007,2026-01-26,Nairobi,Clothing,T-Shirt,2,674.81,0.0,1349.62,M-Pesa
+TXN01008,2026-01-26,Mombasa,Electronics,LED Bulb,6,225.66,0.0,1353.96,M-Pesa
+TXN01009,2026-01-27,Kisumu,Food & Beverages,Sugar 1kg,4,171.08,0.0,684.32,M-Pesa
+TXN01010,2026-01-27,Kisumu,Food & Beverages,Cooking Oil 1L,1,302.99,0.02,296.93,Card
+TXN01011,2026-01-27,Mombasa,Personal Care,Shampoo,3,228.22,0.0,684.66,Card
+TXN01012,2026-01-28,Nakuru,Household,Cleaning Brush,2,92.89,0.0,185.78,M-Pesa
+TXN01013,2026-01-28,Nairobi,Food & Beverages,Maize Flour 2kg,2,194.79,0.0,389.58,M-Pesa
+TXN01014,2026-01-29,Nairobi,Food & Beverages,Maize Flour 2kg,6,172.51,0.0,1035.06,M-Pesa
+TXN01015,2026-01-29,Mombasa,Food & Beverages,Milk 500ml,5,66.19,0.0,330.95,Cash
+TXN01016,2026-01-29,Nakuru,Food & Beverages,Maize Flour 2kg,1,187.79,0.02,184.03,M-Pesa
+TXN01017,2026-01-30,Nairobi,Food & Beverages,Maize Flour 2kg,4,188.58,0.0,754.32,M-Pesa
+TXN01018,2026-01-30,Nakuru,Electronics,Earphones,6,855.04,0.1,4617.22,M-Pesa
+TXN01019,2026-01-30,Mombasa,Food & Beverages,Rice 2kg,4,337.31,0.0,1349.24,Bank Transfer
+TXN01020,2026-01-31,Nakuru,Household,Laundry Detergent,5,249.34,0.0,1246.7,M-Pesa
+TXN01021,2026-01-31,Voi,Food & Beverages,Sugar 1kg,3,179.75,0.0,539.25,M-Pesa
+TXN01022,2026-02-01,Mombasa,Food & Beverages,Rice 2kg,1,369.71,0.0,369.71,Cash
+TXN01023,2026-02-01,Nakuru,Personal Care,Toothpaste,2,147.88,0.0,295.76,M-Pesa
+TXN01024,2026-02-01,Voi,Food & Beverages,Maize Flour 2kg,3,172.42,0.0,517.26,Cash
+TXN01025,2026-02-02,Nakuru,Personal Care,Body Lotion,4,300.9,0.0,1203.6,Cash
+TXN01026,2026-02-02,Nairobi,Electronics,Earphones,5,842.94,0.0,4214.7,M-Pesa
+TXN01027,2026-02-03,Nairobi,Household,Toilet Tissue,1,110.49,0.05,104.97,M-Pesa
+TXN01028,2026-02-03,Nairobi,Food & Beverages,Maize Flour 2kg,4,197.7,0.02,774.98,M-Pesa
+TXN01029,2026-02-03,Mombasa,Food & Beverages,Maize Flour 2kg,5,200.92,0.0,1004.6,M-Pesa
+TXN01030,2026-02-04,Mombasa,Household,Laundry Detergent,6,265.34,0.0,1592.04,M-Pesa
+TXN01031,2026-02-04,Mombasa,Food & Beverages,Rice 2kg,4,389.62,0.02,1527.31,Cash
+TXN01032,2026-02-05,Kisumu,Personal Care,Bathing Soap,2,88.79,0.02,174.03,M-Pesa
+TXN01033,2026-02-05,Kisumu,Food & Beverages,Sugar 1kg,3,157.9,0.0,473.7,M-Pesa
+TXN01034,2026-02-05,Nairobi,Household,Cleaning Brush,6,97.01,0.0,582.06,M-Pesa
+TXN01035,2026-02-06,Voi,Food & Beverages,Rice 2kg,5,359.7,0.0,1798.5,Card
+TXN01036,2026-02-06,Mombasa,Food & Beverages,Sugar 1kg,5,169.39,0.02,830.01,M-Pesa
+TXN01037,2026-02-06,Nairobi,Household,Dishwashing Liquid,5,153.46,0.0,767.3,M-Pesa
+TXN01038,2026-02-07,Nairobi,Household,Laundry Detergent,1,255.49,0.0,255.49,M-Pesa
+TXN01039,2026-02-07,Kisumu,Household,Dishwashing Liquid,3,176.25,0.0,528.75,M-Pesa
+TXN01040,2026-02-08,Kisumu,Food & Beverages,Maize Flour 2kg,1,180.75,0.02,177.13,M-Pesa
+TXN01041,2026-02-08,Mombasa,Personal Care,Bathing Soap,2,78.83,0.05,149.78,M-Pesa
+TXN01042,2026-02-08,Kisumu,Clothing,School Shirt,6,991.09,0.0,5946.54,M-Pesa
+TXN01043,2026-02-09,Nairobi,Household,Dishwashing Liquid,3,176.41,0.05,502.77,M-Pesa
+TXN01044,2026-02-09,Voi,Household,Toilet Tissue,2,131.64,0.0,263.28,Cash
+TXN01045,2026-02-10,Voi,Household,Dishwashing Liquid,6,149.59,0.05,852.66,M-Pesa
+TXN01046,2026-02-10,Voi,Household,Laundry Detergent,2,259.69,0.0,519.38,Cash
+TXN01047,2026-02-10,Kisumu,Food & Beverages,Milk 500ml,4,69.55,0.0,278.2,M-Pesa
+TXN01048,2026-02-11,Nairobi,Household,Dishwashing Liquid,1,174.04,0.02,170.56,Bank Transfer
+TXN01049,2026-02-11,Nakuru,Food & Beverages,Cooking Oil 1L,6,340.46,0.05,1940.62,Bank Transfer
+TXN01050,2026-02-12,Mombasa,Food & Beverages,Maize Flour 2kg,5,194.56,0.02,953.34,Bank Transfer
+TXN01051,2026-02-12,Kisumu,Food & Beverages,Rice 2kg,3,368.75,0.0,1106.25,M-Pesa
+TXN01052,2026-02-12,Voi,Personal Care,Toothpaste,6,148.48,0.02,873.06,Card
+TXN01053,2026-02-13,Nairobi,Clothing,Jeans,1,1905.07,0.0,1905.07,Cash
+TXN01054,2026-02-13,Nakuru,Household,Toilet Tissue,4,115.94,0.0,463.76,M-Pesa
+TXN01055,2026-02-13,Nairobi,Personal Care,Toothpaste,2,163.4,0.02,320.26,M-Pesa
+TXN01056,2026-02-14,Kisumu,Household,Laundry Detergent,6,255.46,0.0,1532.76,M-Pesa
+TXN01057,2026-02-14,Nakuru,Household,Toilet Tissue,3,114.02,0.02,335.22,Card
+TXN01058,2026-02-15,Nakuru,Clothing,Socks,3,175.83,0.02,516.94,Cash
+TXN01059,2026-02-15,Kisumu,Household,Toilet Tissue,5,128.94,0.05,612.47,M-Pesa
+TXN01060,2026-02-15,Nairobi,Food & Beverages,Rice 2kg,3,354.83,0.05,1011.27,M-Pesa
+TXN01061,2026-02-16,Nakuru,Food & Beverages,Maize Flour 2kg,4,184.32,0.0,737.28,M-Pesa
+TXN01062,2026-02-16,Nakuru,Household,Laundry Detergent,2,257.67,0.02,505.03,M-Pesa
+TXN01063,2026-02-17,Mombasa,Clothing,Socks,5,175.83,0.0,879.15,Card
+TXN01064,2026-02-17,Nairobi,Food & Beverages,Rice 2kg,3,382.01,0.05,1088.73,Cash
+TXN01065,2026-02-17,Nakuru,Food & Beverages,Maize Flour 2kg,6,175.53,0.0,1053.18,M-Pesa
+TXN01066,2026-02-18,Nairobi,Food & Beverages,Sugar 1kg,4,167.24,0.0,668.96,Cash
+TXN01067,2026-02-18,Mombasa,Electronics,Earphones,1,876.67,0.05,832.84,M-Pesa
+TXN01068,2026-02-18,Nakuru,Food & Beverages,Maize Flour 2kg,4,172.61,0.02,676.63,M-Pesa
+TXN01069,2026-02-19,Nairobi,Personal Care,Bathing Soap,2,78.51,0.05,149.17,Card
+TXN01070,2026-02-19,Nakuru,Household,Cleaning Brush,1,95.95,0.0,95.95,Cash
+TXN01071,2026-02-20,Voi,Food & Beverages,Milk 500ml,4,68.5,0.05,260.3,M-Pesa
+TXN01072,2026-02-20,Nairobi,Food & Beverages,Cooking Oil 1L,3,324.27,0.0,972.81,M-Pesa
+TXN01073,2026-02-20,Nairobi,Food & Beverages,Sugar 1kg,6,176.77,0.0,1060.62,M-Pesa
+TXN01074,2026-02-21,Kisumu,Clothing,T-Shirt,4,713.29,0.05,2710.5,Cash
+TXN01075,2026-02-21,Nairobi,Food & Beverages,Maize Flour 2kg,1,190.44,0.0,190.44,Cash
+TXN01076,2026-02-22,Nairobi,Food & Beverages,Maize Flour 2kg,2,183.27,0.0,366.54,Cash
+TXN01077,2026-02-22,Mombasa,Household,Laundry Detergent,5,255.52,0.02,1252.05,Cash
+TXN01078,2026-02-22,Mombasa,Personal Care,Body Lotion,2,288.73,0.05,548.59,Cash
+TXN01079,2026-02-23,Nakuru,Clothing,Jeans,6,1800.55,0.02,10587.23,M-Pesa
+TXN01080,2026-02-23,Mombasa,Food & Beverages,Maize Flour 2kg,1,194.05,0.0,194.05,M-Pesa
+TXN01081,2026-02-24,Nakuru,Electronics,Phone Charger,3,710.9,0.02,2090.05,Card
+TXN01082,2026-02-24,Mombasa,Food & Beverages,Maize Flour 2kg,4,166.34,0.1,598.82,Cash
+TXN01083,2026-02-24,Nairobi,Electronics,Extension Cable,1,980.62,0.0,980.62,M-Pesa
+TXN01084,2026-02-25,Nairobi,Food & Beverages,Cooking Oil 1L,4,352.95,0.0,1411.8,Card
+TXN01085,2026-02-25,Nairobi,Electronics,Phone Charger,1,720.56,0.0,720.56,M-Pesa
+TXN01086,2026-02-25,Voi,Electronics,Phone Charger,1,621.32,0.05,590.25,M-Pesa
+TXN01087,2026-02-26,Nakuru,Personal Care,Shampoo,4,230.91,0.0,923.64,M-Pesa
+TXN01088,2026-02-26,Mombasa,Food & Beverages,Rice 2kg,2,355.86,0.1,640.55,M-Pesa
+TXN01089,2026-02-27,Nairobi,Household,Laundry Detergent,1,243.7,0.1,219.33,M-Pesa
+TXN01090,2026-02-27,Nairobi,Household,Toilet Tissue,2,113.35,0.02,222.17,Cash
+TXN01091,2026-02-27,Mombasa,Clothing,T-Shirt,2,773.22,0.0,1546.44,Card
+TXN01092,2026-02-28,Nakuru,Food & Beverages,Maize Flour 2kg,4,191.58,0.0,766.32,M-Pesa
+TXN01093,2026-02-28,Nakuru,Electronics,LED Bulb,1,209.44,0.0,209.44,M-Pesa
+TXN01094,2026-03-01,Voi,Clothing,School Shirt,2,959.98,0.0,1919.96,Card
+TXN01095,2026-03-01,Nairobi,Household,Cleaning Brush,5,98.33,0.0,491.65,Card
+TXN01096,2026-03-01,Nairobi,Personal Care,Bathing Soap,4,89.17,0.02,349.55,Cash
+TXN01097,2026-03-02,Kisumu,Household,Cleaning Brush,5,105.81,0.1,476.14,Cash
+TXN01098,2026-03-02,Voi,Personal Care,Bathing Soap,2,86.34,0.0,172.68,Bank Transfer
+TXN01099,2026-03-03,Nairobi,Clothing,Socks,4,174.75,0.02,685.02,Cash
+TXN01100,2026-03-03,Voi,Clothing,Jeans,3,1743.99,0.0,5231.97,M-Pesa
+TXN01101,2026-03-03,Kisumu,Food & Beverages,Rice 2kg,1,350.76,0.0,350.76,M-Pesa
+TXN01102,2026-03-04,Nairobi,Clothing,T-Shirt,2,659.2,0.0,1318.4,M-Pesa
+TXN01103,2026-03-04,Nairobi,Household,Laundry Detergent,1,279.26,0.0,279.26,Card
+TXN01104,2026-03-04,Voi,Food & Beverages,Maize Flour 2kg,2,194.71,0.0,389.42,M-Pesa
+TXN01105,2026-03-05,Mombasa,Food & Beverages,Cooking Oil 1L,6,335.48,0.02,1972.62,Cash
+TXN01106,2026-03-05,Kisumu,Personal Care,Body Lotion,1,306.93,0.02,300.79,M-Pesa
+TXN01107,2026-03-06,Voi,Food & Beverages,Rice 2kg,5,388.36,0.0,1941.8,Cash
+TXN01108,2026-03-06,Voi,Food & Beverages,Milk 500ml,3,67.97,0.0,203.91,M-Pesa
+TXN01109,2026-03-06,Nairobi,Clothing,T-Shirt,2,736.49,0.1,1325.68,M-Pesa
+TXN01110,2026-03-07,Kisumu,Household,Cleaning Brush,3,98.8,0.1,266.76,M-Pesa
+TXN01111,2026-03-07,Mombasa,Food & Beverages,Milk 500ml,6,61.57,0.05,350.95,Cash
+TXN01112,2026-03-08,Mombasa,Electronics,LED Bulb,3,210.86,0.05,600.95,M-Pesa
+TXN01113,2026-03-08,Nairobi,Household,Dishwashing Liquid,3,169.06,0.0,507.18,Card
+TXN01114,2026-03-08,Nairobi,Food & Beverages,Maize Flour 2kg,3,189.38,0.05,539.73,Cash
+TXN01115,2026-03-09,Nairobi,Food & Beverages,Cooking Oil 1L,3,354.7,0.05,1010.89,M-Pesa
+TXN01116,2026-03-09,Nairobi,Household,Cleaning Brush,1,104.36,0.05,99.14,M-Pesa
+TXN01117,2026-03-10,Mombasa,Food & Beverages,Sugar 1kg,1,180.94,0.02,177.32,Cash
+TXN01118,2026-03-10,Mombasa,Clothing,T-Shirt,1,708.19,0.0,708.19,M-Pesa
+TXN01119,2026-03-10,Mombasa,Personal Care,Toothpaste,1,142.64,0.05,135.51,Cash
+TXN01120,2026-03-11,Nairobi,Personal Care,Toothpaste,6,160.2,0.05,913.14,M-Pesa
+TXN01121,2026-03-11,Nairobi,Household,Laundry Detergent,3,250.92,0.0,752.76,M-Pesa
+TXN01122,2026-03-11,Kisumu,Food & Beverages,Cooking Oil 1L,2,342.52,0.02,671.34,M-Pesa
+TXN01123,2026-03-12,Voi,Clothing,T-Shirt,5,657.76,0.1,2959.92,Cash
+TXN01124,2026-03-12,Voi,Electronics,Earphones,2,883.76,0.0,1767.52,M-Pesa
+TXN01125,2026-03-13,Nairobi,Food & Beverages,Cooking Oil 1L,1,333.5,0.0,333.5,Cash
+TXN01126,2026-03-13,Nairobi,Food & Beverages,Sugar 1kg,2,182.83,0.05,347.38,M-Pesa
+TXN01127,2026-03-13,Voi,Electronics,Earphones,6,852.32,0.0,5113.92,Cash
+TXN01128,2026-03-14,Kisumu,Clothing,Jeans,5,1770.21,0.02,8674.03,M-Pesa
+TXN01129,2026-03-14,Nairobi,Electronics,Earphones,3,841.25,0.02,2473.28,Bank Transfer
+TXN01130,2026-03-15,Mombasa,Household,Toilet Tissue,3,119.88,0.0,359.64,Cash
+TXN01131,2026-03-15,Nairobi,Household,Laundry Detergent,3,260.85,0.0,782.55,M-Pesa
+TXN01132,2026-03-15,Mombasa,Household,Toilet Tissue,5,128.6,0.05,610.85,M-Pesa
+TXN01133,2026-03-16,Kisumu,Personal Care,Body Lotion,4,292.98,0.02,1148.48,M-Pesa
+TXN01134,2026-03-16,Nairobi,Household,Cleaning Brush,1,95.14,0.02,93.24,M-Pesa
+TXN01135,2026-03-16,Nairobi,Clothing,Socks,5,184.55,0.1,830.48,Cash
+TXN01136,2026-03-17,Nairobi,Food & Beverages,Milk 500ml,2,64.2,0.0,128.4,M-Pesa
+TXN01137,2026-03-17,Nairobi,Personal Care,Body Lotion,2,264.52,0.1,476.14,Card
+TXN01138,2026-03-18,Voi,Household,Dishwashing Liquid,1,165.58,0.02,162.27,Card
+TXN01139,2026-03-18,Mombasa,Personal Care,Bathing Soap,5,86.6,0.02,424.34,Bank Transfer
+TXN01140,2026-03-18,Nakuru,Household,Cleaning Brush,1,88.46,0.02,86.69,Card
+TXN01141,2026-03-19,Nairobi,Personal Care,Body Lotion,6,298.08,0.0,1788.48,M-Pesa
+TXN01142,2026-03-19,Nakuru,Food & Beverages,Maize Flour 2kg,3,172.87,0.1,466.75,M-Pesa
+TXN01143,2026-03-20,Mombasa,Personal Care,Toothpaste,3,142.19,0.0,426.57,M-Pesa
+TXN01144,2026-03-20,Voi,Food & Beverages,Cooking Oil 1L,1,308.32,0.05,292.9,M-Pesa
+TXN01145,2026-03-20,Nairobi,Household,Dishwashing Liquid,3,163.76,0.0,491.28,M-Pesa
+TXN01146,2026-03-21,Mombasa,Personal Care,Toothpaste,4,151.14,0.0,604.56,M-Pesa
+TXN01147,2026-03-21,Voi,Food & Beverages,Rice 2kg,2,380.01,0.0,760.02,Cash
+TXN01148,2026-03-22,Nairobi,Household,Laundry Detergent,5,276.87,0.1,1245.91,M-Pesa
+TXN01149,2026-03-22,Voi,Personal Care,Toothpaste,4,156.67,0.0,626.68,M-Pesa
+TXN01150,2026-03-22,Nairobi,Food & Beverages,Maize Flour 2kg,1,198.95,0.0,198.95,Card
+TXN01151,2026-03-23,Nairobi,Food & Beverages,Milk 500ml,4,68.85,0.0,275.4,Cash
+TXN01152,2026-03-23,Kisumu,Personal Care,Shampoo,5,268.19,0.0,1340.95,Cash
+TXN01153,2026-03-23,Mombasa,Personal Care,Toothpaste,5,160.49,0.05,762.33,Cash
+TXN01154,2026-03-24,Nairobi,Food & Beverages,Milk 500ml,4,69.57,0.05,264.37,M-Pesa
+TXN01155,2026-03-24,Mombasa,Food & Beverages,Cooking Oil 1L,2,311.07,0.05,591.03,Bank Transfer
+TXN01156,2026-03-25,Nairobi,Food & Beverages,Sugar 1kg,5,175.91,0.02,861.96,Cash
+TXN01157,2026-03-25,Nairobi,Clothing,Jeans,4,1680.43,0.0,6721.72,M-Pesa
+TXN01158,2026-03-25,Kisumu,Household,Dishwashing Liquid,4,159.44,0.05,605.87,Cash
+TXN01159,2026-03-26,Voi,Personal Care,Shampoo,6,249.38,0.1,1346.65,Cash
+TXN01160,2026-03-26,Mombasa,Personal Care,Bathing Soap,3,83.1,0.02,244.31,Card
+TXN01161,2026-03-27,Voi,Food & Beverages,Cooking Oil 1L,2,331.29,0.0,662.58,M-Pesa
+TXN01162,2026-03-27,Kisumu,Household,Cleaning Brush,2,98.76,0.02,193.57,M-Pesa
+TXN01163,2026-03-27,Kisumu,Food & Beverages,Rice 2kg,6,371.61,0.0,2229.66,M-Pesa
+TXN01164,2026-03-28,Mombasa,Electronics,Phone Charger,5,723.95,0.1,3257.78,Cash
+TXN01165,2026-03-28,Voi,Food & Beverages,Rice 2kg,4,374.24,0.0,1496.96,M-Pesa
+TXN01166,2026-03-29,Kisumu,Food & Beverages,Maize Flour 2kg,2,198.25,0.0,396.5,Card
+TXN01167,2026-03-29,Kisumu,Personal Care,Body Lotion,3,305.98,0.02,899.58,Card
+TXN01168,2026-03-29,Kisumu,Personal Care,Bathing Soap,4,93.33,0.0,373.32,M-Pesa
+TXN01169,2026-03-30,Voi,Food & Beverages,Sugar 1kg,4,158.9,0.1,572.04,Cash
+TXN01170,2026-03-30,Voi,Food & Beverages,Rice 2kg,6,358.67,0.0,2152.02,M-Pesa
+TXN01171,2026-03-30,Voi,Clothing,School Shirt,6,938.08,0.0,5628.48,M-Pesa
+TXN01172,2026-03-31,Voi,Personal Care,Bathing Soap,2,88.61,0.05,168.36,M-Pesa
+TXN01173,2026-03-31,Voi,Food & Beverages,Sugar 1kg,1,162.05,0.02,158.81,Cash
+TXN01174,2026-04-01,Voi,Clothing,T-Shirt,6,736.42,0.0,4418.52,M-Pesa
+TXN01175,2026-04-01,Nairobi,Clothing,Jeans,6,1793.49,0.0,10760.94,M-Pesa
+TXN01176,2026-04-01,Voi,Clothing,Socks,2,178.89,0.0,357.78,M-Pesa
+TXN01177,2026-04-02,Mombasa,Clothing,Jeans,1,1866.25,0.0,1866.25,M-Pesa
+TXN01178,2026-04-02,Nairobi,Food & Beverages,Maize Flour 2kg,1,179.16,0.05,170.2,Card
+TXN01179,2026-04-03,Mombasa,Household,Laundry Detergent,5,263.27,0.0,1316.35,M-Pesa
+TXN01180,2026-04-03,Voi,Electronics,Earphones,3,820.72,0.1,2215.94,Bank Transfer
+TXN01181,2026-04-03,Nairobi,Electronics,Earphones,6,917.14,0.0,5502.84,Cash
+TXN01182,2026-04-04,Nairobi,Personal Care,Bathing Soap,2,81.28,0.0,162.56,M-Pesa
+TXN01183,2026-04-04,Nairobi,Electronics,Earphones,5,896.95,0.0,4484.75,M-Pesa
+TXN01184,2026-04-04,Nairobi,Food & Beverages,Milk 500ml,1,64.21,0.0,64.21,M-Pesa
+TXN01185,2026-04-05,Mombasa,Food & Beverages,Cooking Oil 1L,1,335.45,0.02,328.74,M-Pesa
+TXN01186,2026-04-05,Kisumu,Clothing,School Shirt,4,1003.03,0.0,4012.12,Card
+TXN01187,2026-04-06,Mombasa,Household,Dishwashing Liquid,5,154.56,0.02,757.34,M-Pesa
+TXN01188,2026-04-06,Mombasa,Clothing,School Shirt,6,929.26,0.1,5018.0,M-Pesa
+TXN01189,2026-04-06,Voi,Clothing,Socks,2,181.82,0.02,356.37,M-Pesa
+TXN01190,2026-04-07,Nairobi,Food & Beverages,Sugar 1kg,5,161.02,0.0,805.1,M-Pesa
+TXN01191,2026-04-07,Nakuru,Household,Dishwashing Liquid,5,171.69,0.0,858.45,Cash
+TXN01192,2026-04-08,Nairobi,Food & Beverages,Cooking Oil 1L,5,341.01,0.02,1670.95,Cash
+TXN01193,2026-04-08,Nakuru,Clothing,Jeans,4,1947.14,0.02,7632.79,Bank Transfer
+TXN01194,2026-04-08,Nairobi,Food & Beverages,Maize Flour 2kg,1,186.71,0.0,186.71,Cash
+TXN01195,2026-04-09,Nairobi,Clothing,T-Shirt,3,744.51,0.0,2233.53,M-Pesa
+TXN01196,2026-04-09,Mombasa,Household,Dishwashing Liquid,4,170.73,0.02,669.26,M-Pesa
+TXN01197,2026-04-10,Mombasa,Food & Beverages,Rice 2kg,6,397.61,0.0,2385.66,M-Pesa
+TXN01198,2026-04-10,Mombasa,Personal Care,Toothpaste,3,140.02,0.0,420.06,M-Pesa
+TXN01199,2026-04-10,Nairobi,Food & Beverages,Sugar 1kg,4,174.31,0.0,697.24,M-Pesa
+TXN01200,2026-04-11,Nairobi,Electronics,Earphones,6,804.21,0.05,4584.0,Cash
+TXN01201,2026-04-11,Nairobi,Food & Beverages,Cooking Oil 1L,3,294.76,0.1,795.85,M-Pesa
+TXN01202,2026-04-11,Nairobi,Household,Laundry Detergent,1,238.68,0.02,233.91,Cash
+TXN01203,2026-04-12,Nairobi,Personal Care,Shampoo,4,259.93,0.0,1039.72,Cash
+TXN01204,2026-04-12,Nairobi,Food & Beverages,Maize Flour 2kg,2,173.3,0.0,346.6,M-Pesa
+TXN01205,2026-04-13,Mombasa,Personal Care,Body Lotion,1,259.11,0.0,259.11,Bank Transfer
+TXN01206,2026-04-13,Nairobi,Food & Beverages,Maize Flour 2kg,2,172.68,0.0,345.36,Cash
+TXN01207,2026-04-13,Nairobi,Food & Beverages,Sugar 1kg,4,172.79,0.05,656.6,M-Pesa
+TXN01208,2026-04-14,Nakuru,Personal Care,Body Lotion,5,283.66,0.1,1276.47,M-Pesa
+TXN01209,2026-04-14,Nakuru,Electronics,LED Bulb,4,225.93,0.0,903.72,Cash
+TXN01210,2026-04-15,Nairobi,Household,Toilet Tissue,1,121.16,0.05,115.1,M-Pesa
+TXN01211,2026-04-15,Nairobi,Clothing,Socks,5,185.28,0.0,926.4,M-Pesa
+TXN01212,2026-04-15,Nakuru,Food & Beverages,Cooking Oil 1L,4,352.83,0.0,1411.32,Card
+TXN01213,2026-04-16,Mombasa,Food & Beverages,Rice 2kg,2,382.31,0.05,726.39,Cash
+TXN01214,2026-04-16,Voi,Personal Care,Toothpaste,5,159.56,0.0,797.8,M-Pesa
+TXN01215,2026-04-17,Nairobi,Clothing,T-Shirt,6,755.64,0.0,4533.84,M-Pesa
+TXN01216,2026-04-17,Nairobi,Food & Beverages,Cooking Oil 1L,2,347.45,0.0,694.9,Bank Transfer
+TXN01217,2026-04-17,Nairobi,Personal Care,Bathing Soap,1,93.63,0.02,91.76,Cash
+TXN01218,2026-04-18,Voi,Clothing,Jeans,3,1847.28,0.0,5541.84,Cash
+TXN01219,2026-04-18,Nairobi,Food & Beverages,Maize Flour 2kg,3,179.53,0.0,538.59,Cash
+TXN01220,2026-04-18,Nairobi,Food & Beverages,Sugar 1kg,2,185.96,0.1,334.73,M-Pesa
+TXN01221,2026-04-19,Kisumu,Food & Beverages,Milk 500ml,1,64.91,0.05,61.66,M-Pesa
+TXN01222,2026-04-19,Mombasa,Clothing,Socks,3,175.56,0.0,526.68,Card
+TXN01223,2026-04-20,Nairobi,Food & Beverages,Cooking Oil 1L,4,319.3,0.05,1213.34,M-Pesa
+TXN01224,2026-04-20,Nakuru,Food & Beverages,Milk 500ml,6,66.91,0.0,401.46,M-Pesa
+TXN01225,2026-04-20,Mombasa,Food & Beverages,Milk 500ml,4,64.22,0.0,256.88,M-Pesa
+TXN01226,2026-04-21,Nairobi,Food & Beverages,Milk 500ml,1,72.19,0.02,70.75,M-Pesa
+TXN01227,2026-04-21,Nairobi,Personal Care,Toothpaste,1,146.28,0.02,143.35,Cash
+TXN01228,2026-04-22,Mombasa,Clothing,Socks,5,172.23,0.0,861.15,Cash
+TXN01229,2026-04-22,Nairobi,Clothing,Jeans,6,1763.36,0.05,10051.15,Cash
+TXN01230,2026-04-22,Nairobi,Household,Toilet Tissue,1,112.3,0.1,101.07,M-Pesa
+TXN01231,2026-04-23,Voi,Food & Beverages,Milk 500ml,3,72.08,0.0,216.24,Cash
+TXN01232,2026-04-23,Mombasa,Household,Cleaning Brush,1,88.05,0.0,88.05,M-Pesa
+TXN01233,2026-04-24,Mombasa,Food & Beverages,Cooking Oil 1L,5,349.15,0.05,1658.46,M-Pesa
+TXN01234,2026-04-24,Mombasa,Clothing,T-Shirt,5,719.23,0.0,3596.15,M-Pesa
+TXN01235,2026-04-24,Nairobi,Household,Cleaning Brush,1,105.63,0.02,103.52,M-Pesa
+TXN01236,2026-04-25,Nairobi,Electronics,Earphones,5,798.18,0.02,3911.08,Card
+TXN01237,2026-04-25,Voi,Food & Beverages,Maize Flour 2kg,6,182.21,0.0,1093.26,M-Pesa
+TXN01238,2026-04-25,Nakuru,Food & Beverages,Milk 500ml,3,69.53,0.0,208.59,M-Pesa
+TXN01239,2026-04-26,Nairobi,Personal Care,Shampoo,6,260.76,0.02,1533.27,M-Pesa
+TXN01240,2026-04-26,Mombasa,Food & Beverages,Sugar 1kg,3,159.44,0.0,478.32,Card
+TXN01241,2026-04-27,Voi,Clothing,School Shirt,5,1009.65,0.0,5048.25,Cash
+TXN01242,2026-04-27,Mombasa,Personal Care,Toothpaste,3,152.18,0.0,456.54,M-Pesa
+TXN01243,2026-04-27,Kisumu,Household,Laundry Detergent,4,277.79,0.0,1111.16,Cash
+TXN01244,2026-04-28,Voi,Food & Beverages,Cooking Oil 1L,4,325.26,0.02,1275.02,Card
+TXN01245,2026-04-28,Kisumu,Clothing,Socks,1,173.26,0.0,173.26,Cash
+TXN01246,2026-04-29,Mombasa,Food & Beverages,Rice 2kg,5,356.65,0.0,1783.25,M-Pesa
+TXN01247,2026-04-29,Nairobi,Household,Dishwashing Liquid,2,160.79,0.05,305.5,Card
+TXN01248,2026-04-29,Mombasa,Household,Laundry Detergent,5,244.68,0.05,1162.23,M-Pesa
+TXN01249,2026-04-30,Kisumu,Food & Beverages,Maize Flour 2kg,1,199.69,0.1,179.72,M-Pesa
+TXN01250,2026-04-30,Nairobi,Clothing,School Shirt,5,937.13,0.0,4685.65,M-Pesa
+TXN01251,2026-04-30,Nairobi,Household,Toilet Tissue,5,114.92,0.0,574.6,Cash
+TXN01252,2026-05-01,Nairobi,Clothing,School Shirt,6,992.09,0.02,5833.49,M-Pesa
+TXN01253,2026-05-01,Nakuru,Food & Beverages,Milk 500ml,5,69.11,0.0,345.55,Cash
+TXN01254,2026-05-02,Nairobi,Food & Beverages,Milk 500ml,1,60.57,0.0,60.57,M-Pesa
+TXN01255,2026-05-02,Mombasa,Food & Beverages,Maize Flour 2kg,2,193.7,0.05,368.03,M-Pesa
+TXN01256,2026-05-02,Mombasa,Food & Beverages,Milk 500ml,1,64.89,0.0,64.89,Bank Transfer
+TXN01257,2026-05-03,Nakuru,Household,Dishwashing Liquid,5,151.34,0.0,756.7,M-Pesa
+TXN01258,2026-05-03,Nairobi,Personal Care,Toothpaste,6,154.52,0.0,927.12,M-Pesa
+TXN01259,2026-05-04,Mombasa,Food & Beverages,Milk 500ml,1,71.29,0.02,69.86,M-Pesa
+TXN01260,2026-05-04,Nakuru,Personal Care,Shampoo,6,235.16,0.0,1410.96,Card
+TXN01261,2026-05-04,Mombasa,Clothing,T-Shirt,2,660.84,0.0,1321.68,Card
+TXN01262,2026-05-05,Nairobi,Food & Beverages,Milk 500ml,4,71.58,0.1,257.69,Card
+TXN01263,2026-05-05,Nakuru,Food & Beverages,Cooking Oil 1L,3,294.96,0.1,796.39,M-Pesa
+TXN01264,2026-05-06,Mombasa,Food & Beverages,Rice 2kg,3,349.81,0.05,996.96,Cash
+TXN01265,2026-05-06,Nairobi,Household,Cleaning Brush,3,90.17,0.1,243.46,M-Pesa
+TXN01266,2026-05-06,Nairobi,Food & Beverages,Milk 500ml,6,70.48,0.05,401.74,Card
+TXN01267,2026-05-07,Nakuru,Food & Beverages,Sugar 1kg,5,170.15,0.02,833.74,Bank Transfer
+TXN01268,2026-05-07,Kisumu,Household,Dishwashing Liquid,4,175.91,0.1,633.28,M-Pesa
+TXN01269,2026-05-07,Nairobi,Food & Beverages,Milk 500ml,6,69.79,0.02,410.37,M-Pesa
+TXN01270,2026-05-08,Kisumu,Household,Cleaning Brush,5,92.98,0.02,455.6,Card
+TXN01271,2026-05-08,Nairobi,Food & Beverages,Cooking Oil 1L,5,301.22,0.0,1506.1,M-Pesa
+TXN01272,2026-05-09,Nairobi,Clothing,School Shirt,6,883.3,0.05,5034.81,Cash
+TXN01273,2026-05-09,Nairobi,Clothing,School Shirt,4,896.1,0.0,3584.4,Card
+TXN01274,2026-05-09,Mombasa,Household,Dishwashing Liquid,3,148.19,0.05,422.34,Cash
+TXN01275,2026-05-10,Mombasa,Personal Care,Bathing Soap,2,79.28,0.0,158.56,Cash
+TXN01276,2026-05-10,Mombasa,Electronics,LED Bulb,2,225.64,0.0,451.28,Cash
+TXN01277,2026-05-11,Nairobi,Electronics,LED Bulb,5,208.67,0.02,1022.48,Bank Transfer
+TXN01278,2026-05-11,Kisumu,Personal Care,Body Lotion,6,265.74,0.0,1594.44,M-Pesa
+TXN01279,2026-05-11,Nakuru,Personal Care,Body Lotion,4,313.15,0.0,1252.6,M-Pesa
+TXN01280,2026-05-12,Nakuru,Household,Laundry Detergent,4,243.27,0.1,875.77,Bank Transfer
+TXN01281,2026-05-12,Voi,Clothing,School Shirt,5,959.82,0.05,4559.15,Card
+TXN01282,2026-05-13,Voi,Household,Dishwashing Liquid,5,159.17,0.0,795.85,M-Pesa
+TXN01283,2026-05-13,Mombasa,Household,Cleaning Brush,2,92.1,0.02,180.52,Card
+TXN01284,2026-05-13,Nairobi,Food & Beverages,Cooking Oil 1L,4,304.64,0.0,1218.56,Cash
+TXN01285,2026-05-14,Mombasa,Household,Cleaning Brush,4,90.84,0.0,363.36,Cash
+TXN01286,2026-05-14,Mombasa,Household,Dishwashing Liquid,5,160.83,0.0,804.15,M-Pesa
+TXN01287,2026-05-14,Mombasa,Household,Laundry Detergent,5,268.46,0.0,1342.3,Card
+TXN01288,2026-05-15,Voi,Food & Beverages,Sugar 1kg,3,185.52,0.0,556.56,M-Pesa
+TXN01289,2026-05-15,Mombasa,Personal Care,Toothpaste,1,157.65,0.0,157.65,M-Pesa
+TXN01290,2026-05-16,Voi,Electronics,Extension Cable,3,960.93,0.0,2882.79,M-Pesa
+TXN01291,2026-05-16,Kisumu,Household,Cleaning Brush,3,102.91,0.05,293.29,Cash
+TXN01292,2026-05-16,Nakuru,Household,Cleaning Brush,4,92.87,0.05,352.91,M-Pesa
+TXN01293,2026-05-17,Voi,Clothing,School Shirt,6,954.65,0.05,5441.5,M-Pesa
+TXN01294,2026-05-17,Mombasa,Food & Beverages,Sugar 1kg,4,168.35,0.05,639.73,M-Pesa
+TXN01295,2026-05-18,Nakuru,Personal Care,Toothpaste,1,159.83,0.0,159.83,Cash
+TXN01296,2026-05-18,Nairobi,Food & Beverages,Cooking Oil 1L,1,300.04,0.1,270.04,M-Pesa
+TXN01297,2026-05-18,Kisumu,Food & Beverages,Sugar 1kg,6,163.25,0.02,959.91,M-Pesa
+TXN01298,2026-05-19,Nairobi,Household,Cleaning Brush,2,94.6,0.1,170.28,Card
+TXN01299,2026-05-19,Mombasa,Household,Cleaning Brush,2,100.94,0.0,201.88,M-Pesa
+TXN01300,2026-05-20,Mombasa,Personal Care,Bathing Soap,5,82.33,0.05,391.07,M-Pesa
+TXN01301,2026-05-20,Mombasa,Food & Beverages,Milk 500ml,5,64.4,0.0,322.0,Cash
+TXN01302,2026-05-20,Voi,Electronics,Extension Cable,3,998.11,0.0,2994.33,Cash
+TXN01303,2026-05-21,Nairobi,Personal Care,Body Lotion,2,288.63,0.0,577.26,Cash
+TXN01304,2026-05-21,Mombasa,Clothing,School Shirt,3,997.16,0.02,2931.65,M-Pesa
+TXN01305,2026-05-21,Kisumu,Clothing,School Shirt,2,1024.15,0.0,2048.3,M-Pesa
+TXN01306,2026-05-22,Nairobi,Clothing,Socks,5,168.84,0.02,827.32,M-Pesa
+TXN01307,2026-05-22,Nakuru,Food & Beverages,Cooking Oil 1L,5,341.85,0.0,1709.25,M-Pesa
+TXN01308,2026-05-23,Nairobi,Food & Beverages,Sugar 1kg,4,160.04,0.0,640.16,M-Pesa
+TXN01309,2026-05-23,Nairobi,Food & Beverages,Maize Flour 2kg,5,185.29,0.05,880.13,M-Pesa
+TXN01310,2026-05-23,Kisumu,Food & Beverages,Milk 500ml,5,62.36,0.0,311.8,Cash
+TXN01311,2026-05-24,Kisumu,Personal Care,Shampoo,1,226.91,0.0,226.91,M-Pesa
+TXN01312,2026-05-24,Voi,Food & Beverages,Rice 2kg,2,373.59,0.02,732.24,M-Pesa
+TXN01313,2026-05-25,Nairobi,Food & Beverages,Rice 2kg,1,370.22,0.0,370.22,Cash
+TXN01314,2026-05-25,Mombasa,Clothing,School Shirt,6,925.94,0.0,5555.64,Cash
+TXN01315,2026-05-25,Nairobi,Food & Beverages,Milk 500ml,3,63.67,0.0,191.01,Cash
+TXN01316,2026-05-26,Mombasa,Household,Dishwashing Liquid,6,150.5,0.0,903.0,Cash
+TXN01317,2026-05-26,Mombasa,Personal Care,Bathing Soap,1,94.49,0.0,94.49,Cash
+TXN01318,2026-05-26,Nairobi,Clothing,Socks,4,199.97,0.0,799.88,Cash
+TXN01319,2026-05-27,Nairobi,Household,Laundry Detergent,3,279.24,0.0,837.72,Card
+TXN01320,2026-05-27,Nakuru,Clothing,Jeans,6,1974.55,0.0,11847.3,M-Pesa
+TXN01321,2026-05-28,Kisumu,Personal Care,Body Lotion,3,303.17,0.02,891.32,M-Pesa
+TXN01322,2026-05-28,Mombasa,Food & Beverages,Milk 500ml,3,59.86,0.02,175.99,M-Pesa
+TXN01323,2026-05-28,Mombasa,Food & Beverages,Milk 500ml,2,67.9,0.0,135.8,M-Pesa
+TXN01324,2026-05-29,Nairobi,Food & Beverages,Maize Flour 2kg,4,171.64,0.0,686.56,M-Pesa
+TXN01325,2026-05-29,Mombasa,Personal Care,Bathing Soap,2,94.06,0.0,188.12,Card
+TXN01326,2026-05-30,Kisumu,Personal Care,Body Lotion,4,307.26,0.0,1229.04,Cash
+TXN01327,2026-05-30,Voi,Food & Beverages,Sugar 1kg,2,159.96,0.05,303.92,M-Pesa
+TXN01328,2026-05-30,Nairobi,Personal Care,Shampoo,5,228.52,0.05,1085.47,Card
+TXN01329,2026-05-31,Nairobi,Food & Beverages,Cooking Oil 1L,1,335.17,0.0,335.17,M-Pesa
+TXN01330,2026-05-31,Nakuru,Electronics,Extension Cable,6,979.0,0.1,5286.6,M-Pesa
+TXN01331,2026-06-01,Kisumu,Household,Laundry Detergent,6,276.35,0.1,1492.29,M-Pesa
+TXN01332,2026-06-01,Nairobi,Clothing,School Shirt,6,1000.56,0.05,5703.19,Card
+TXN01333,2026-06-01,Voi,Food & Beverages,Cooking Oil 1L,6,297.95,0.0,1787.7,M-Pesa
+TXN01334,2026-06-02,Mombasa,Food & Beverages,Milk 500ml,6,67.07,0.05,382.3,M-Pesa
+TXN01335,2026-06-02,Kisumu,Electronics,Phone Charger,5,668.91,0.05,3177.32,Cash
+TXN01336,2026-06-02,Voi,Clothing,School Shirt,5,1002.61,0.0,5013.05,M-Pesa
+TXN01337,2026-06-03,Mombasa,Electronics,Phone Charger,5,641.03,0.02,3141.05,M-Pesa
+TXN01338,2026-06-03,Mombasa,Clothing,T-Shirt,3,678.3,0.0,2034.9,Cash
+TXN01339,2026-06-04,Nairobi,Clothing,Jeans,4,1868.81,0.0,7475.24,M-Pesa
+TXN01340,2026-06-04,Voi,Food & Beverages,Milk 500ml,6,65.38,0.0,392.28,Card
+TXN01341,2026-06-04,Nakuru,Food & Beverages,Maize Flour 2kg,3,195.85,0.0,587.55,M-Pesa
+TXN01342,2026-06-05,Mombasa,Personal Care,Bathing Soap,6,87.54,0.02,514.74,Cash
+TXN01343,2026-06-05,Nairobi,Clothing,Jeans,5,1992.93,0.02,9765.36,M-Pesa
+TXN01344,2026-06-06,Nairobi,Personal Care,Body Lotion,6,293.79,0.0,1762.74,Cash
+TXN01345,2026-06-06,Voi,Clothing,Socks,1,170.19,0.0,170.19,Bank Transfer
+TXN01346,2026-06-06,Nakuru,Household,Laundry Detergent,4,241.35,0.0,965.4,M-Pesa
+TXN01347,2026-06-07,Mombasa,Food & Beverages,Rice 2kg,2,401.65,0.1,722.97,Cash
+TXN01348,2026-06-07,Nakuru,Food & Beverages,Milk 500ml,4,61.44,0.05,233.47,M-Pesa
+TXN01349,2026-06-08,Mombasa,Household,Laundry Detergent,1,246.96,0.0,246.96,Bank Transfer
+TXN01350,2026-06-08,Nairobi,Food & Beverages,Maize Flour 2kg,6,168.39,0.0,1010.34,Card
+TXN01351,2026-06-08,Nairobi,Food & Beverages,Milk 500ml,2,69.53,0.02,136.28,M-Pesa
+TXN01352,2026-06-09,Mombasa,Food & Beverages,Rice 2kg,6,374.46,0.02,2201.82,M-Pesa
+TXN01353,2026-06-09,Nairobi,Clothing,T-Shirt,5,661.76,0.05,3143.36,M-Pesa
+TXN01354,2026-06-09,Nairobi,Household,Dishwashing Liquid,5,159.24,0.02,780.28,M-Pesa
+TXN01355,2026-06-10,Nairobi,Clothing,T-Shirt,3,702.71,0.02,2065.97,M-Pesa
+TXN01356,2026-06-10,Mombasa,Personal Care,Shampoo,6,259.21,0.05,1477.5,M-Pesa
+TXN01357,2026-06-11,Mombasa,Household,Laundry Detergent,1,268.49,0.0,268.49,M-Pesa
+TXN01358,2026-06-11,Mombasa,Food & Beverages,Milk 500ml,3,67.66,0.02,198.92,M-Pesa
+TXN01359,2026-06-11,Nairobi,Electronics,LED Bulb,1,224.96,0.0,224.96,Card
+TXN01360,2026-06-12,Mombasa,Personal Care,Toothpaste,6,164.14,0.0,984.84,M-Pesa
+TXN01361,2026-06-12,Mombasa,Household,Toilet Tissue,4,115.98,0.0,463.92,Cash
+TXN01362,2026-06-13,Nakuru,Personal Care,Body Lotion,6,268.94,0.0,1613.64,Cash
+TXN01363,2026-06-13,Nairobi,Personal Care,Bathing Soap,4,79.48,0.05,302.02,M-Pesa
+TXN01364,2026-06-13,Nairobi,Household,Dishwashing Liquid,3,155.35,0.05,442.75,M-Pesa
+TXN01365,2026-06-14,Nairobi,Household,Laundry Detergent,6,248.69,0.0,1492.14,Cash
+TXN01366,2026-06-14,Nakuru,Personal Care,Shampoo,6,226.27,0.05,1289.74,M-Pesa
+TXN01367,2026-06-14,Voi,Personal Care,Shampoo,2,242.3,0.0,484.6,Bank Transfer
+TXN01368,2026-06-15,Mombasa,Food & Beverages,Milk 500ml,4,63.7,0.0,254.8,M-Pesa
+TXN01369,2026-06-15,Nairobi,Personal Care,Toothpaste,6,150.86,0.1,814.64,Cash
+TXN01370,2026-06-16,Nairobi,Food & Beverages,Maize Flour 2kg,1,196.27,0.02,192.34,Cash
+TXN01371,2026-06-16,Mombasa,Food & Beverages,Rice 2kg,5,354.81,0.05,1685.35,M-Pesa
+TXN01372,2026-06-16,Mombasa,Personal Care,Bathing Soap,1,94.34,0.02,92.45,M-Pesa
+TXN01373,2026-06-17,Nakuru,Clothing,Socks,4,197.77,0.0,791.08,M-Pesa
+TXN01374,2026-06-17,Nakuru,Personal Care,Shampoo,3,223.64,0.1,603.83,M-Pesa
+TXN01375,2026-06-18,Mombasa,Clothing,Socks,2,171.17,0.0,342.34,M-Pesa
+TXN01376,2026-06-18,Nairobi,Household,Laundry Detergent,1,266.53,0.05,253.2,M-Pesa
+TXN01377,2026-06-18,Mombasa,Electronics,Extension Cable,2,964.71,0.02,1890.83,M-Pesa
+TXN01378,2026-06-19,Nakuru,Electronics,Earphones,6,895.21,0.1,4834.13,M-Pesa
+TXN01379,2026-06-19,Nakuru,Personal Care,Shampoo,3,244.2,0.0,732.6,Cash
+TXN01380,2026-06-20,Nakuru,Food & Beverages,Milk 500ml,3,65.29,0.02,191.95,M-Pesa
+TXN01381,2026-06-20,Voi,Household,Laundry Detergent,4,249.67,0.0,998.68,M-Pesa
+TXN01382,2026-06-20,Kisumu,Household,Dishwashing Liquid,6,158.38,0.0,950.28,Card
+TXN01383,2026-06-21,Nairobi,Household,Toilet Tissue,1,126.92,0.0,126.92,M-Pesa
+TXN01384,2026-06-21,Mombasa,Food & Beverages,Maize Flour 2kg,3,190.97,0.0,572.91,M-Pesa
+TXN01385,2026-06-21,Mombasa,Electronics,LED Bulb,1,232.84,0.02,228.18,Bank Transfer
+TXN01386,2026-06-22,Mombasa,Clothing,Socks,2,166.72,0.0,333.44,M-Pesa
+TXN01387,2026-06-22,Voi,Clothing,T-Shirt,6,686.82,0.0,4120.92,M-Pesa
+TXN01388,2026-06-23,Nairobi,Food & Beverages,Milk 500ml,6,71.07,0.0,426.42,M-Pesa
+TXN01389,2026-06-23,Voi,Electronics,LED Bulb,3,210.84,0.02,619.87,Cash
+TXN01390,2026-06-23,Nairobi,Food & Beverages,Cooking Oil 1L,5,347.39,0.0,1736.95,Cash
+TXN01391,2026-06-24,Kisumu,Food & Beverages,Cooking Oil 1L,4,337.4,0.0,1349.6,M-Pesa
+TXN01392,2026-06-24,Nakuru,Personal Care,Body Lotion,1,258.9,0.0,258.9,Card
+TXN01393,2026-06-25,Nairobi,Electronics,Extension Cable,2,922.58,0.05,1752.9,M-Pesa
+TXN01394,2026-06-25,Nairobi,Clothing,T-Shirt,1,668.05,0.05,634.65,M-Pesa
+TXN01395,2026-06-25,Mombasa,Household,Cleaning Brush,6,89.67,0.05,511.12,M-Pesa
+TXN01396,2026-06-26,Nairobi,Household,Dishwashing Liquid,4,153.79,0.0,615.16,M-Pesa
+TXN01397,2026-06-26,Nairobi,Personal Care,Bathing Soap,6,85.16,0.0,510.96,M-Pesa
+TXN01398,2026-06-27,Nakuru,Food & Beverages,Rice 2kg,2,343.58,0.0,687.16,Cash
+TXN01399,2026-06-27,Nairobi,Household,Toilet Tissue,4,126.46,0.0,505.84,Cash
+TXN01400,2026-06-27,Nakuru,Food & Beverages,Maize Flour 2kg,4,185.3,0.05,704.14,Cash
+TXN01401,2026-06-28,Nakuru,Household,Toilet Tissue,2,124.52,0.05,236.59,Cash
+TXN01402,2026-06-28,Nairobi,Food & Beverages,Cooking Oil 1L,5,350.73,0.02,1718.58,M-Pesa
+TXN01403,2026-06-28,Nakuru,Personal Care,Body Lotion,2,262.57,0.05,498.88,Card
+TXN01404,2026-06-29,Nairobi,Food & Beverages,Maize Flour 2kg,1,175.68,0.05,166.9,Bank Transfer
+TXN01405,2026-06-29,Nakuru,Food & Beverages,Cooking Oil 1L,4,344.96,0.0,1379.84,Cash
+TXN01406,2026-06-30,Kisumu,Food & Beverages,Cooking Oil 1L,1,350.86,0.02,343.84,Cash
+TXN01407,2026-06-30,Kisumu,Household,Dishwashing Liquid,5,177.2,0.0,886.0,M-Pesa
+TXN01408,2026-06-30,Nairobi,Food & Beverages,Sugar 1kg,3,185.77,0.0,557.31,Cash
+TXN01409,2026-07-01,Voi,Food & Beverages,Cooking Oil 1L,5,354.68,0.0,1773.4,Bank Transfer
+TXN01410,2026-07-01,Nairobi,Food & Beverages,Sugar 1kg,1,188.77,0.05,179.33,M-Pesa
+TXN01411,2026-07-02,Nairobi,Clothing,Socks,4,189.3,0.05,719.34,M-Pesa
+TXN01412,2026-07-02,Nairobi,Household,Laundry Detergent,4,256.12,0.0,1024.48,Cash
+TXN01413,2026-07-02,Kisumu,Household,Cleaning Brush,1,92.78,0.0,92.78,M-Pesa
+TXN01414,2026-07-03,Kisumu,Food & Beverages,Rice 2kg,5,332.58,0.0,1662.9,M-Pesa
+TXN01415,2026-07-03,Kisumu,Electronics,Extension Cable,6,997.55,0.0,5985.3,Cash
+TXN01416,2026-07-04,Nairobi,Food & Beverages,Sugar 1kg,6,170.14,0.05,969.8,M-Pesa
+TXN01417,2026-07-04,Voi,Food & Beverages,Maize Flour 2kg,6,185.64,0.0,1113.84,Cash
+TXN01418,2026-07-04,Nairobi,Food & Beverages,Rice 2kg,4,380.24,0.0,1520.96,M-Pesa
+TXN01419,2026-07-05,Nairobi,Clothing,School Shirt,6,928.73,0.0,5572.38,Bank Transfer
+TXN01420,2026-07-05,Nairobi,Household,Laundry Detergent,4,276.44,0.0,1105.76,M-Pesa
+TXN01421,2026-07-05,Voi,Personal Care,Bathing Soap,3,94.65,0.0,283.95,Card
+TXN01422,2026-07-06,Nairobi,Electronics,Phone Charger,5,695.35,0.0,3476.75,M-Pesa
+TXN01423,2026-07-06,Voi,Food & Beverages,Rice 2kg,6,384.42,0.0,2306.52,Card
+TXN01424,2026-07-07,Mombasa,Food & Beverages,Maize Flour 2kg,2,172.17,0.0,344.34,Bank Transfer
+TXN01425,2026-07-07,Kisumu,Food & Beverages,Sugar 1kg,4,181.76,0.02,712.5,Cash
+TXN01426,2026-07-07,Kisumu,Personal Care,Toothpaste,4,161.97,0.02,634.92,M-Pesa
+TXN01427,2026-07-08,Mombasa,Personal Care,Shampoo,5,235.2,0.05,1117.2,M-Pesa
+TXN01428,2026-07-08,Nakuru,Clothing,T-Shirt,2,702.17,0.0,1404.34,M-Pesa
+TXN01429,2026-07-09,Kisumu,Personal Care,Bathing Soap,5,88.87,0.05,422.13,M-Pesa
+TXN01430,2026-07-09,Nairobi,Clothing,T-Shirt,4,647.16,0.0,2588.64,M-Pesa
+TXN01431,2026-07-09,Kisumu,Personal Care,Bathing Soap,3,87.28,0.0,261.84,M-Pesa
+TXN01432,2026-07-10,Nairobi,Food & Beverages,Cooking Oil 1L,3,325.52,0.02,957.03,M-Pesa
+TXN01433,2026-07-10,Nairobi,Clothing,Socks,3,168.37,0.05,479.85,Cash
+TXN01434,2026-07-10,Mombasa,Household,Laundry Detergent,3,256.82,0.0,770.46,Bank Transfer
+TXN01435,2026-07-11,Mombasa,Personal Care,Body Lotion,3,270.05,0.02,793.95,M-Pesa
+TXN01436,2026-07-11,Voi,Food & Beverages,Maize Flour 2kg,5,188.74,0.0,943.7,Cash
+TXN01437,2026-07-12,Nakuru,Household,Dishwashing Liquid,5,152.9,0.02,749.21,Cash
+TXN01438,2026-07-12,Mombasa,Food & Beverages,Milk 500ml,5,64.26,0.0,321.3,Card
+TXN01439,2026-07-12,Voi,Household,Cleaning Brush,6,97.06,0.0,582.36,Cash
+TXN01440,2026-07-13,Nairobi,Food & Beverages,Maize Flour 2kg,3,174.97,0.0,524.91,M-Pesa
+TXN01441,2026-07-13,Mombasa,Food & Beverages,Sugar 1kg,6,158.35,0.0,950.1,M-Pesa
+TXN01442,2026-07-14,Mombasa,Personal Care,Bathing Soap,2,86.02,0.02,168.6,Card
+TXN01443,2026-07-14,Mombasa,Clothing,Socks,1,177.98,0.0,177.98,M-Pesa
+TXN01444,2026-07-14,Nakuru,Household,Cleaning Brush,3,92.58,0.0,277.74,Card
+TXN01445,2026-07-15,Nairobi,Food & Beverages,Sugar 1kg,4,171.93,0.02,673.97,Card
+TXN01446,2026-07-15,Voi,Food & Beverages,Maize Flour 2kg,3,201.08,0.0,603.24,Cash
+TXN01447,2026-07-16,Voi,Electronics,Phone Charger,5,698.91,0.02,3424.66,Cash
+TXN01448,2026-07-16,Kisumu,Electronics,Earphones,6,823.86,0.0,4943.16,M-Pesa
+TXN01449,2026-07-16,Voi,Food & Beverages,Maize Flour 2kg,5,183.82,0.0,919.1,M-Pesa
+TXN01450,2026-07-17,Mombasa,Electronics,Extension Cable,3,854.95,0.0,2564.85,M-Pesa
+TXN01451,2026-07-17,Nairobi,Food & Beverages,Cooking Oil 1L,4,307.84,0.0,1231.36,M-Pesa
+TXN01452,2026-07-17,Nairobi,Food & Beverages,Sugar 1kg,1,157.61,0.0,157.61,M-Pesa
+TXN01453,2026-07-18,Mombasa,Electronics,Phone Charger,5,598.51,0.0,2992.55,M-Pesa
+TXN01454,2026-07-18,Kisumu,Household,Cleaning Brush,1,102.65,0.0,102.65,Cash
+TXN01455,2026-07-19,Voi,Household,Dishwashing Liquid,6,178.89,0.0,1073.34,M-Pesa
+TXN01456,2026-07-19,Kisumu,Food & Beverages,Maize Flour 2kg,4,179.22,0.0,716.88,M-Pesa
+TXN01457,2026-07-19,Voi,Household,Cleaning Brush,3,102.31,0.02,300.79,Cash
+TXN01458,2026-07-20,Nairobi,Food & Beverages,Milk 500ml,5,67.18,0.0,335.9,Card
+TXN01459,2026-07-20,Kisumu,Electronics,LED Bulb,4,234.2,0.0,936.8,Cash
+TXN01460,2026-07-21,Mombasa,Food & Beverages,Rice 2kg,2,350.64,0.0,701.28,M-Pesa
+TXN01461,2026-07-21,Mombasa,Personal Care,Bathing Soap,1,82.79,0.02,81.13,M-Pesa
+TXN01462,2026-07-21,Voi,Electronics,LED Bulb,6,227.26,0.0,1363.56,Bank Transfer
+TXN01463,2026-07-22,Nairobi,Personal Care,Toothpaste,5,158.27,0.0,791.35,Cash
+TXN01464,2026-07-22,Nakuru,Clothing,T-Shirt,2,727.43,0.0,1454.86,M-Pesa
+TXN01465,2026-07-23,Mombasa,Personal Care,Bathing Soap,2,88.67,0.02,173.79,Cash
+TXN01466,2026-07-23,Nairobi,Clothing,T-Shirt,6,690.31,0.02,4059.02,Cash
+TXN01467,2026-07-23,Mombasa,Household,Toilet Tissue,4,113.66,0.0,454.64,M-Pesa
+TXN01468,2026-07-24,Voi,Food & Beverages,Rice 2kg,2,387.5,0.0,775.0,Cash
+TXN01469,2026-07-24,Nairobi,Clothing,Jeans,6,1952.29,0.1,10542.37,Bank Transfer
+TXN01470,2026-07-24,Kisumu,Clothing,Socks,2,196.68,0.05,373.69,Card
+TXN01471,2026-07-25,Nakuru,Household,Laundry Detergent,3,262.0,0.02,770.28,Card
+TXN01472,2026-07-25,Voi,Personal Care,Body Lotion,6,267.6,0.1,1445.04,M-Pesa
+TXN01473,2026-07-26,Nairobi,Food & Beverages,Sugar 1kg,4,169.66,0.0,678.64,Cash
+TXN01474,2026-07-26,Voi,Food & Beverages,Sugar 1kg,5,162.49,0.0,812.45,Cash
+TXN01475,2026-07-26,Kisumu,Electronics,Phone Charger,4,703.22,0.02,2756.62,Bank Transfer
+TXN01476,2026-07-27,Nairobi,Household,Laundry Detergent,1,236.77,0.02,232.03,M-Pesa
+TXN01477,2026-07-27,Mombasa,Clothing,T-Shirt,6,679.45,0.0,4076.7,M-Pesa
+TXN01478,2026-07-28,Voi,Clothing,Socks,4,168.03,0.0,672.12,M-Pesa
+TXN01479,2026-07-28,Voi,Household,Dishwashing Liquid,4,164.78,0.05,626.16,Cash
+TXN01480,2026-07-28,Mombasa,Food & Beverages,Rice 2kg,2,394.54,0.02,773.3,M-Pesa
+TXN01481,2026-07-29,Nairobi,Personal Care,Toothpaste,6,157.03,0.0,942.18,M-Pesa
+TXN01482,2026-07-29,Kisumu,Food & Beverages,Cooking Oil 1L,4,344.12,0.0,1376.48,Cash
+TXN01483,2026-07-30,Mombasa,Electronics,Phone Charger,2,649.17,0.0,1298.34,M-Pesa
+TXN01484,2026-07-30,Kisumu,Food & Beverages,Rice 2kg,2,344.79,0.05,655.1,M-Pesa
+TXN01485,2026-07-30,Nairobi,Clothing,School Shirt,2,951.3,0.05,1807.47,M-Pesa
+TXN01486,2026-07-31,Nairobi,Food & Beverages,Cooking Oil 1L,4,334.12,0.0,1336.48,M-Pesa
+TXN01487,2026-07-31,Nairobi,Household,Cleaning Brush,2,103.88,0.02,203.6,Cash
+TXN01488,2026-07-31,Kisumu,Food & Beverages,Maize Flour 2kg,3,181.45,0.0,544.35,Bank Transfer
+TXN01489,2026-08-01,Voi,Food & Beverages,Milk 500ml,3,67.74,0.0,203.22,Bank Transfer
+TXN01490,2026-08-01,Nairobi,Electronics,Earphones,6,819.03,0.0,4914.18,Card
+TXN01491,2026-08-02,Kisumu,Food & Beverages,Maize Flour 2kg,1,168.08,0.05,159.68,Cash
+TXN01492,2026-08-02,Mombasa,Food & Beverages,Rice 2kg,5,363.5,0.0,1817.5,M-Pesa
+TXN01493,2026-08-02,Nairobi,Food & Beverages,Maize Flour 2kg,6,182.69,0.0,1096.14,Cash
+TXN01494,2026-08-03,Nairobi,Food & Beverages,Milk 500ml,4,62.97,0.0,251.88,M-Pesa
+TXN01495,2026-08-03,Nakuru,Food & Beverages,Maize Flour 2kg,2,183.8,0.0,367.6,M-Pesa
+TXN01496,2026-08-04,Mombasa,Clothing,Jeans,3,1953.88,0.0,5861.64,M-Pesa
+TXN01497,2026-08-04,Nairobi,Food & Beverages,Maize Flour 2kg,6,191.41,0.02,1125.49,M-Pesa
+TXN01498,2026-08-04,Mombasa,Personal Care,Shampoo,5,249.45,0.02,1222.31,Bank Transfer
+TXN01499,2026-08-05,Voi,Food & Beverages,Maize Flour 2kg,3,197.35,0.0,592.05,M-Pesa
+TXN01500,2026-08-05,Nakuru,Household,Cleaning Brush,6,103.29,0.0,619.74,Cash
+TXN01501,2026-08-05,Voi,Clothing,T-Shirt,2,712.45,0.0,1424.9,Cash
+TXN01502,2026-08-06,Nairobi,Food & Beverages,Rice 2kg,4,381.31,0.0,1525.24,Cash
+TXN01503,2026-08-06,Nairobi,Clothing,T-Shirt,2,780.39,0.05,1482.74,M-Pesa
+TXN01504,2026-08-07,Nakuru,Personal Care,Shampoo,5,235.36,0.1,1059.12,M-Pesa
+TXN01505,2026-08-07,Voi,Personal Care,Bathing Soap,4,91.14,0.05,346.33,M-Pesa
+TXN01506,2026-08-07,Nairobi,Food & Beverages,Sugar 1kg,6,169.94,0.05,968.66,M-Pesa
+TXN01507,2026-08-08,Voi,Clothing,Socks,4,178.58,0.0,714.32,M-Pesa
+TXN01508,2026-08-08,Mombasa,Food & Beverages,Milk 500ml,4,63.8,0.0,255.2,M-Pesa
+TXN01509,2026-08-09,Nakuru,Clothing,School Shirt,3,890.95,0.02,2619.39,Cash
+TXN01510,2026-08-09,Voi,Electronics,Earphones,6,890.21,0.1,4807.13,Card
+TXN01511,2026-08-09,Mombasa,Clothing,School Shirt,6,964.85,0.05,5499.65,Cash
+TXN01512,2026-08-10,Mombasa,Food & Beverages,Cooking Oil 1L,4,337.64,0.0,1350.56,M-Pesa
+TXN01513,2026-08-10,Kisumu,Personal Care,Bathing Soap,5,90.8,0.0,454.0,Cash
+TXN01514,2026-08-11,Voi,Food & Beverages,Rice 2kg,3,364.8,0.0,1094.4,M-Pesa
+TXN01515,2026-08-11,Nairobi,Food & Beverages,Maize Flour 2kg,1,175.19,0.05,166.43,M-Pesa
+TXN01516,2026-08-11,Mombasa,Personal Care,Bathing Soap,4,80.44,0.0,321.76,Cash
+TXN01517,2026-08-12,Mombasa,Household,Laundry Detergent,3,257.83,0.1,696.14,M-Pesa
+TXN01518,2026-08-12,Mombasa,Household,Dishwashing Liquid,5,170.57,0.02,835.79,M-Pesa
+TXN01519,2026-08-12,Nairobi,Electronics,LED Bulb,3,245.71,0.0,737.13,M-Pesa
+TXN01520,2026-08-13,Nairobi,Household,Dishwashing Liquid,6,152.17,0.02,894.76,Card
+TXN01521,2026-08-13,Nakuru,Personal Care,Bathing Soap,6,93.03,0.0,558.18,Bank Transfer
+TXN01522,2026-08-14,Voi,Food & Beverages,Cooking Oil 1L,4,312.44,0.02,1224.76,Cash
+TXN01523,2026-08-14,Nairobi,Household,Laundry Detergent,4,231.29,0.02,906.66,Cash
+TXN01524,2026-08-14,Mombasa,Food & Beverages,Rice 2kg,1,362.55,0.05,344.42,Cash
+TXN01525,2026-08-15,Mombasa,Food & Beverages,Rice 2kg,5,348.37,0.0,1741.85,M-Pesa
+TXN01526,2026-08-15,Nairobi,Food & Beverages,Cooking Oil 1L,3,327.81,0.1,885.09,Card
+TXN01527,2026-08-16,Mombasa,Household,Laundry Detergent,1,241.51,0.0,241.51,Card
+TXN01528,2026-08-16,Nairobi,Personal Care,Shampoo,4,244.38,0.0,977.52,M-Pesa
+TXN01529,2026-08-16,Voi,Food & Beverages,Milk 500ml,2,62.03,0.02,121.58,M-Pesa
+TXN01530,2026-08-17,Kisumu,Clothing,Jeans,6,1831.53,0.0,10989.18,M-Pesa
+TXN01531,2026-08-17,Kisumu,Household,Toilet Tissue,1,120.02,0.1,108.02,Bank Transfer
+TXN01532,2026-08-18,Nairobi,Personal Care,Shampoo,4,257.0,0.02,1007.44,M-Pesa
+TXN01533,2026-08-18,Nairobi,Household,Toilet Tissue,2,122.08,0.0,244.16,M-Pesa
+TXN01534,2026-08-18,Nairobi,Food & Beverages,Milk 500ml,3,61.91,0.1,167.16,M-Pesa
+TXN01535,2026-08-19,Mombasa,Food & Beverages,Milk 500ml,6,67.94,0.0,407.64,Cash
+TXN01536,2026-08-19,Voi,Clothing,Jeans,3,1704.56,0.0,5113.68,Cash
+TXN01537,2026-08-19,Nakuru,Clothing,Jeans,6,1938.31,0.0,11629.86,M-Pesa
+TXN01538,2026-08-20,Nakuru,Food & Beverages,Maize Flour 2kg,5,167.37,0.05,795.01,Cash
+TXN01539,2026-08-20,Nairobi,Electronics,Earphones,3,793.21,0.05,2260.65,Card
+TXN01540,2026-08-21,Kisumu,Food & Beverages,Cooking Oil 1L,2,317.48,0.02,622.26,Bank Transfer
+TXN01541,2026-08-21,Mombasa,Food & Beverages,Rice 2kg,3,333.29,0.0,999.87,Cash
+TXN01542,2026-08-21,Mombasa,Household,Cleaning Brush,3,99.26,0.05,282.89,M-Pesa
+TXN01543,2026-08-22,Nairobi,Personal Care,Shampoo,5,260.42,0.0,1302.1,Card
+TXN01544,2026-08-22,Nairobi,Household,Toilet Tissue,3,134.04,0.0,402.12,Card
+TXN01545,2026-08-23,Nakuru,Food & Beverages,Maize Flour 2kg,5,182.51,0.05,866.92,Card
+TXN01546,2026-08-23,Nairobi,Food & Beverages,Milk 500ml,5,71.78,0.02,351.72,M-Pesa
+TXN01547,2026-08-23,Nakuru,Clothing,T-Shirt,1,687.89,0.05,653.5,Bank Transfer
+TXN01548,2026-08-24,Nakuru,Household,Laundry Detergent,2,254.4,0.0,508.8,M-Pesa
+TXN01549,2026-08-24,Nairobi,Household,Laundry Detergent,1,250.26,0.05,237.75,M-Pesa
+TXN01550,2026-08-25,Nairobi,Food & Beverages,Sugar 1kg,3,159.85,0.05,455.57,M-Pesa
+TXN01551,2026-08-25,Voi,Electronics,LED Bulb,3,213.17,0.02,626.72,M-Pesa
+TXN01552,2026-08-25,Mombasa,Electronics,Extension Cable,6,889.66,0.02,5231.2,M-Pesa
+TXN01553,2026-08-26,Nakuru,Food & Beverages,Rice 2kg,4,343.56,0.05,1305.53,M-Pesa
+TXN01554,2026-08-26,Voi,Electronics,Phone Charger,1,694.25,0.0,694.25,Cash
+TXN01555,2026-08-26,Voi,Household,Toilet Tissue,4,122.89,0.0,491.56,Cash
+TXN01556,2026-08-27,Nairobi,Personal Care,Toothpaste,1,149.35,0.02,146.36,Cash
+TXN01557,2026-08-27,Voi,Household,Cleaning Brush,4,98.39,0.0,393.56,M-Pesa
+TXN01558,2026-08-28,Mombasa,Electronics,Earphones,2,889.14,0.02,1742.71,Card
+TXN01559,2026-08-28,Mombasa,Personal Care,Body Lotion,1,301.09,0.0,301.09,Cash
+TXN01560,2026-08-28,Nairobi,Personal Care,Bathing Soap,2,94.91,0.02,186.02,M-Pesa
+TXN01561,2026-08-29,Kisumu,Food & Beverages,Maize Flour 2kg,3,188.3,0.0,564.9,M-Pesa
+TXN01562,2026-08-29,Nakuru,Personal Care,Toothpaste,5,160.95,0.05,764.51,M-Pesa
+TXN01563,2026-08-30,Nakuru,Personal Care,Bathing Soap,6,87.95,0.0,527.7,M-Pesa
+TXN01564,2026-08-30,Nairobi,Food & Beverages,Maize Flour 2kg,2,182.32,0.0,364.64,Card
+TXN01565,2026-08-30,Mombasa,Household,Toilet Tissue,4,131.68,0.05,500.38,M-Pesa
+TXN01566,2026-08-31,Kisumu,Personal Care,Toothpaste,6,154.59,0.0,927.54,Cash
+TXN01567,2026-08-31,Nairobi,Household,Cleaning Brush,6,102.3,0.02,601.52,Cash
+TXN01568,2026-08-31,Nairobi,Household,Toilet Tissue,3,127.43,0.02,374.64,M-Pesa
+TXN01569,2026-09-01,Mombasa,Personal Care,Shampoo,4,237.23,0.0,948.92,Bank Transfer
+TXN01570,2026-09-01,Nairobi,Clothing,Jeans,4,1800.6,0.02,7058.35,Bank Transfer
+TXN01571,2026-09-02,Nairobi,Food & Beverages,Sugar 1kg,1,175.73,0.0,175.73,Cash
+TXN01572,2026-09-02,Nairobi,Food & Beverages,Cooking Oil 1L,3,338.47,0.05,964.64,M-Pesa
+TXN01573,2026-09-02,Mombasa,Personal Care,Body Lotion,3,300.83,0.02,884.44,Cash
+TXN01574,2026-09-03,Nairobi,Household,Toilet Tissue,2,123.91,0.05,235.43,M-Pesa
+TXN01575,2026-09-03,Mombasa,Personal Care,Toothpaste,2,154.28,0.0,308.56,M-Pesa
+TXN01576,2026-09-04,Nairobi,Clothing,Socks,2,194.44,0.02,381.1,M-Pesa
+TXN01577,2026-09-04,Nakuru,Food & Beverages,Maize Flour 2kg,2,186.72,0.1,336.1,M-Pesa
+TXN01578,2026-09-04,Mombasa,Food & Beverages,Maize Flour 2kg,1,200.72,0.0,200.72,Cash
+TXN01579,2026-09-05,Voi,Household,Toilet Tissue,2,126.49,0.0,252.98,M-Pesa
+TXN01580,2026-09-05,Mombasa,Food & Beverages,Cooking Oil 1L,6,329.42,0.05,1877.69,Cash
+TXN01581,2026-09-06,Kisumu,Clothing,School Shirt,3,1063.82,0.02,3127.63,M-Pesa
+TXN01582,2026-09-06,Mombasa,Personal Care,Bathing Soap,4,94.46,0.05,358.95,Card
+TXN01583,2026-09-06,Voi,Clothing,Socks,4,168.56,0.0,674.24,M-Pesa
+TXN01584,2026-09-07,Nairobi,Clothing,Socks,2,190.47,0.02,373.32,M-Pesa
+TXN01585,2026-09-07,Kisumu,Household,Cleaning Brush,4,98.24,0.0,392.96,M-Pesa
+TXN01586,2026-09-07,Mombasa,Personal Care,Bathing Soap,3,82.45,0.05,234.98,Card
+TXN01587,2026-09-08,Nakuru,Clothing,Socks,3,176.59,0.0,529.77,Cash
+TXN01588,2026-09-08,Nairobi,Food & Beverages,Rice 2kg,4,337.38,0.02,1322.53,M-Pesa
+TXN01589,2026-09-09,Nakuru,Electronics,Phone Charger,2,668.39,0.02,1310.04,M-Pesa
+TXN01590,2026-09-09,Nairobi,Clothing,Jeans,3,1964.68,0.0,5894.04,M-Pesa
+TXN01591,2026-09-09,Nairobi,Clothing,Jeans,6,1815.2,0.0,10891.2,M-Pesa
+TXN01592,2026-09-10,Nakuru,Personal Care,Shampoo,5,246.0,0.0,1230.0,M-Pesa
+TXN01593,2026-09-10,Mombasa,Personal Care,Bathing Soap,1,80.68,0.0,80.68,Cash
+TXN01594,2026-09-11,Voi,Household,Dishwashing Liquid,5,168.8,0.0,844.0,Cash
+TXN01595,2026-09-11,Voi,Personal Care,Shampoo,4,232.6,0.05,883.88,Cash
+TXN01596,2026-09-11,Voi,Food & Beverages,Maize Flour 2kg,4,180.64,0.02,708.11,M-Pesa
+TXN01597,2026-09-12,Nairobi,Food & Beverages,Maize Flour 2kg,5,169.92,0.0,849.6,M-Pesa
+TXN01598,2026-09-12,Mombasa,Food & Beverages,Sugar 1kg,5,183.93,0.05,873.67,M-Pesa
+TXN01599,2026-09-13,Nakuru,Electronics,LED Bulb,1,234.27,0.0,234.27,Cash
+TXN01600,2026-09-13,Kisumu,Household,Laundry Detergent,3,239.07,0.0,717.21,M-Pesa
+TXN01601,2026-09-13,Mombasa,Household,Cleaning Brush,2,100.52,0.0,201.04,Card
+TXN01602,2026-09-14,Nakuru,Household,Laundry Detergent,4,279.07,0.0,1116.28,Cash
+TXN01603,2026-09-14,Voi,Personal Care,Toothpaste,2,139.55,0.0,279.1,M-Pesa
+TXN01604,2026-09-14,Nakuru,Personal Care,Shampoo,5,228.86,0.02,1121.41,Cash
+TXN01605,2026-09-15,Nakuru,Electronics,Phone Charger,5,627.22,0.0,3136.1,Cash
+TXN01606,2026-09-15,Nairobi,Electronics,Extension Cable,6,869.66,0.0,5217.96,M-Pesa
+TXN01607,2026-09-16,Kisumu,Household,Toilet Tissue,5,125.05,0.0,625.25,M-Pesa
+TXN01608,2026-09-16,Nairobi,Clothing,Jeans,1,1966.86,0.0,1966.86,M-Pesa
+TXN01609,2026-09-16,Mombasa,Food & Beverages,Maize Flour 2kg,3,196.19,0.05,559.14,Cash
+TXN01610,2026-09-17,Nakuru,Clothing,Socks,5,180.92,0.0,904.6,M-Pesa
+TXN01611,2026-09-17,Voi,Food & Beverages,Cooking Oil 1L,5,311.29,0.05,1478.63,Cash
+TXN01612,2026-09-18,Mombasa,Clothing,Jeans,6,1988.57,0.05,11334.85,Bank Transfer
+TXN01613,2026-09-18,Nairobi,Clothing,School Shirt,4,950.39,0.0,3801.56,Cash
+TXN01614,2026-09-18,Nakuru,Household,Laundry Detergent,3,258.67,0.0,776.01,M-Pesa
+TXN01615,2026-09-19,Voi,Food & Beverages,Rice 2kg,1,392.9,0.05,373.25,M-Pesa
+TXN01616,2026-09-19,Nairobi,Household,Laundry Detergent,2,266.79,0.0,533.58,M-Pesa
+TXN01617,2026-09-19,Voi,Household,Laundry Detergent,3,237.66,0.0,712.98,M-Pesa
+TXN01618,2026-09-20,Kisumu,Clothing,T-Shirt,2,686.98,0.0,1373.96,Card
+TXN01619,2026-09-20,Nakuru,Electronics,Earphones,4,920.25,0.0,3681.0,Cash
+TXN01620,2026-09-21,Kisumu,Food & Beverages,Milk 500ml,3,63.24,0.0,189.72,M-Pesa
+TXN01621,2026-09-21,Nairobi,Personal Care,Shampoo,6,243.94,0.0,1463.64,Cash
+TXN01622,2026-09-21,Mombasa,Food & Beverages,Cooking Oil 1L,2,333.26,0.05,633.19,M-Pesa
+TXN01623,2026-09-22,Voi,Clothing,Socks,2,168.37,0.02,330.01,M-Pesa
+TXN01624,2026-09-22,Nairobi,Personal Care,Toothpaste,4,153.31,0.0,613.24,Cash
+TXN01625,2026-09-23,Kisumu,Electronics,Phone Charger,5,684.42,0.05,3250.99,M-Pesa
+TXN01626,2026-09-23,Nairobi,Clothing,Jeans,6,1771.53,0.0,10629.18,M-Pesa
+TXN01627,2026-09-23,Nakuru,Personal Care,Bathing Soap,4,79.5,0.0,318.0,M-Pesa
+TXN01628,2026-09-24,Mombasa,Personal Care,Shampoo,2,242.53,0.0,485.06,Cash
+TXN01629,2026-09-24,Kisumu,Personal Care,Toothpaste,1,149.22,0.02,146.24,M-Pesa
+TXN01630,2026-09-25,Nairobi,Electronics,Phone Charger,1,613.37,0.02,601.1,Cash
+TXN01631,2026-09-25,Nairobi,Food & Beverages,Milk 500ml,4,68.39,0.0,273.56,Cash
+TXN01632,2026-09-25,Mombasa,Food & Beverages,Sugar 1kg,3,163.76,0.05,466.72,M-Pesa
+TXN01633,2026-09-26,Voi,Food & Beverages,Rice 2kg,1,344.99,0.02,338.09,M-Pesa
+TXN01634,2026-09-26,Nairobi,Food & Beverages,Maize Flour 2kg,3,167.35,0.02,492.01,Cash
+TXN01635,2026-09-26,Nairobi,Food & Beverages,Maize Flour 2kg,6,190.45,0.0,1142.7,Cash
+TXN01636,2026-09-27,Nakuru,Food & Beverages,Sugar 1kg,3,177.81,0.0,533.43,M-Pesa
+TXN01637,2026-09-27,Kisumu,Food & Beverages,Milk 500ml,1,64.99,0.05,61.74,Card
+TXN01638,2026-09-28,Nakuru,Household,Toilet Tissue,3,119.66,0.0,358.98,M-Pesa
+TXN01639,2026-09-28,Nairobi,Household,Toilet Tissue,4,129.46,0.0,517.84,Cash
+TXN01640,2026-09-28,Nakuru,Electronics,Earphones,1,810.97,0.0,810.97,Bank Transfer
+TXN01641,2026-09-29,Mombasa,Personal Care,Shampoo,2,229.66,0.02,450.13,M-Pesa
+TXN01642,2026-09-29,Mombasa,Electronics,Earphones,3,846.34,0.0,2539.02,Cash
+TXN01643,2026-09-30,Nairobi,Food & Beverages,Milk 500ml,1,61.17,0.0,61.17,Cash
+TXN01644,2026-09-30,Voi,Household,Laundry Detergent,4,237.66,0.0,950.64,Card
+TXN01645,2026-09-30,Mombasa,Food & Beverages,Rice 2kg,3,331.24,0.05,944.03,Card
+TXN01646,2026-10-01,Mombasa,Food & Beverages,Rice 2kg,5,378.48,0.0,1892.4,M-Pesa
+TXN01647,2026-10-01,Mombasa,Electronics,Extension Cable,6,859.55,0.0,5157.3,M-Pesa
+TXN01648,2026-10-02,Kisumu,Personal Care,Toothpaste,3,144.76,0.05,412.57,Cash
+TXN01649,2026-10-02,Voi,Food & Beverages,Maize Flour 2kg,6,186.29,0.0,1117.74,Card
+TXN01650,2026-10-02,Nairobi,Household,Cleaning Brush,5,99.85,0.05,474.29,Card
+TXN01651,2026-10-03,Nairobi,Food & Beverages,Cooking Oil 1L,2,340.0,0.0,680.0,Cash
+TXN01652,2026-10-03,Voi,Household,Cleaning Brush,5,93.46,0.05,443.93,Cash
+TXN01653,2026-10-03,Nairobi,Clothing,T-Shirt,2,689.76,0.0,1379.52,M-Pesa
+TXN01654,2026-10-04,Nairobi,Food & Beverages,Milk 500ml,6,62.46,0.0,374.76,M-Pesa
+TXN01655,2026-10-04,Kisumu,Food & Beverages,Maize Flour 2kg,6,189.52,0.0,1137.12,M-Pesa
+TXN01656,2026-10-05,Nakuru,Food & Beverages,Milk 500ml,5,66.29,0.0,331.45,M-Pesa
+TXN01657,2026-10-05,Nakuru,Food & Beverages,Maize Flour 2kg,2,193.23,0.02,378.73,M-Pesa
+TXN01658,2026-10-05,Kisumu,Electronics,Earphones,4,834.48,0.0,3337.92,M-Pesa
+TXN01659,2026-10-06,Kisumu,Personal Care,Bathing Soap,4,78.28,0.1,281.81,M-Pesa
+TXN01660,2026-10-06,Nairobi,Personal Care,Body Lotion,3,299.3,0.0,897.9,M-Pesa
+TXN01661,2026-10-07,Voi,Household,Cleaning Brush,3,90.12,0.1,243.32,M-Pesa
+TXN01662,2026-10-07,Kisumu,Food & Beverages,Milk 500ml,4,62.14,0.0,248.56,M-Pesa
+TXN01663,2026-10-07,Nairobi,Clothing,School Shirt,3,996.06,0.0,2988.18,Card
+TXN01664,2026-10-08,Nakuru,Food & Beverages,Milk 500ml,1,63.45,0.0,63.45,Cash
+TXN01665,2026-10-08,Mombasa,Personal Care,Shampoo,6,260.74,0.05,1486.22,M-Pesa
+TXN01666,2026-10-09,Mombasa,Food & Beverages,Sugar 1kg,3,168.96,0.0,506.88,M-Pesa
+TXN01667,2026-10-09,Kisumu,Food & Beverages,Milk 500ml,1,64.65,0.0,64.65,Cash
+TXN01668,2026-10-09,Mombasa,Food & Beverages,Sugar 1kg,1,166.73,0.0,166.73,Bank Transfer
+TXN01669,2026-10-10,Voi,Food & Beverages,Sugar 1kg,2,181.05,0.0,362.1,M-Pesa
+TXN01670,2026-10-10,Mombasa,Clothing,Jeans,1,1884.63,0.05,1790.4,Cash
+TXN01671,2026-10-10,Mombasa,Food & Beverages,Rice 2kg,2,353.65,0.1,636.57,M-Pesa
+TXN01672,2026-10-11,Nairobi,Clothing,T-Shirt,1,767.1,0.02,751.76,Cash
+TXN01673,2026-10-11,Nakuru,Personal Care,Shampoo,1,268.77,0.05,255.33,Cash
+TXN01674,2026-10-12,Nairobi,Household,Dishwashing Liquid,4,147.68,0.0,590.72,Cash
+TXN01675,2026-10-12,Nakuru,Food & Beverages,Milk 500ml,3,68.07,0.0,204.21,Cash
+TXN01676,2026-10-12,Kisumu,Food & Beverages,Milk 500ml,1,68.77,0.0,68.77,M-Pesa
+TXN01677,2026-10-13,Nakuru,Food & Beverages,Rice 2kg,3,384.2,0.1,1037.34,M-Pesa
+TXN01678,2026-10-13,Mombasa,Electronics,Earphones,1,879.29,0.05,835.33,Bank Transfer
+TXN01679,2026-10-14,Mombasa,Food & Beverages,Cooking Oil 1L,1,327.98,0.05,311.58,Cash
+TXN01680,2026-10-14,Nairobi,Food & Beverages,Milk 500ml,5,67.04,0.0,335.2,Cash
+TXN01681,2026-10-14,Nairobi,Household,Cleaning Brush,2,89.91,0.1,161.84,Cash
+TXN01682,2026-10-15,Nairobi,Personal Care,Shampoo,5,228.6,0.0,1143.0,M-Pesa
+TXN01683,2026-10-15,Voi,Food & Beverages,Sugar 1kg,4,185.94,0.02,728.88,Bank Transfer
+TXN01684,2026-10-15,Nakuru,Food & Beverages,Cooking Oil 1L,2,356.8,0.05,677.92,Cash
+TXN01685,2026-10-16,Nakuru,Personal Care,Bathing Soap,2,83.76,0.05,159.14,M-Pesa
+TXN01686,2026-10-16,Voi,Food & Beverages,Sugar 1kg,2,167.49,0.05,318.23,M-Pesa
+TXN01687,2026-10-17,Voi,Clothing,T-Shirt,4,707.06,0.0,2828.24,M-Pesa
+TXN01688,2026-10-17,Voi,Food & Beverages,Maize Flour 2kg,1,171.49,0.0,171.49,Bank Transfer
+TXN01689,2026-10-17,Nairobi,Food & Beverages,Cooking Oil 1L,3,350.69,0.0,1052.07,Card
+TXN01690,2026-10-18,Mombasa,Household,Dishwashing Liquid,2,170.74,0.02,334.65,M-Pesa
+TXN01691,2026-10-18,Nairobi,Food & Beverages,Cooking Oil 1L,5,314.98,0.0,1574.9,Card
+TXN01692,2026-10-19,Nairobi,Food & Beverages,Maize Flour 2kg,1,180.61,0.02,177.0,Card
+TXN01693,2026-10-19,Nairobi,Food & Beverages,Maize Flour 2kg,3,178.25,0.0,534.75,Cash
+TXN01694,2026-10-19,Mombasa,Food & Beverages,Rice 2kg,5,341.75,0.02,1674.58,M-Pesa
+TXN01695,2026-10-20,Nakuru,Food & Beverages,Milk 500ml,6,71.58,0.05,408.01,M-Pesa
+TXN01696,2026-10-20,Mombasa,Household,Cleaning Brush,2,104.26,0.0,208.52,Cash
+TXN01697,2026-10-21,Nakuru,Food & Beverages,Sugar 1kg,5,165.52,0.02,811.05,Cash
+TXN01698,2026-10-21,Nairobi,Food & Beverages,Cooking Oil 1L,1,297.26,0.0,297.26,M-Pesa
+TXN01699,2026-10-21,Mombasa,Food & Beverages,Sugar 1kg,2,188.65,0.0,377.3,M-Pesa
+TXN01700,2026-10-22,Nairobi,Food & Beverages,Cooking Oil 1L,6,300.74,0.02,1768.35,Cash
+TXN01701,2026-10-22,Nairobi,Personal Care,Shampoo,5,241.02,0.0,1205.1,M-Pesa
+TXN01702,2026-10-22,Voi,Household,Dishwashing Liquid,2,155.46,0.0,310.92,M-Pesa
+TXN01703,2026-10-23,Nairobi,Food & Beverages,Maize Flour 2kg,4,190.95,0.02,748.52,M-Pesa
+TXN01704,2026-10-23,Nairobi,Food & Beverages,Maize Flour 2kg,5,194.5,0.02,953.05,Cash
+TXN01705,2026-10-24,Voi,Personal Care,Toothpaste,5,160.14,0.0,800.7,M-Pesa
+TXN01706,2026-10-24,Kisumu,Household,Cleaning Brush,5,93.76,0.0,468.8,M-Pesa
+TXN01707,2026-10-24,Mombasa,Electronics,Phone Charger,2,644.73,0.0,1289.46,M-Pesa
+TXN01708,2026-10-25,Voi,Food & Beverages,Milk 500ml,3,63.88,0.05,182.06,M-Pesa
+TXN01709,2026-10-25,Nakuru,Food & Beverages,Milk 500ml,6,70.07,0.1,378.38,M-Pesa
+TXN01710,2026-10-26,Mombasa,Personal Care,Bathing Soap,2,93.3,0.0,186.6,Card
+TXN01711,2026-10-26,Mombasa,Electronics,Phone Charger,6,606.64,0.0,3639.84,M-Pesa
+TXN01712,2026-10-26,Nairobi,Household,Laundry Detergent,2,269.52,0.0,539.04,Card
+TXN01713,2026-10-27,Kisumu,Personal Care,Toothpaste,3,143.64,0.0,430.92,M-Pesa
+TXN01714,2026-10-27,Nairobi,Food & Beverages,Rice 2kg,6,379.53,0.05,2163.32,Bank Transfer
+TXN01715,2026-10-28,Nairobi,Food & Beverages,Cooking Oil 1L,2,351.38,0.05,667.62,M-Pesa
+TXN01716,2026-10-28,Voi,Food & Beverages,Maize Flour 2kg,5,196.06,0.0,980.3,Cash
+TXN01717,2026-10-28,Mombasa,Personal Care,Shampoo,3,248.79,0.1,671.73,M-Pesa
+TXN01718,2026-10-29,Nairobi,Personal Care,Shampoo,4,262.52,0.02,1029.08,M-Pesa
+TXN01719,2026-10-29,Nairobi,Personal Care,Bathing Soap,1,78.65,0.0,78.65,Bank Transfer
+TXN01720,2026-10-29,Nakuru,Personal Care,Bathing Soap,6,84.09,0.0,504.54,M-Pesa
+TXN01721,2026-10-30,Mombasa,Electronics,LED Bulb,4,212.25,0.02,832.02,M-Pesa
+TXN01722,2026-10-30,Mombasa,Food & Beverages,Cooking Oil 1L,2,318.14,0.05,604.47,Card
+TXN01723,2026-10-31,Nairobi,Household,Toilet Tissue,1,114.93,0.05,109.18,Card
+TXN01724,2026-10-31,Voi,Food & Beverages,Cooking Oil 1L,5,343.81,0.1,1547.14,Bank Transfer
+TXN01725,2026-10-31,Mombasa,Household,Cleaning Brush,6,97.75,0.02,574.77,Cash
+TXN01726,2026-11-01,Nairobi,Food & Beverages,Cooking Oil 1L,3,330.25,0.02,970.93,Cash
+TXN01727,2026-11-01,Kisumu,Household,Dishwashing Liquid,4,168.77,0.02,661.58,M-Pesa
+TXN01728,2026-11-02,Kisumu,Food & Beverages,Milk 500ml,5,60.8,0.0,304.0,M-Pesa
+TXN01729,2026-11-02,Voi,Household,Laundry Detergent,6,241.76,0.0,1450.56,M-Pesa
+TXN01730,2026-11-02,Nairobi,Personal Care,Shampoo,5,247.94,0.0,1239.7,M-Pesa
+TXN01731,2026-11-03,Kisumu,Personal Care,Toothpaste,4,138.65,0.05,526.87,M-Pesa
+TXN01732,2026-11-03,Nairobi,Personal Care,Shampoo,4,227.67,0.0,910.68,Card
+TXN01733,2026-11-04,Voi,Household,Dishwashing Liquid,4,167.89,0.0,671.56,M-Pesa
+TXN01734,2026-11-04,Nairobi,Clothing,School Shirt,5,1050.21,0.0,5251.05,Cash
+TXN01735,2026-11-04,Nairobi,Food & Beverages,Maize Flour 2kg,2,193.75,0.02,379.75,M-Pesa
+TXN01736,2026-11-05,Mombasa,Household,Cleaning Brush,1,89.87,0.0,89.87,Bank Transfer
+TXN01737,2026-11-05,Mombasa,Household,Toilet Tissue,1,110.83,0.02,108.61,M-Pesa
+TXN01738,2026-11-05,Voi,Household,Toilet Tissue,2,125.2,0.0,250.4,Cash
+TXN01739,2026-11-06,Mombasa,Household,Cleaning Brush,4,87.47,0.02,342.88,M-Pesa
+TXN01740,2026-11-06,Nakuru,Food & Beverages,Sugar 1kg,6,164.25,0.05,936.22,M-Pesa
+TXN01741,2026-11-07,Nairobi,Food & Beverages,Sugar 1kg,3,190.04,0.02,558.72,M-Pesa
+TXN01742,2026-11-07,Nairobi,Electronics,LED Bulb,1,204.47,0.0,204.47,Card
+TXN01743,2026-11-07,Nairobi,Electronics,Earphones,2,845.25,0.05,1605.97,M-Pesa
+TXN01744,2026-11-08,Voi,Household,Cleaning Brush,4,105.89,0.02,415.09,Cash
+TXN01745,2026-11-08,Nairobi,Food & Beverages,Sugar 1kg,6,169.45,0.0,1016.7,M-Pesa
+TXN01746,2026-11-09,Mombasa,Food & Beverages,Cooking Oil 1L,4,343.51,0.05,1305.34,M-Pesa
+TXN01747,2026-11-09,Nakuru,Household,Dishwashing Liquid,3,153.5,0.05,437.47,M-Pesa
+TXN01748,2026-11-09,Voi,Electronics,LED Bulb,4,213.9,0.02,838.49,M-Pesa
+TXN01749,2026-11-10,Nakuru,Clothing,T-Shirt,4,679.45,0.0,2717.8,M-Pesa
+TXN01750,2026-11-10,Nairobi,Clothing,Jeans,6,1779.9,0.02,10465.81,Cash
+TXN01751,2026-11-10,Kisumu,Food & Beverages,Milk 500ml,1,62.02,0.02,60.78,Cash
+TXN01752,2026-11-11,Nairobi,Personal Care,Shampoo,1,221.63,0.05,210.55,Cash
+TXN01753,2026-11-11,Voi,Food & Beverages,Maize Flour 2kg,3,198.69,0.0,596.07,Cash
+TXN01754,2026-11-12,Voi,Personal Care,Toothpaste,6,165.19,0.02,971.32,M-Pesa
+TXN01755,2026-11-12,Voi,Clothing,Socks,3,200.24,0.02,588.71,M-Pesa
+TXN01756,2026-11-12,Voi,Personal Care,Shampoo,1,237.34,0.02,232.59,M-Pesa
+TXN01757,2026-11-13,Nakuru,Personal Care,Bathing Soap,5,87.01,0.1,391.55,M-Pesa
+TXN01758,2026-11-13,Nairobi,Food & Beverages,Rice 2kg,5,348.71,0.05,1656.37,M-Pesa
+TXN01759,2026-11-14,Nakuru,Household,Toilet Tissue,4,132.59,0.0,530.36,M-Pesa
+TXN01760,2026-11-14,Kisumu,Electronics,Extension Cable,6,898.93,0.0,5393.58,Card
+TXN01761,2026-11-14,Nairobi,Food & Beverages,Rice 2kg,4,389.48,0.0,1557.92,M-Pesa
+TXN01762,2026-11-15,Nairobi,Food & Beverages,Milk 500ml,5,64.02,0.05,304.09,M-Pesa
+TXN01763,2026-11-15,Kisumu,Household,Dishwashing Liquid,3,173.37,0.02,509.71,M-Pesa
+TXN01764,2026-11-16,Nairobi,Food & Beverages,Milk 500ml,1,69.9,0.0,69.9,M-Pesa
+TXN01765,2026-11-16,Voi,Household,Dishwashing Liquid,5,166.68,0.1,750.06,M-Pesa
+TXN01766,2026-11-16,Kisumu,Food & Beverages,Maize Flour 2kg,5,187.79,0.0,938.95,M-Pesa
+TXN01767,2026-11-17,Kisumu,Food & Beverages,Cooking Oil 1L,3,298.93,0.05,851.95,Cash
+TXN01768,2026-11-17,Mombasa,Clothing,Socks,5,181.15,0.0,905.75,Card
+TXN01769,2026-11-17,Nakuru,Clothing,Jeans,5,1729.6,0.0,8648.0,M-Pesa
+TXN01770,2026-11-18,Nakuru,Personal Care,Bathing Soap,3,83.33,0.02,244.99,Cash
+TXN01771,2026-11-18,Nairobi,Household,Toilet Tissue,3,132.18,0.02,388.61,Cash
+TXN01772,2026-11-19,Mombasa,Food & Beverages,Milk 500ml,1,70.92,0.02,69.5,M-Pesa
+TXN01773,2026-11-19,Nakuru,Clothing,T-Shirt,4,733.06,0.0,2932.24,Card
+TXN01774,2026-11-19,Kisumu,Household,Cleaning Brush,2,100.66,0.05,191.25,Bank Transfer
+TXN01775,2026-11-20,Mombasa,Personal Care,Bathing Soap,2,86.66,0.05,164.65,M-Pesa
+TXN01776,2026-11-20,Mombasa,Personal Care,Toothpaste,3,162.5,0.0,487.5,M-Pesa
+TXN01777,2026-11-21,Voi,Personal Care,Bathing Soap,5,85.95,0.0,429.75,Cash
+TXN01778,2026-11-21,Mombasa,Clothing,T-Shirt,5,675.24,0.02,3308.68,M-Pesa
+TXN01779,2026-11-21,Mombasa,Food & Beverages,Milk 500ml,1,62.35,0.05,59.23,Cash
+TXN01780,2026-11-22,Voi,Clothing,T-Shirt,4,711.96,0.05,2705.45,M-Pesa
+TXN01781,2026-11-22,Nairobi,Household,Dishwashing Liquid,5,173.25,0.05,822.94,M-Pesa
+TXN01782,2026-11-23,Nakuru,Electronics,Extension Cable,6,914.49,0.1,4938.25,M-Pesa
+TXN01783,2026-11-23,Nairobi,Food & Beverages,Milk 500ml,2,69.89,0.0,139.78,Cash
+TXN01784,2026-11-23,Voi,Clothing,T-Shirt,6,751.0,0.0,4506.0,Cash
+TXN01785,2026-11-24,Nairobi,Food & Beverages,Maize Flour 2kg,4,200.9,0.02,787.53,Cash
+TXN01786,2026-11-24,Nairobi,Electronics,LED Bulb,3,224.29,0.0,672.87,M-Pesa
+TXN01787,2026-11-24,Mombasa,Household,Toilet Tissue,5,110.82,0.02,543.02,M-Pesa
+TXN01788,2026-11-25,Nairobi,Food & Beverages,Rice 2kg,2,402.24,0.1,724.03,Cash
+TXN01789,2026-11-25,Nairobi,Electronics,Phone Charger,6,665.51,0.0,3993.06,Bank Transfer
+TXN01790,2026-11-26,Kisumu,Food & Beverages,Sugar 1kg,3,168.68,0.0,506.04,M-Pesa
+TXN01791,2026-11-26,Kisumu,Clothing,Jeans,5,1665.95,0.05,7913.26,M-Pesa
+TXN01792,2026-11-26,Mombasa,Household,Dishwashing Liquid,6,160.79,0.0,964.74,M-Pesa
+TXN01793,2026-11-27,Kisumu,Personal Care,Body Lotion,2,293.71,0.0,587.42,M-Pesa
+TXN01794,2026-11-27,Mombasa,Clothing,Socks,6,172.27,0.02,1012.95,Cash
+TXN01795,2026-11-28,Kisumu,Personal Care,Bathing Soap,2,82.44,0.0,164.88,Cash
+TXN01796,2026-11-28,Voi,Food & Beverages,Sugar 1kg,2,170.78,0.02,334.73,M-Pesa
+TXN01797,2026-11-28,Nairobi,Clothing,T-Shirt,3,748.18,0.0,2244.54,Cash
+TXN01798,2026-11-29,Kisumu,Food & Beverages,Rice 2kg,2,402.43,0.05,764.62,M-Pesa
+TXN01799,2026-11-29,Nairobi,Food & Beverages,Rice 2kg,2,398.72,0.05,757.57,Bank Transfer
+TXN01800,2026-11-30,Nakuru,Food & Beverages,Cooking Oil 1L,4,306.13,0.0,1224.52,Card
